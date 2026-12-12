@@ -1,9 +1,11 @@
 ---
 title: "Verify downstream demand"
-sidebar_position: 6
 slug: verify-downstream-demand
 chapter: 6
 chapter_title: "Task resource requirements"
+sidebar_position: 10
+pagination_prev: "task-resource-requirements/connect-requirements-to-stock"
+pagination_next: "task-resource-requirements/verify-correct-and-hand-off"
 ---
 
 1. Confirm that the Work Package's selected task scope is actually eligible.

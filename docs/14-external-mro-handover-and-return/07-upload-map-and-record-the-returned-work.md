@@ -1,9 +1,11 @@
 ---
 title: "Upload map and record the returned work"
-sidebar_position: 7
 slug: upload-map-and-record-the-returned-work
 chapter: 14
 chapter_title: "External MRO handover and return"
+sidebar_position: 6
+pagination_prev: "external-mro-handover-and-return/establish-actual-supply-separately"
+pagination_next: null
 ---
 
 1. Open the exact issued package's BOW workspace. Under **Upload returned DFP package**, enter the unique return reference and choose the controlled file(s).
@@ -23,3 +25,9 @@ To correct a mapping, upload the replacement DFP and select the exact **Current 
 ![Current returned fields available to Records](/img/guide/1.1/fig-069.jpg)
 
 <p className="figcaption"><strong>Figure 14.2</strong> Current returned fields available to Records</p>
+
+{/* generated guide navigation */}
+
+### Related paths
+
+When correction is needed, see [Superseding an MRO DFP mapping](/guide/external-mro-handover-and-return/superseding-an-mro-dfp-mapping) and [Records rejection, correction and acceptance](/guide/external-mro-handover-and-return/records-rejection-correction-and-acceptance). For the Records handoff, see [Tech Records review and closure](/guide/tech-records-review-and-closure/load-the-selected-review-before-drawing-conclusions). After the owning reviewers verify the saved acceptance and closure, [verify the downstream results](/guide/external-mro-handover-and-return/verify-downstream-results).

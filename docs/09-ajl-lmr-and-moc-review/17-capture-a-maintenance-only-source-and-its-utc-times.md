@@ -1,9 +1,12 @@
 ---
 title: "Capture a maintenance only source and its UTC times"
-sidebar_position: 17
 slug: capture-a-maintenance-only-source-and-its-utc-times
 chapter: 9
 chapter_title: "AJL LMR and MOC review"
+sidebar_position: 22
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Capture a maintenance only source and its UTC times"
 ---
 
 1. Open the intended aircraft's existing intake, or select the supported Stayover or Weekly LMR mode when starting a new maintenance-only source. Upload the actual source document. Check its retained filename and protected preview before interpreting the source. Opening the document does not accept it.

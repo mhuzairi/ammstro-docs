@@ -1,9 +1,11 @@
 ---
 title: "Choose the owning workflow"
-sidebar_position: 1
 slug: choose-the-owning-workflow
 chapter: 19
 chapter_title: "Operational defects DDL and maintenance NRCs"
+sidebar_position: 1
+pagination_prev: null
+pagination_next: "operational-defects-ddl-and-maintenance-nrcs/verify-the-source-before-opening-a-new-finding"
 ---
 
 **Purpose:** capture a finding in its owning workflow, preserve its source, obtain the required disposition/work/evidence and verify its controlled resolution.

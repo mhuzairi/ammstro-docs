@@ -1,9 +1,11 @@
 ---
 title: "Set supply sources reserve and issue"
-sidebar_position: 4
 slug: set-supply-sources-reserve-and-issue
 chapter: 21
 chapter_title: "Inventory materials and tools"
+sidebar_position: 5
+pagination_prev: "inventory-materials-and-tools/choose-eligible-lots-and-exact-units"
+pagination_next: "inventory-materials-and-tools/tool-return-and-inspection"
 ---
 
 1. Open **Material Requests** or **Tool Requests** and select the existing Request Order. Inspect its Work Package, aircraft, requested quantities and status.

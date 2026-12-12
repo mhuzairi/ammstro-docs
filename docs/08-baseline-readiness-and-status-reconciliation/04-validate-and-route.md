@@ -1,9 +1,11 @@
 ---
 title: "Validate and route"
-sidebar_position: 4
 slug: validate-and-route
 chapter: 8
 chapter_title: "Baseline readiness and status reconciliation"
+sidebar_position: 5
+pagination_prev: "baseline-readiness-and-status-reconciliation/create-and-resume-an-update"
+pagination_next: "baseline-readiness-and-status-reconciliation/complete-domain-reviews"
 ---
 
 1. Open Validate and select Run validation.

@@ -1,9 +1,12 @@
 ---
 title: "Separate the MRO exercise"
-sidebar_position: 7
 slug: separate-the-mro-exercise
 chapter: 11
 chapter_title: "Plan a Work Package"
+sidebar_position: 21
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Separate the MRO exercise"
 ---
 
 Use another eligible occurrence/scope for MRO. Its handover, offline work and returned DFP route differ from Internal Line execution. Do not close the Line package and then present the same occurrence as fresh MRO work.

@@ -1,9 +1,11 @@
 ---
 title: "Review aircraft currentness"
-sidebar_position: 2
 slug: review-aircraft-currentness
 chapter: 8
 chapter_title: "Baseline readiness and status reconciliation"
+sidebar_position: 2
+pagination_prev: "baseline-readiness-and-status-reconciliation/purpose-and-authority"
+pagination_next: "baseline-readiness-and-status-reconciliation/create-and-resume-an-update"
 ---
 
 1. Open Fleet and select the aircraft.

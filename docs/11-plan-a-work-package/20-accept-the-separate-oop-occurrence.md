@@ -1,9 +1,12 @@
 ---
 title: "Accept the separate OOP occurrence"
-sidebar_position: 20
 slug: accept-the-separate-oop-occurrence
 chapter: 11
 chapter_title: "Plan a Work Package"
+sidebar_position: 14
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Accept the separate OOP occurrence"
 ---
 
 Plan only the explicitly activated applicable OOP definition and its controlled instruction. Reserve it to one eligible Draft and preserve the reservation audit. A cancellation exercise uses its own unexecuted occurrence: release the reservation and cancel through normal actions, retaining history. Do not reuse that cancelled occurrence as positive work.

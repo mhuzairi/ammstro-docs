@@ -1,9 +1,12 @@
 ---
 title: "B737 exercise and expected outcomes"
-sidebar_position: 11
 slug: b737-exercise-and-expected-outcomes
 chapter: 14
 chapter_title: "External MRO handover and return"
+sidebar_position: 11
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · B737 exercise and expected outcomes"
 ---
 
 Use the workbook's exact completed cases: the four-task atomic8C MRO package; the separate one-task CVR revision/receiving/return example; and the Stayover/EO package with 15scope items grouped into10card-based TaskOrders. Preserve full grouped membership and every declared labour contribution. The original MRO pack's4.95 MH and the mixed0.93AMP+3.00EO=3.93 MH are distinct scope totals. The CVR example retains unknown labour.

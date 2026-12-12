@@ -1,9 +1,11 @@
 ---
 title: "Retain the source publication"
-sidebar_position: 3
 slug: retain-the-source-publication
 chapter: 7
 chapter_title: "Inherited compliance and supporting publications"
+sidebar_position: 3
+pagination_prev: "inherited-compliance-and-supporting-publications/review-the-inherited-population"
+pagination_next: "inherited-compliance-and-supporting-publications/review-applicability-and-route"
 ---
 
 1. Open Engineering → Technical Publications and choose Upload Publication.

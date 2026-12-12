@@ -1,9 +1,11 @@
 ---
 title: "Configure and confirm"
-sidebar_position: 5
 slug: configure-and-confirm
 chapter: 4
 chapter_title: "AMP setup and publication"
+sidebar_position: 5
+pagination_prev: "amp-setup-and-publication/choosing-routine-intervals-initial-thresholds-and-storage-ev"
+pagination_next: "amp-setup-and-publication/establish-lineage-and-publish"
 ---
 
 1. In Revision History, select Open for the intended draft. Use its revision toolbar. The summary shortcut alone is not the verified route into the review editor. Open Phased Block Definitions and edit each block; compare membership and the imported cadence proposal, then save the reviewed definition. A missing/conflicting proposal requires an explicit controlled definition.

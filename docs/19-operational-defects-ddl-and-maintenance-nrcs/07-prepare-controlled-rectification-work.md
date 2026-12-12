@@ -1,9 +1,12 @@
 ---
 title: "Prepare controlled rectification work"
-sidebar_position: 7
 slug: prepare-controlled-rectification-work
 chapter: 19
 chapter_title: "Operational defects DDL and maintenance NRCs"
+sidebar_position: 5
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Prepare controlled rectification work"
 ---
 
 Have the instruction owner retain the exact reviewed instruction, revision, effectivity and source identity, then obtain its independent review and required approval. Verify actual material/tool/labour coverage separately; unknown physical resources are not zero. Planning must select the exact eligible work and its controlling aircraft/source through the supported package workflow.

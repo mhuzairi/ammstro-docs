@@ -1,9 +1,12 @@
 ---
 title: "Correct a rejected handover through a new revision"
-sidebar_position: 5
 slug: correct-a-rejected-handover-through-a-new-revision
 chapter: 14
 chapter_title: "External MRO handover and return"
+sidebar_position: 4
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Correct a rejected handover through a new revision"
 ---
 
 1. The authorized recorder selects **Reject handover**, enters the receiving representative, discrepancy reference and the actual rejection reason. Review the saved **REJECTED** status, reference and discrepancy. The package remains READY; receiving rejection does not accomplish its Task Orders.

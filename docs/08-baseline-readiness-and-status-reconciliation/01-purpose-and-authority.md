@@ -1,9 +1,11 @@
 ---
 title: "Purpose and authority"
-sidebar_position: 1
 slug: purpose-and-authority
 chapter: 8
 chapter_title: "Baseline readiness and status reconciliation"
+sidebar_position: 1
+pagination_prev: null
+pagination_next: "baseline-readiness-and-status-reconciliation/review-aircraft-currentness"
 ---
 
 Evidence status: VERIFIED IN TRAINING for the locked baseline, failed-source correction/resume and the separately completed canonical mixed-source catch-up. Independent current STSE/TRE fresh/reload checks preserve the original invalid and committed rows. MP cannot list status-update batches; use the owning Engineering/MOC/Records role. A committed batch does not clear unrelated currentness reasons.

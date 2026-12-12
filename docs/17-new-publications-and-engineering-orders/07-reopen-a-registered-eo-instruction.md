@@ -1,9 +1,11 @@
 ---
 title: "Reopen a registered EO instruction"
-sidebar_position: 7
 slug: reopen-a-registered-eo-instruction
 chapter: 17
 chapter_title: "New publications and Engineering Orders"
+sidebar_position: 10
+pagination_prev: "new-publications-and-engineering-orders/obtain-the-eo-s-separate-approval"
+pagination_next: "new-publications-and-engineering-orders/check-the-planning-instruction-handoff"
 ---
 
 1. Open Engineering → Task Cards → EO Task Cards. Find the exact EO and check its Task Card reference, aircraft applicability, retained TSF-003 file and Registered state. Already registered sources are not registered again.

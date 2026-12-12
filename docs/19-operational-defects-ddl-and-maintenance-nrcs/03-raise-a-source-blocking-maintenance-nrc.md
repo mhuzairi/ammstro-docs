@@ -1,9 +1,12 @@
 ---
 title: "Raise a source blocking maintenance NRC"
-sidebar_position: 3
 slug: raise-a-source-blocking-maintenance-nrc
 chapter: 19
 chapter_title: "Operational defects DDL and maintenance NRCs"
+sidebar_position: 8
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Raise a source blocking maintenance NRC"
 ---
 
 1. As Line, open **Maintenance**, select the intended package and open its exact source Task Order using **Details**. Select **Start** once. Verify **IN\_PROGRESS**; starting does not complete or sign the task.

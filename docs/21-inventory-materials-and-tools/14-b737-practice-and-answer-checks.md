@@ -1,9 +1,12 @@
 ---
 title: "B737 practice and answer checks"
-sidebar_position: 14
 slug: b737-practice-and-answer-checks
 chapter: 21
 chapter_title: "Inventory materials and tools"
+sidebar_position: 14
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · B737 practice and answer checks"
 ---
 
 Use the trainer-assigned saved examples for review; use a separate approved eligible fixture for new stock writes. Do not post an existing opening batch or delivery again.

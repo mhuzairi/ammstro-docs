@@ -1,9 +1,12 @@
 ---
 title: "First sign in and password recovery"
-sidebar_position: 1
 slug: first-sign-in-and-password-recovery
 chapter: 1
 chapter_title: "Administration and access"
+sidebar_position: 9
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · First sign in and password recovery"
 ---
 
 1. Obtain your organization identifier, username and a one-time code from the authorized administrator through your organization's approved private channel. The code expires 30 minutes after issuance and can be used once. Request a fresh code if it expires or is replaced.

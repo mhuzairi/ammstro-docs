@@ -1,9 +1,12 @@
 ---
 title: "Resolve an evidence open item through its owning review"
-sidebar_position: 6
 slug: resolve-an-evidence-open-item-through-its-owning-review
 chapter: 15
 chapter_title: "Tech Records review and closure"
+sidebar_position: 6
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Resolve an evidence open item through its owning review"
 ---
 
 **Responsible roles:** Line supplies the correction; independent Technical Records reviews it and resolves the corresponding open item. Keep the same Task Order, evidence requirement and original rejection trace.

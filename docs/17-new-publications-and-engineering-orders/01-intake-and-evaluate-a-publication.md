@@ -1,9 +1,11 @@
 ---
 title: "Intake and evaluate a publication"
-sidebar_position: 1
 slug: intake-and-evaluate-a-publication
 chapter: 17
 chapter_title: "New publications and Engineering Orders"
+sidebar_position: 1
+pagination_prev: null
+pagination_next: "new-publications-and-engineering-orders/continue-an-approved-pe-through-its-exact-action"
 ---
 
 **Purpose:** retain and evaluate new publications, approve the appropriate instruction, plan its work and accept evidence for the exact requirement.

@@ -1,9 +1,12 @@
 ---
 title: "Upload an already separated generic instruction"
-sidebar_position: 7
 slug: upload-an-already-separated-generic-instruction
 chapter: 5
 chapter_title: "Task Card library"
+sidebar_position: 4
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Upload an already separated generic instruction"
 ---
 
 Use this path for a controlled instruction that is already a separate PDF. It does not split a manufacturer's chapter or replace source approval.
@@ -53,3 +56,9 @@ Source reference: docs/E2E test instructions/02-amp-publication-and-task-card-se
 B737 observed answer: B23-70-SKA-S0002 opens the retained fictional CVR instruction. AUDITOR and TSE\_AMP independently repeat the original open/reload sequence; source bytes remain identical. UG-SYN-R01 belongs to its source declaration/catalogue metadata, not an invented viewer-header field. Separate Line history/source reads are in chapter 13. Package release metadata never substitutes for printed page revision/effectivity.
 
 The viewer displays the exact controlled reference; opening it creates no new source, AMP link, acceptance or canonical revision/supersession capability. If an older installation still shows its UUID, record the build/record/context and use the owning support workflow before scoring this reference-identification step as passed. Repair, source identity and independent reruns.
+
+{/* generated guide navigation */}
+
+### Related paths
+
+Continue with [Reconcile to AMP requirements](/guide/task-card-library/reconcile-to-amp-requirements) for the exact retained instruction.

@@ -1,9 +1,12 @@
 ---
 title: "Independent custody and certificate review"
-sidebar_position: 9
 slug: independent-custody-and-certificate-review
 chapter: 18
 chapter_title: "Physical components life and documents"
+sidebar_position: 8
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Independent custody and certificate review"
 ---
 
 For custody review, a separate authorized TRE/STSE opens the exact unit/version, selects **Review custody**, downloads the exact supporting version, inspects its bytes and metadata, acknowledges inspection, selects the actual outcome and records provenance and a reason/finding. Reopen the saved decision and history after reload.

@@ -1,9 +1,12 @@
 ---
 title: "Records rejection correction and acceptance"
-sidebar_position: 8
 slug: records-rejection-correction-and-acceptance
 chapter: 14
 chapter_title: "External MRO handover and return"
+sidebar_position: 8
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Records rejection correction and acceptance"
 ---
 
 1. Separate Tech Records opens the same return and compares the visible current result fields with the controlled DFP and issued scope.

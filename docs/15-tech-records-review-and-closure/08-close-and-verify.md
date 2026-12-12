@@ -1,9 +1,11 @@
 ---
 title: "Close and verify"
-sidebar_position: 8
 slug: close-and-verify
 chapter: 15
 chapter_title: "Tech Records review and closure"
+sidebar_position: 8
+pagination_prev: "tech-records-review-and-closure/verify-current-evidence-against-the-handoff-snapshot"
+pagination_next: "tech-records-review-and-closure/expected-result-and-next-owner"
 ---
 
 1. In Closure Gate, select Run Gate. Review every remaining blocker and resolve its source condition.

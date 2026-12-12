@@ -1,9 +1,11 @@
 ---
 title: "Keep the records distinct"
-sidebar_position: 1
 slug: keep-the-records-distinct
 chapter: 7
 chapter_title: "Inherited compliance and supporting publications"
+sidebar_position: 1
+pagination_prev: null
+pagination_next: "inherited-compliance-and-supporting-publications/review-the-inherited-population"
 ---
 
 **Purpose:** reconcile inherited obligations with their retained publications, applicability decisions and evidence.

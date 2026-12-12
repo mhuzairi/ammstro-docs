@@ -1,9 +1,12 @@
 ---
 title: "Sign out and verify the exercise"
-sidebar_position: 9
 slug: sign-out-and-verify-the-exercise
 chapter: 2
 chapter_title: "Orientation"
+sidebar_position: 9
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Sign out and verify the exercise"
 ---
 
 Use the account/avatar **Sign out** control. Confirm the login page returns; do not leave a privileged session for the next learner.

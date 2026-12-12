@@ -1,9 +1,12 @@
 ---
 title: "Review event triggered task authority"
-sidebar_position: 17
 slug: review-event-triggered-task-authority
 chapter: 11
 chapter_title: "Plan a Work Package"
+sidebar_position: 20
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Review event triggered task authority"
 ---
 
 A manually selected event task has a controlling event and approved AMP profile. In the saved scope, review **Event-triggered task authority**, its recorded revision/profile and the linked instruction. A periodic due status does not establish whether the triggering event applies. A retained published source can remain the recorded authority after a later revision supersedes it.

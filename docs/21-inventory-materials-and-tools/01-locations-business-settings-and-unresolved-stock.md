@@ -1,9 +1,11 @@
 ---
 title: "Locations business settings and unresolved stock"
-sidebar_position: 1
 slug: locations-business-settings-and-unresolved-stock
 chapter: 21
 chapter_title: "Inventory materials and tools"
+sidebar_position: 1
+pagination_prev: null
+pagination_next: "inventory-materials-and-tools/receive-and-import-exact-identities"
 ---
 
 **Purpose:** receive, locate, allocate and account for controlled stock, including its documents, condition and periodic controls.

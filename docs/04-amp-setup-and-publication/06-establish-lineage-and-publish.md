@@ -1,9 +1,11 @@
 ---
 title: "Establish lineage and publish"
-sidebar_position: 6
 slug: establish-lineage-and-publish
 chapter: 4
 chapter_title: "AMP setup and publication"
+sidebar_position: 6
+pagination_prev: "amp-setup-and-publication/configure-and-confirm"
+pagination_next: "amp-setup-and-publication/verify-the-result-and-hand-off"
 ---
 
 1. Open Task Lineage Review and assess the revision.

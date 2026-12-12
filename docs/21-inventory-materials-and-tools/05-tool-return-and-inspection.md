@@ -1,9 +1,11 @@
 ---
 title: "Tool return and inspection"
-sidebar_position: 5
 slug: tool-return-and-inspection
 chapter: 21
 chapter_title: "Inventory materials and tools"
+sidebar_position: 6
+pagination_prev: "inventory-materials-and-tools/set-supply-sources-reserve-and-issue"
+pagination_next: "inventory-materials-and-tools/verify-correct-and-hand-over"
 ---
 
 1. In **Tool Loans**, select the exact checkout. Inspect **Issued**, **Returned**, **Outstanding**, **Disposed returns**, due-back time and custody references.

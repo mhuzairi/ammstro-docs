@@ -1,9 +1,11 @@
 ---
 title: "Create and execute an EO"
-sidebar_position: 2
 slug: create-and-execute-an-eo
 chapter: 17
 chapter_title: "New publications and Engineering Orders"
+sidebar_position: 6
+pagination_prev: "new-publications-and-engineering-orders/continue-an-approved-pe-through-its-exact-action"
+pagination_next: "new-publications-and-engineering-orders/obtain-the-eo-s-separate-approval"
 ---
 
 1. On the exact unaccomplished action row, choose Create EO / engineering instruction and Create EO.

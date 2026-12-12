@@ -19,8 +19,11 @@ import os
 import re
 import shutil
 import sys
+from pathlib import Path
 
 import pymupdf
+
+from apply_navigation import apply as apply_navigation
 
 PDF, ROOT = sys.argv[1], sys.argv[2]
 REV = sys.argv[3] if len(sys.argv) > 3 else "current"
@@ -211,6 +214,7 @@ def main():
 
     els = read_docx(PDF) if PDF.lower().endswith(".docx") else read_pdf(PDF)
     finish(els)
+    apply_navigation(Path(ROOT))
 
 
 def read_pdf(path):
@@ -399,7 +403,7 @@ def finish(els):
         intro = link_fix(body_md(ch["intro"], folder), 1) if ch["intro"] else ""
         if intro:
             cat["link"]["description"] = re.sub(r"[*`\\]", "", intro)[:300]
-        with open(os.path.join(cdir, "_category_.json"), "w") as f:
+        with open(os.path.join(cdir, "_category_.json"), "w", encoding="utf-8") as f:
             json.dump(cat, f, indent=2)
         used = set()
         for ti, tp in enumerate(ch["topics"]):
@@ -414,12 +418,12 @@ def finish(els):
             front = (f"---\ntitle: \"{title}\"\nsidebar_position: {ti+1}\n"
                      f"slug: {slug}\n"
                      f"chapter: {num}\nchapter_title: \"{name}\"\n---\n\n")
-            with open(os.path.join(cdir, f"{ti+1:02d}-{slug}.md"), "w") as f:
+            with open(os.path.join(cdir, f"{ti+1:02d}-{slug}.md"), "w", encoding="utf-8") as f:
                 f.write(front + md.strip() + "\n")
             manifest.append({"chapter": num, "chapter_title": name, "topic": tp["title"],
                              "path": f"/guide/{url_dir(folder)}/{slug}"})
 
-    with open(os.path.join(ROOT, "src", "data", "manifest.json"), "w") as f:
+    with open(os.path.join(ROOT, "src", "data", "manifest.json"), "w", encoding="utf-8") as f:
         json.dump({"chapters": [{"num": n, "title": t, "path": f"/guide/{url_dir(fo)}"} for n, t, fo in meta],
                    "topics": manifest}, f, indent=2)
     print(f"chapters={len(chapters)} topics={len(manifest)} figures={fig_count}")

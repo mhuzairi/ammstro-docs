@@ -1,9 +1,11 @@
 ---
 title: "Capture and verify a backup"
-sidebar_position: 4
 slug: capture-and-verify-a-backup
 chapter: 24
 chapter_title: "Licensing backup and recovery"
+sidebar_position: 4
+pagination_prev: "licensing-backup-and-recovery/selecting-and-verifying-a-backup-destination"
+pagination_next: null
 ---
 
 1. Open **Backup & Restore**. Check deployment health, capture availability and the exact installation.
@@ -21,3 +23,9 @@ chapter_title: "Licensing backup and recovery"
 ![Verified backup and compatible restore impact](/img/guide/1.1/fig-115.jpg)
 
 <p className="figcaption"><strong>Figure 24.3</strong> Verified backup and compatible restore impact</p>
+
+{/* generated guide navigation */}
+
+### Related paths
+
+For an applicable recovery case, see [Understand a compatibility refusal](/guide/licensing-backup-and-recovery/understand-a-compatibility-refusal) and [Request and complete a controlled restore](/guide/licensing-backup-and-recovery/request-and-complete-a-controlled-restore).

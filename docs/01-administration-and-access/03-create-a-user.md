@@ -1,9 +1,11 @@
 ---
 title: "Create a user"
-sidebar_position: 3
 slug: create-a-user
 chapter: 1
 chapter_title: "Administration and access"
+sidebar_position: 2
+pagination_prev: "administration-and-access/purpose-and-responsibilities"
+pagination_next: "administration-and-access/assign-or-change-a-role"
 ---
 
 :::info[Before you begin]

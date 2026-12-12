@@ -1,9 +1,11 @@
 ---
 title: "Review applicability and route"
-sidebar_position: 4
 slug: review-applicability-and-route
 chapter: 7
 chapter_title: "Inherited compliance and supporting publications"
+sidebar_position: 4
+pagination_prev: "inherited-compliance-and-supporting-publications/retain-the-source-publication"
+pagination_next: "inherited-compliance-and-supporting-publications/reconcile-historical-accomplishment"
 ---
 
 1. Open Publication Evaluation for the source revision.

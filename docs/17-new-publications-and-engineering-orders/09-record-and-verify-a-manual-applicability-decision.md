@@ -1,9 +1,12 @@
 ---
 title: "Record and verify a manual applicability decision"
-sidebar_position: 9
 slug: record-and-verify-a-manual-applicability-decision
 chapter: 17
 chapter_title: "New publications and Engineering Orders"
+sidebar_position: 3
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Record and verify a manual applicability decision"
 ---
 
 Use a manual decision only after reviewing the actual publication source. Open its **Publication Evaluation**, then **Applicability & Ownership** and **Manual Decision**. Enter the exact aircraft ID, choose **APPLICABLE** or **NA**, and provide a source-specific basis. An N/A decision also needs its reason. Identify an assembly or component target only when the reviewed source supports that identity; unknown identities must remain blank.

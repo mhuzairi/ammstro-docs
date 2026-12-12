@@ -1,9 +1,12 @@
 ---
 title: "Record a sourced EO labour allowance"
-sidebar_position: 13
 slug: record-a-sourced-eo-labour-allowance
 chapter: 17
 chapter_title: "New publications and Engineering Orders"
+sidebar_position: 9
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Record a sourced EO labour allowance"
 ---
 
 Open the intended EO and choose **Resources**. Select **Labour**, enter the source reference, description, planned quantity and unit **MH**, then add once. Reopen the saved resource row and check the exact task reference. An independent package preview should show the same sourced allowance without a missing-labour warning.

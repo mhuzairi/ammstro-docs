@@ -1,9 +1,12 @@
 ---
 title: "Retain designated historical records"
-sidebar_position: 4
 slug: retain-designated-historical-records
 chapter: 3
 chapter_title: "Aircraft Phase In"
+sidebar_position: 4
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Retain designated historical records"
 ---
 
 The recorded B737 identity save opens Bulk Ingestion with the same saved session. This is the original intake milestone; the continuing cohort must resume its existing aircraft rather than repeat identity creation.

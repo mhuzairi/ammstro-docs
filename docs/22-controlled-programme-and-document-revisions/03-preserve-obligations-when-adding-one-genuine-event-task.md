@@ -1,9 +1,12 @@
 ---
 title: "Preserve obligations when adding one genuine event task"
-sidebar_position: 3
 slug: preserve-obligations-when-adding-one-genuine-event-task
 chapter: 22
 chapter_title: "Controlled programme and document revisions"
+sidebar_position: 3
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Preserve obligations when adding one genuine event task"
 ---
 
 For unchanged source rows, preserve programme-obligation identity through reviewed predecessor links. For a new event task, review its triggering event and intended instruction before creating its separate identity. Publication makes that task available; it does not perform the event or select it into a Work Package.

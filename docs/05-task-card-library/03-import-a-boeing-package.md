@@ -1,9 +1,12 @@
 ---
 title: "Import a Boeing package"
-sidebar_position: 3
 slug: import-a-boeing-package
 chapter: 5
 chapter_title: "Task Card library"
+sidebar_position: 3
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Import a Boeing package"
 ---
 
 1. Open Engineering → Task Cards.
@@ -45,3 +48,9 @@ The B737 fresh/reload checks show **39/39 files, 5346/5346 pages, 1079 detected,
 <p className="figcaption"><strong>Figure 05.2</strong> The same saved counts remain readable on a narrower display</p>
 
 Confirmed failure, repair and native rerun evidence.
+
+{/* generated guide navigation */}
+
+### Related paths
+
+Continue with [Reconcile to AMP requirements](/guide/task-card-library/reconcile-to-amp-requirements) for the exact retained instruction.

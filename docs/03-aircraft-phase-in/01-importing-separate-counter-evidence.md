@@ -1,9 +1,11 @@
 ---
 title: "Importing separate counter evidence"
-sidebar_position: 1
 slug: importing-separate-counter-evidence
 chapter: 3
 chapter_title: "Aircraft Phase In"
+sidebar_position: 3
+pagination_prev: "aircraft-phase-in/create-and-stage-a-phase-in-session"
+pagination_next: "aircraft-phase-in/validate-and-commit-the-baseline"
 ---
 
 1. Use Phase-In for the correct tenant, aircraft and source bundle. At upload and mapping, review airframe, engine position and APU ownership separately. Confirm the fitted physical serial and effective time for every component reading or dated Last Done fact. The displayed install position can change while the physical unit retains its own history.

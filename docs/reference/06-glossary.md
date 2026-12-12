@@ -1,9 +1,11 @@
 ---
 title: "Glossary"
-sidebar_position: 6
 slug: glossary
 chapter: 0
 chapter_title: "AMMS reference and learning paths"
+sidebar_position: 6
+pagination_prev: "reference/shared-state-and-evidence-concepts"
+pagination_next: "reference/common-problems-and-safe-recovery"
 ---
 
 | Term | Meaning in this guide |

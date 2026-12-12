@@ -1,9 +1,11 @@
 ---
 title: "Perform and record a Task Order"
-sidebar_position: 3
 slug: perform-and-record-a-task-order
 chapter: 13
 chapter_title: "Internal Line execution"
+sidebar_position: 4
+pagination_prev: "internal-line-execution/read-the-exact-instruction-from-a-task-order-reference"
+pagination_next: "internal-line-execution/hand-off-production"
 ---
 
 1. Open Maintenance and select the exact package in Workpackage Queue.
@@ -21,3 +23,9 @@ chapter_title: "Internal Line execution"
 7. Select Record Completion once. Wait for the result, then reopen the Task Order and verify DONE, performed readings, signatory and retained evidence.
 
 If completion is rejected, resolve the named qualification, counter, source or finding condition. After an uncertain response, inspect saved state before submitting again.
+
+{/* generated guide navigation */}
+
+### Related paths
+
+Use [Deal with findings](/guide/internal-line-execution/deal-with-findings) and the applicable [maintenance NRC workflow](/guide/operational-defects-ddl-and-maintenance-nrcs/raise-a-source-blocking-maintenance-nrc) when a finding arises. For evidence exceptions, see [Required evidence and a separately corrected reference](/guide/internal-line-execution/required-evidence-and-a-separately-corrected-reference).

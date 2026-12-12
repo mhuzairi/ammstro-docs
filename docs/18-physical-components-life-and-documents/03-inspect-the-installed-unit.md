@@ -1,9 +1,11 @@
 ---
 title: "Inspect the installed unit"
-sidebar_position: 3
 slug: inspect-the-installed-unit
 chapter: 18
 chapter_title: "Physical components life and documents"
+sidebar_position: 2
+pagination_prev: "physical-components-life-and-documents/physical-serial-and-fitted-component-history"
+pagination_next: "physical-components-life-and-documents/review-removal-and-installation-prerequisites"
 ---
 
 1. Open Engineering → Component Management → Installed Components for the selected aircraft.

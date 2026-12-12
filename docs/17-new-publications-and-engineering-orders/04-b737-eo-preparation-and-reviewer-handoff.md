@@ -1,9 +1,12 @@
 ---
 title: "B737 EO preparation and reviewer handoff"
-sidebar_position: 4
 slug: b737-eo-preparation-and-reviewer-handoff
 chapter: 17
 chapter_title: "New publications and Engineering Orders"
+sidebar_position: 14
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · B737 EO preparation and reviewer handoff"
 ---
 
 On the approved action, **Create EO** opens an unsaved inherited-context workspace. Check the exact aircraft/ownership and PE action before entering **EO Details**. **Save Draft** creates the EO identity; opening the workspace alone does not. For a separately prepared instruction, open **TSF-003 / Task Card**, select **Upload Completed PDF** and wait for **TASK CARD UPLOADED** and the filename. Reopen the EO under another session to verify retention. An AI draft or exported numbered text is distinct from the uploaded controlling artifact.

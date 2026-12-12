@@ -1,9 +1,12 @@
 ---
 title: "Move physical stock and correct a transfer"
-sidebar_position: 6
 slug: move-physical-stock-and-correct-a-transfer
 chapter: 21
 chapter_title: "Inventory materials and tools"
+sidebar_position: 7
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Move physical stock and correct a transfer"
 ---
 
 1. In the exact **Stock by Location** row, select **Move stock**. Check the internal lot/unit ID and source location, then choose the destination, quantity, actual time, reason and reference.

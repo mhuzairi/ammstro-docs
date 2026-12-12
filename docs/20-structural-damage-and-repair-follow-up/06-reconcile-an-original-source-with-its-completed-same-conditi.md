@@ -1,9 +1,12 @@
 ---
 title: "Reconcile an original source with its completed same condition follow up"
-sidebar_position: 6
 slug: reconcile-an-original-source-with-its-completed-same-conditi
 chapter: 20
 chapter_title: "Structural damage and repair follow up"
+sidebar_position: 6
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Reconcile an original source with its completed same condition follow up"
 ---
 
 Use this route only where the original deferred-defect source and separate NRC case describe the same retained condition. The original needs its own reviewed Cat A permanent within-SRM assessment. Other repair/RI obligations and conflicting work or EO bindings keep their normal routes.

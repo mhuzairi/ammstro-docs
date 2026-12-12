@@ -1,9 +1,12 @@
 ---
 title: "Include an approved one time EO"
-sidebar_position: 16
 slug: include-an-approved-one-time-eo
 chapter: 11
 chapter_title: "Plan a Work Package"
+sidebar_position: 19
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Include an approved one time EO"
 ---
 
 An approved one-time EO can require explicit work selection without a periodic due date. Check its active instruction, applicable aircraft and exact publication requirement. Do not add an interval to make it appear due.

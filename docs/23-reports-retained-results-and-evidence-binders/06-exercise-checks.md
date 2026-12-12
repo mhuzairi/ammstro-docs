@@ -1,9 +1,12 @@
 ---
 title: "Exercise checks"
-sidebar_position: 6
 slug: exercise-checks
 chapter: 23
 chapter_title: "Reports retained results and evidence binders"
+sidebar_position: 6
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Exercise checks"
 ---
 
 Retain the private definition, explicit snapshot, correct CSV/XLSX and one two-file binder. Explain preview versus retained run, result hash versus file checksum, private ownership versus functional role, and historical attachments versus accepted operational data.

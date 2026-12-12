@@ -1,9 +1,11 @@
 ---
 title: "Prepare the matrix"
-sidebar_position: 1
 slug: prepare-the-matrix
 chapter: 6
 chapter_title: "Task resource requirements"
+sidebar_position: 1
+pagination_prev: null
+pagination_next: "task-resource-requirements/import-and-reconcile"
 ---
 
 **Purpose:** retain reviewed task requirements, reconcile the exact instruction/resource binding and pass truthful demand to Planning, PPC and Stores.

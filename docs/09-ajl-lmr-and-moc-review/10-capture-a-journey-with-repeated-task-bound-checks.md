@@ -1,9 +1,12 @@
 ---
 title: "Capture a journey with repeated task bound checks"
-sidebar_position: 10
 slug: capture-a-journey-with-repeated-task-bound-checks
 chapter: 9
 chapter_title: "AJL LMR and MOC review"
+sidebar_position: 4
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Capture a journey with repeated task bound checks"
 ---
 
 1. Select the applicable counter profile and retain the source through **AJL Entries**. Enter each flight sector separately using selected airport references and actual UTC dates/times. Save the sectors before linking their maintenance evidence.

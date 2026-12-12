@@ -1,9 +1,11 @@
 ---
 title: "Selecting and verifying a backup destination"
-sidebar_position: 1
 slug: selecting-and-verifying-a-backup-destination
 chapter: 24
 chapter_title: "Licensing backup and recovery"
+sidebar_position: 3
+pagination_prev: null
+pagination_next: "licensing-backup-and-recovery/capture-and-verify-a-backup"
 ---
 
 In the Platform Owner console open **Backup & Restore**. Existing Local/Server Storage and S3 policies remain available with their current workflow. For a new approved destination, use the relevant card and keep the test and verification evidence with the backup record.

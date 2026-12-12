@@ -1,9 +1,12 @@
 ---
 title: "Confirm the DDL rectification context"
-sidebar_position: 6
 slug: confirm-the-ddl-rectification-context
 chapter: 19
 chapter_title: "Operational defects DDL and maintenance NRCs"
+sidebar_position: 4
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Confirm the DDL rectification context"
 ---
 
 1. As the authorized MOC reviewer, open **Operations → Findings & DDL → DDL** and select the exact record. Check its aircraft, originating finding, current state and dispatch impact.

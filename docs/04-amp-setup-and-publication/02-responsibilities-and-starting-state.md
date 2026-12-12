@@ -1,9 +1,11 @@
 ---
 title: "Responsibilities and starting state"
-sidebar_position: 2
 slug: responsibilities-and-starting-state
 chapter: 4
 chapter_title: "AMP setup and publication"
+sidebar_position: 1
+pagination_prev: null
+pagination_next: "amp-setup-and-publication/import-the-draft"
 ---
 
 Engineering prepares the programme; an authorized reviewer confirms its control decisions. TSE\_AMP can prepare/edit within the inspected task-control rules. STSE, CAMO\_HEAD or SYSADMIN can confirm those task controls; publication authorization and other action-specific checks remain separate.

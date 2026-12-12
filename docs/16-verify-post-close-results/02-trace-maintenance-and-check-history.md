@@ -1,9 +1,11 @@
 ---
 title: "Trace maintenance and check history"
-sidebar_position: 2
 slug: trace-maintenance-and-check-history
 chapter: 16
 chapter_title: "Verify post close results"
+sidebar_position: 2
+pagination_prev: "verify-post-close-results/verify-the-closed-package-and-delivery"
+pagination_next: "verify-post-close-results/compare-last-done-and-forecast"
 ---
 
 1. Open **Fleet**, select the same aircraft and inspect **Maintenance Control History**. Let loading finish before entering the package reference and selecting **Apply**.

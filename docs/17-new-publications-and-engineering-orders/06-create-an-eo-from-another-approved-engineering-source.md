@@ -1,9 +1,12 @@
 ---
 title: "Create an EO from another approved engineering source"
-sidebar_position: 6
 slug: create-an-eo-from-another-approved-engineering-source
 chapter: 17
 chapter_title: "New publications and Engineering Orders"
+sidebar_position: 7
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Create an EO from another approved engineering source"
 ---
 
 Use this branch when an instruction has its own approved source authority. Confirm that authority and aircraft context before entry. A source EO preserves that lineage; it does not create a Technical Publication, PE or Directive.

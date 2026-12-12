@@ -1,9 +1,12 @@
 ---
 title: "Reopen a retained pack without repeating handover"
-sidebar_position: 10
 slug: reopen-a-retained-pack-without-repeating-handover
 chapter: 14
 chapter_title: "External MRO handover and return"
+sidebar_position: 9
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Reopen a retained pack without repeating handover"
 ---
 
 Select the exact package and its retained BOW revision. Read the revision, scope hash, generation identity/time, issue record, receiving decision, current returned file/result versions, reconciliation and Records decision. Open the supported retained print view where available. Snapshot generation and issue are different saved events.

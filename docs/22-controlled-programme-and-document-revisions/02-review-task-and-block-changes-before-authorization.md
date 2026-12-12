@@ -1,9 +1,11 @@
 ---
 title: "Review task and block changes before authorization"
-sidebar_position: 2
 slug: review-task-and-block-changes-before-authorization
 chapter: 22
 chapter_title: "Controlled programme and document revisions"
+sidebar_position: 2
+pagination_prev: "controlled-programme-and-document-revisions/revise-the-amp"
+pagination_next: null
 ---
 
 Compare added/removed tasks, interval changes, block membership and cadence against the active source. Review every simulation impact; an Amber result requires a source-based decision. A phased block remains atomic where the programme defines it that way. Review aircraft serviceability independently of the draft's prospective coverage.

@@ -1,9 +1,12 @@
 ---
 title: "B737 exercise and expected outcomes"
-sidebar_position: 8
 slug: b737-exercise-and-expected-outcomes
 chapter: 4
 chapter_title: "AMP setup and publication"
+sidebar_position: 8
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · B737 exercise and expected outcomes"
 ---
 
 Use the training decision worksheet. Ten block cadence proposals have complete member evidence;8A uses an explicitly declared fictional2,000 FH block definition because only37of38member intervals are supplied. This does not change source task intervals.1D and 2D remain separate checks.

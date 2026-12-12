@@ -1,9 +1,11 @@
 ---
 title: "Understand the working areas"
-sidebar_position: 3
 slug: understand-the-working-areas
 chapter: 2
 chapter_title: "Orientation"
+sidebar_position: 2
+pagination_prev: "orientation/begin-in-the-correct-context"
+pagination_next: "orientation/read-state-before-acting"
 ---
 
 | Area | Main question |

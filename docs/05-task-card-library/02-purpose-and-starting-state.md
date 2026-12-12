@@ -1,9 +1,11 @@
 ---
 title: "Purpose and starting state"
-sidebar_position: 2
 slug: purpose-and-starting-state
 chapter: 5
 chapter_title: "Task Card library"
+sidebar_position: 1
+pagination_prev: null
+pagination_next: "task-card-library/current-workflow-controls"
 ---
 
 Engineering maintains the controlled instructions that users open during execution. An AMP source requirement and its instruction are related but distinct: one MPD item may need several Task Cards, and one card may support several items. Do not force a one-to-one match to simplify counts.

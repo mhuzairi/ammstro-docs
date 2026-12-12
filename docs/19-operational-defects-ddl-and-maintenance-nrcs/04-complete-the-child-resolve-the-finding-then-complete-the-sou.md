@@ -1,9 +1,12 @@
 ---
 title: "Complete the child resolve the finding then complete the source"
-sidebar_position: 4
 slug: complete-the-child-resolve-the-finding-then-complete-the-sou
 chapter: 19
 chapter_title: "Operational defects DDL and maintenance NRCs"
+sidebar_position: 9
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Complete the child resolve the finding then complete the source"
 ---
 
 1. Inspect the source completion gate while its blocking finding is open. A refused completion must leave the source IN\_PROGRESS; opening a completion form does not establish a signature.

@@ -1,9 +1,12 @@
 ---
 title: "B737 exercise and expected outcomes"
-sidebar_position: 9
 slug: b737-exercise-and-expected-outcomes
 chapter: 3
 chapter_title: "Aircraft Phase In"
+sidebar_position: 9
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · B737 exercise and expected outcomes"
 ---
 
 Use the workbook's source inventory and authorized filtered HTC copy. The retained original baseline has 52,018.72 FH/30,114 FC,1,559 imported LDND rows,1,051 inherited compliance records and 808 components. These are frozen import facts, not the current operational readings or a claim of known physical-unit life. A historical warning count can remain **Not recorded**.

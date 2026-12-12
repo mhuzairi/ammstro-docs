@@ -1,9 +1,11 @@
 ---
 title: "Controlled changes and handoff"
-sidebar_position: 5
 slug: controlled-changes-and-handoff
 chapter: 5
 chapter_title: "Task Card library"
+sidebar_position: 6
+pagination_prev: "task-card-library/reconcile-to-amp-requirements"
+pagination_next: null
 ---
 
 The current Task Card library displays revision metadata and linking controls, but provides no supported canonical Task Card revision/supersession journey. Do not upload the same active reference to try to replace it: duplicate-reference validation is a safeguard, not a revision process. Retain the existing instruction and refer a changed source to Engineering under the organization’s document-control procedure. A change cannot be treated as effective in AMMS until a supported path and its impact on issued work are established.

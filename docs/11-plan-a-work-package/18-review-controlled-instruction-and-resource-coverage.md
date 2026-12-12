@@ -1,9 +1,11 @@
 ---
 title: "Review controlled instruction and resource coverage"
-sidebar_position: 18
 slug: review-controlled-instruction-and-resource-coverage
 chapter: 11
 chapter_title: "Plan a Work Package"
+sidebar_position: 4
+pagination_prev: "plan-a-work-package/create-the-draft"
+pagination_next: "plan-a-work-package/read-labour-totals-correctly"
 ---
 
 Before submission, reopen the saved Draft's instruction and bill preview. Compare every AMP, EO, special-request and physical-unit item with its exact controlled source, revision and PDF. Resolve missing or ambiguous instruction matches through Engineering's supported binding/review process; do not choose a filename by convenience or reimport accepted data.

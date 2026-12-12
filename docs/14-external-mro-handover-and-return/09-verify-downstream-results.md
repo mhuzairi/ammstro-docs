@@ -1,9 +1,11 @@
 ---
 title: "Verify downstream results"
-sidebar_position: 9
 slug: verify-downstream-results
 chapter: 14
 chapter_title: "External MRO handover and return"
+sidebar_position: 10
+pagination_prev: null
+pagination_next: null
 ---
 
 Continue chapter 16. In **Maintenance → Closed history**, open this package, expand **Additional details** and review **Post-Close Audit**. If delivery is PENDING and the authorized **Retry post-close updates** action is offered, use it and verify COMPLETED after reload. Do not reclose or reimport the work.

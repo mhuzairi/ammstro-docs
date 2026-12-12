@@ -1,9 +1,12 @@
 ---
 title: "Reserve release and cancel an unperformed OOP activation"
-sidebar_position: 15
 slug: reserve-release-and-cancel-an-unperformed-oop-activation
 chapter: 11
 chapter_title: "Plan a Work Package"
+sidebar_position: 15
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Reserve release and cancel an unperformed OOP activation"
 ---
 
 Programme OOP activations use **OOP Work** and its dedicated reservation controls. First prepare an appropriate Draft Work Package with its legitimate scheduled scope. The generic wizard's compliance/component/DDL pool is a separate route.

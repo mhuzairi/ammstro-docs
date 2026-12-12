@@ -1,9 +1,11 @@
 ---
 title: "Verify an accepted change"
-sidebar_position: 6
 slug: verify-an-accepted-change
 chapter: 10
 chapter_title: "Read LDND and Forecast"
+sidebar_position: 5
+pagination_prev: "read-ldnd-and-forecast/review-forecast"
+pagination_next: "read-ldnd-and-forecast/verify-and-hand-off-to-planning"
 ---
 
 1. Identify the exact accepted AJL/correction or completed maintenance source that should affect the view.

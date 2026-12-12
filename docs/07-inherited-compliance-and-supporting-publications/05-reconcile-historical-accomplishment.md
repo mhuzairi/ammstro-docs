@@ -1,9 +1,11 @@
 ---
 title: "Reconcile historical accomplishment"
-sidebar_position: 5
 slug: reconcile-historical-accomplishment
 chapter: 7
 chapter_title: "Inherited compliance and supporting publications"
+sidebar_position: 6
+pagination_prev: "inherited-compliance-and-supporting-publications/review-applicability-and-route"
+pagination_next: "inherited-compliance-and-supporting-publications/completion-and-handoff"
 ---
 
 Record the actual external work reference as provenance, including an external EO where one existed. Do not manufacture an AMMS EO solely to represent previously performed work.

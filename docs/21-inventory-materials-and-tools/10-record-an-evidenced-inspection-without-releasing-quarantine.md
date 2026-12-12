@@ -1,9 +1,12 @@
 ---
 title: "Record an evidenced inspection without releasing quarantine"
-sidebar_position: 10
 slug: record-an-evidenced-inspection-without-releasing-quarantine
 chapter: 21
 chapter_title: "Inventory materials and tools"
+sidebar_position: 11
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Record an evidenced inspection without releasing quarantine"
 ---
 
 1. Open **Stock Controls → Control requirement**. Select the existing requirement for the exact part/serial and inspect its original source reference.

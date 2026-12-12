@@ -1,9 +1,11 @@
 ---
 title: "Create and stage a Phase In session"
-sidebar_position: 3
 slug: create-and-stage-a-phase-in-session
 chapter: 3
 chapter_title: "Aircraft Phase In"
+sidebar_position: 2
+pagination_prev: "aircraft-phase-in/prepare-the-source-and-authority"
+pagination_next: "aircraft-phase-in/importing-separate-counter-evidence"
 ---
 
 1. Open Phase-In. In the verified empty training installation, this opens the Phase-In Pipeline directly at Identity & Baseline, with No Active Session. The old runbook's New Phase-In button is not present in this state.
@@ -27,3 +29,9 @@ chapter_title: "Aircraft Phase In"
 10. Wait for the staged manifest analysis to complete. Review each category, mapping and blocker before ingestion. Refresh Manifest or reload/resume to confirm saved rows; repeating the same filename/content must retain its upload identity. If a request fails, preserve the draft and report its visible error rather than bypassing staging.
 
 11. Check engine/APU directive ownership, QEC/APU/component attachment and assembly identifiers against source evidence. A filename or position label alone does not prove physical continuity.
+
+{/* generated guide navigation */}
+
+### Related paths
+
+At staging and mapping, review [separate counter and physical identity evidence](/guide/aircraft-phase-in/importing-separate-counter-evidence) before ingestion. For an interrupted or refused draft, see [Resume and correct safely](/guide/aircraft-phase-in/resume-and-correct-safely). See [Retain designated historical records](/guide/aircraft-phase-in/retain-designated-historical-records) for the applicable source-retention branch.
