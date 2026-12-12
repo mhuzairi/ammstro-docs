@@ -1,0 +1,10 @@
+{
+  "label": "8. Baseline readiness and status reconciliation",
+  "position": 9,
+  "link": {
+    "type": "generated-index",
+    "title": "8. Baseline readiness and status reconciliation",
+    "slug": "/baseline-readiness-and-status-reconciliation",
+    "description": "Evidence status: VERIFIED IN TRAINING for the locked baseline, failed-source correction/resume and the separately completed canonical mixed-source catch-up. Independent current STSE/TRE fresh/reload checks preserve the original invalid and committed rows. MP cannot list status-update batches; use th"
+  }
+}

@@ -1,0 +1,19 @@
+---
+title: "Continue an approved PE through its exact action"
+sidebar_position: 11
+slug: continue-an-approved-pe-through-its-exact-action
+chapter: 17
+chapter_title: "New publications and Engineering Orders"
+---
+
+Reopen the saved PE after independent approval and confirm **Approved**. The B737 Part 1 example retains its exact source requirement and planned0.10 MH; monetary values are still unknown. Approval is separate from completing work.
+
+In **Action Plan**, use **Create EO** on the intended Part 1 action. Review the inherited PE/action context and the one-time document-change scope, then save one draft. After that draft exists, use the same action's **Open EO** link. Wait for the EO workspace to finish loading and verify its reference before editing or capturing the screen. **Create Another EO** is not a reload action.
+
+![Independent STSE reopens the exact linked Part 1 EO draft after reload](/img/guide/p131-1.jpg)
+
+<p className="figcaption"><strong>Figure 17.8</strong> Independent STSE reopens the exact linked Part 1 EO draft after reload</p>
+
+The retained B737 result is PE72907dd9-eae4-40b8-9f97-4fb1bd819404 approved by the separate CAMO account, and EO-20261027165435-72907D, shown in **Draft** at this intermediate handoff and subsequently activated below. Its exact Part 1 action points to requirementPUB-REQ- 3BEA1119DFA64EAAA428729DCC63B081. Part 2 still has no action, work or credit. Complete the EO's controlled TSF-003 / task-card instruction, resource review and separate approval chain before planning or certifying its work.
+
+Observed approval and exact draft handoff.

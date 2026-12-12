@@ -1,0 +1,10 @@
+{
+  "label": "6. Task resource requirements",
+  "position": 7,
+  "link": {
+    "type": "generated-index",
+    "title": "6. Task resource requirements",
+    "slug": "/task-resource-requirements",
+    "description": "Purpose: retain reviewed task requirements, reconcile the exact instruction/resource binding and pass truthful demand to Planning, PPC and Stores.\n\nResponsible roles: AMP/Engineering authors import and reconcile requirements; authorized Engineering reviewers confirm source bindings; MP/PPC review pa"
+  }
+}
