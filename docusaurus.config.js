@@ -82,6 +82,7 @@ const config = {
           {to: '/guide/reference/learning-paths-by-responsibility', label: 'Learning paths', position: 'left'},
           {to: '/guide/reference/glossary', label: 'Glossary', position: 'left'},
           {to: '/guide/reference/common-problems-and-safe-recovery', label: 'Troubleshooting', position: 'left'},
+          {to: '/mcp-server', label: 'MCP', position: 'right'},
           {type: 'docsVersionDropdown', position: 'right'},
           {href: 'pathname:///AMMS_User_Guide_Rev_1_1.pdf', label: 'PDF', position: 'right'},
           {href: 'https://ammstro.com', label: 'ammstro.com', position: 'right'},
