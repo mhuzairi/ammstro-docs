@@ -61,8 +61,9 @@ Add it as a custom connector and **sign in with GitHub** when prompted. Anyone e
 | `whoami` | Shows your GitHub account and whether you may propose updates. |
 | `start_revision_upload` | Gives you a private, 60-minute link to upload the new Word file (and optional PDF). |
 | `list_changes` / `get_change` | Follow proposals: conversion report, preview link, review status. |
+| `publish_change` | Publish a proposal to the live site once its conversion has passed. |
 
-Every upload becomes a **pull request**. It's converted automatically, the previous revision is archived, and a preview is built. **Nothing is published until the guide owner approves it on GitHub.** Editors can't publish.
+Every upload becomes a **pull request**. It's converted automatically, the previous revision is archived, and a preview is built. **Nothing is live until it is published.** Check the preview first. Every publication is recorded on GitHub with who published it.
 
 ## Try asking
 

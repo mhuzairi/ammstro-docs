@@ -1,7 +1,7 @@
 // MCP server for guide editors: everything the public server has, plus tools to PROPOSE changes.
 // Endpoint: https://docs.ammstro.com/mcp/editor  (OAuth; GitHub collaborators with write access only)
-// Nothing here can publish: proposals become pull requests, and the `protect-main` ruleset
-// requires the guide owner's approval before anything reaches docs.ammstro.com.
+// Proposals become pull requests. publish_change merges one; GitHub's `protect-main` ruleset decides
+// whether this editor may merge without an approving review (repo admins and the Write role may bypass).
 const {INDEX, READ_TOOLS, SERVER, INSTRUCTIONS, RpcError, makeHandler} = require('./_lib/mcp-core');
 const {SITE, REPO, EDITOR_RESOURCE, seal, open, gh, editorPermission} = require('./_lib/auth');
 const REVISION = require('../revision.json');
@@ -76,8 +76,8 @@ const EDITOR_TOOLS = [
         github_login: who.login,
         repository_permission: who.permission,
         can_propose_updates: who.allowed,
-        can_publish: false,
-        note: 'Proposals become pull requests; only the guide owner can approve and publish them.',
+        can_publish: who.allowed,
+        note: 'Proposals become pull requests. Publish them with publish_change once the conversion check has passed and you have reviewed the preview.',
         current_revision: REVISION,
       };
     },
@@ -88,8 +88,8 @@ const EDITOR_TOOLS = [
     description:
       'Start submitting a new revision of the AMMS user guide from its Word (.docx) source. Returns a private upload link ' +
       '(valid 60 minutes) that the user opens in a browser to upload the .docx and, optionally, the matching PDF. ' +
-      'The upload opens a pull request; an automated job converts it to web pages and builds a preview, and the guide owner ' +
-      'must approve before it is published. Tell the user to open the link themselves and not to share it.',
+      'The upload opens a pull request; an automated job converts it to web pages and builds a preview. Nothing is live until ' +
+      'the change is published (publish_change). Tell the user to open the link themselves and not to share it.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -117,7 +117,7 @@ const EDITOR_TOOLS = [
           'Open the upload link in a browser (it is tied to your GitHub account; do not share it).',
           'Choose the .docx (required) and the PDF export (optional; generated automatically if omitted).',
           'A pull request is opened; conversion and a preview take about 3–5 minutes.',
-          'Use list_changes to follow it. The guide owner reviews and publishes.',
+          'Use list_changes to follow it, review the preview, then publish_change to put it live.',
         ],
       };
     },
@@ -179,6 +179,52 @@ const EDITOR_TOOLS = [
       };
     },
   },
+  {
+    name: 'publish_change',
+    title: 'Publish a proposed change',
+    description:
+      'Merge a proposal into the live guide (docs.ammstro.com and both MCP servers update in about a minute). ' +
+      'Refuses unless the conversion check has passed. Confirm with the user and make sure they have looked at the preview first.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        number: {type: 'integer', minimum: 1, description: 'Pull request number from list_changes'},
+        note: {type: 'string', maxLength: 500, description: 'Optional publication note recorded on the merge commit'},
+      },
+      required: ['number'],
+    },
+    annotations: {readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: false},
+    run: async ({number, note}, ctx) => {
+      const who = await requireEditor(ctx);
+      const pr = await gh(`/repos/${REPO.owner}/${REPO.name}/pulls/${number}`, ctx.gh);
+      if (pr.merged_at) return {number, status: 'already published', url: pr.html_url};
+      if (pr.state !== 'open') throw new RpcError(-32602, `#${number} is closed and cannot be published.`);
+      if (pr.base.ref !== 'main') throw new RpcError(-32602, `#${number} does not target main.`);
+      const {conversion} = await previewFor(pr, ctx.gh);
+      const touchesSource = (await gh(`/repos/${REPO.owner}/${REPO.name}/pulls/${number}/files?per_page=100`, ctx.gh)).some((f) => f.filename.startsWith('source/'));
+      if (touchesSource && (!conversion || conversion.conclusion !== 'success')) {
+        throw new RpcError(-32602, `Conversion for #${number} has not passed yet (${conversion ? conversion.status + '/' + (conversion.conclusion || 'pending') : 'not started'}). Wait for it, then try again.`);
+      }
+      try {
+        const m = await gh(`/repos/${REPO.owner}/${REPO.name}/pulls/${number}/merge`, ctx.gh, {
+          method: 'PUT',
+          body: JSON.stringify({
+            merge_method: 'merge',
+            sha: pr.head.sha,
+            commit_title: `Publish: ${pr.title} (#${number})`,
+            commit_message: `Published by @${who.login} via the MCP editor.${note ? '\n\n' + note : ''}`,
+          }),
+        });
+        return {number, status: 'published', merge_commit: m.sha, live_in: 'about 1–2 minutes', site: SITE, url: pr.html_url};
+      } catch (e) {
+        if (e.status === 405 || e.status === 403) {
+          throw new RpcError(-32001, `GitHub refused to merge #${number}: ${e.message.replace(/^GitHub \d+: /, '')}. It may need the guide owner's approval.`);
+        }
+        if (e.status === 409) throw new RpcError(-32001, `#${number} changed while publishing; check list_changes and try again.`);
+        throw e;
+      }
+    },
+  },
 ];
 
 module.exports = makeHandler({
@@ -186,8 +232,8 @@ module.exports = makeHandler({
   serverInfo: {...SERVER, name: 'ammstro-docs-editor', title: 'AMMS user guide (editor)'},
   instructions:
     INSTRUCTIONS +
-    ' As a signed-in editor you can also propose a new revision with start_revision_upload and follow proposals with list_changes/get_change. ' +
-    'Editors cannot publish: the guide owner approves every change on GitHub.',
+    ' As a signed-in editor you can also propose a new revision with start_revision_upload, follow proposals with list_changes/get_change, ' +
+    'and publish one with publish_change after the user has reviewed its preview. Always confirm with the user before publishing.',
   description: `MCP editor endpoint for the AMMS user guide (${EDITOR_RESOURCE}). Requires GitHub sign-in as a repository collaborator.`,
   authenticate,
 });

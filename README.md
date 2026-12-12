@@ -19,4 +19,5 @@ npm start
 ## MCP server
 `api/mcp.js` serves the guide to AI assistants at **https://docs.ammstro.com/mcp** (Streamable HTTP, read-only).
 Its index `api/_data/docs-index.json` is regenerated from `docs/` on every build (`npm run mcp-index` to do it by hand).
+Editors (repo collaborators) can propose and publish revisions via /mcp/editor (GitHub sign-in).
 Connection instructions for users: https://docs.ammstro.com/mcp-server
