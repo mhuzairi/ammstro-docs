@@ -6,7 +6,7 @@ chapter: 24
 chapter_title: "Licensing backup and recovery"
 ---
 
-Explain the distinction between a tenant role and module entitlement. Record one accepted backup job, successful integrity and compatible impact, then explain why the older-sequence example remains refused. In the supervised restore exercise, record the exact request, independent approval, final status and post- restart business/document comparisons.
+Explain the distinction between a tenant role and module entitlement. Record one accepted backup job, successful integrity and compatible impact, then explain why the older-sequence example remains refused. In the supervised restore exercise, record the exact request, independent approval, final status and post-restart business/document comparisons.
 
 Capture licence/grant status, backup history, compatibility/confirmations, the exact final recovery status and restored evidence. Exclude passwords, private keys, credential files and protected operator secrets from screenshots.
 
@@ -18,7 +18,7 @@ Sources: docs/runbooks/licensing\_runbook.md; docs/runbooks/backup\_restore\_run
 
 Backup includes the deployment database and its managed files. A rejected metadata-only intake may remain in the database without stored document bytes. Its retained browser reference is not a PDF. Where the strict rejected-source checks establish that no accepted or other live use exists, the package inventory declares the record non-custodial and explicitly says content was not captured. Other unsupported references and missing managed files continue to block capture.
 
-![Successful current-schema capture with earlier failed attempts retained](/img/guide/p181-1.jpg)
+![Successful current-schema capture with earlier failed attempts retained](/img/guide/fig-117.jpg)
 
 <p className="figcaption"><strong>Figure 24.5</strong> Successful current-schema capture with earlier failed attempts retained</p>
 
@@ -26,15 +26,15 @@ The final28 October 2026 populated backup contains 1262 managed files and 1216 r
 
 Immediately after restore,133of136checked cohorts match exactly; only policy-refresh timestamps, the successful licence recovery-safety audit and the advancing verified clock differ. After functional history/download checks,130remain exact: the additional differences are 7normal document-access audit events with matching inbox records and2managed-file integrity-check timestamps. No existing audit/history row was removed or rewritten. Installed licences, users, roles/bindings, maintenance, stock and component history are exact. The cutover retained the highest verified time,12:17:54.772833 UTC, and subsequent normal use advanced it. Ordinary restart did not renew the20 November2026licence.
 
-![Final populated backup passes integrity and compatibility for all four tenants](/img/guide/p182-1.jpg)
+![Final populated backup passes integrity and compatibility for all four tenants](/img/guide/fig-118.jpg)
 
 <p className="figcaption"><strong>Figure 24.6</strong> Final populated backup passes integrity and compatibility for all four tenants</p>
 
-![Exact independently approved request is COMPLETE after native owner reauthentication](/img/guide/p183-1.jpg)
+![Exact independently approved request is COMPLETE after native owner reauthentication](/img/guide/fig-119.jpg)
 
 <p className="figcaption"><strong>Figure 24.7</strong> Exact independently approved request is COMPLETE after native owner reauthentication</p>
 
-![Restored historical custody decisions and immutable versions remain available](/img/guide/p184-1.jpg)
+![Restored historical custody decisions and immutable versions remain available](/img/guide/fig-120.jpg)
 
 <p className="figcaption"><strong>Figure 24.8</strong> Restored historical custody decisions and immutable versions remain available</p>
 

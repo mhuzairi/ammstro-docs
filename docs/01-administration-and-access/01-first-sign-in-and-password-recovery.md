@@ -18,6 +18,6 @@ For assisted recovery, the tenant administrator opens **Administration**, finds 
 
 Use this chapter to create an account, assign an existing role and aircraft scope, verify access and manage account status. Account status, role-binding status and professional maintenance qualification are separate controls. The B737 examples use fictional training accounts.
 
-![The staff sign-in recovery form. Request the one-time code through your approved private channel.](/img/guide/p011-1.png)
+![The staff sign-in recovery form. Request the one-time code through your approved private channel.](/img/guide/fig-001.png)
 
 <p className="figcaption"><strong>Figure 01.1</strong> The staff sign-in recovery form. Request the one-time code through your approved private channel.</p>

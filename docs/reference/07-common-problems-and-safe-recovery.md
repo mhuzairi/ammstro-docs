@@ -15,7 +15,7 @@ chapter_title: "AMMS reference and learning paths"
 | Unknown baseline/component counter | Keep unresolved and obtain the authoritative source; do not use zero or airframe values as substitutes |
 | Due task absent from Planning | Inspect applicability, active programme, accepted baseline, fresh calculation, task control and existing reservation; do not force due status |
 | Work Package cannot start | Read route, controller, start/BCLH, generated tasks, resource and other blockers; resolve the owning condition |
-| Task cannot complete | Check required performed values, exact current qualification, source- blocking findings and evidence; do not use another actor to bypass the denial |
+| Task cannot complete | Check required performed values, exact current qualification, source-blocking findings and evidence; do not use another actor to bypass the denial |
 | Records/closure blocked | Inspect saved pack, task terminal states, findings/OIL, withdrawal decisions, required evidence and verification |
 | Stock present but unavailable | Inspect exact location, expiry/condition, commitments, inspection hold and source eligibility; physical presence is not availability |
 | Returned tool stays held | Inspect exact returned portion and pending/failed return inspection; do not repost the receipt or use a generic stock adjustment |

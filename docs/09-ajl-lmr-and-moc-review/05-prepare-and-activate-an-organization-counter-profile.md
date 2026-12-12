@@ -22,6 +22,6 @@ Use the configuration administrator role, MOC Supervisor in this exercise. Ordin
 
 7. Reopen the same record in a fresh session. Have ordinary MOC independently inspect the active definitions and read-only authority. Keep the original starter and accepted historical snapshots intact.
 
-![The cloned organization profile is still a draft](/img/guide/p068-1.jpg)
+![The cloned organization profile is still a draft](/img/guide/fig-041.jpg)
 
 <p className="figcaption"><strong>Figure 09.2</strong> The cloned organization profile is still a draft</p>

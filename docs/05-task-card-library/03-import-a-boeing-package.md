@@ -36,11 +36,11 @@ If the job fails, review the visible cause. Use Discard where offered to retire 
 
 The B737 fresh/reload checks show **39/39 files, 5346/5346 pages, 1079 detected, 1079 created and Elapsed 20m 17s**. The same values remain readable at both the original and narrower training window sizes. No new import or processing runs; the original job and all 106 tracked business-table row sets are unchanged.
 
-![Reopened completed import retains its full counts and saved duration](/img/guide/p037-1.jpg)
+![Reopened completed import retains its full counts and saved duration](/img/guide/fig-017.jpg)
 
 <p className="figcaption"><strong>Figure 05.1</strong> Reopened completed import retains its full counts and saved duration</p>
 
-![The same saved counts remain readable on a narrower display](/img/guide/p038-1.jpg)
+![The same saved counts remain readable on a narrower display](/img/guide/fig-018.jpg)
 
 <p className="figcaption"><strong>Figure 05.2</strong> The same saved counts remain readable on a narrower display</p>
 

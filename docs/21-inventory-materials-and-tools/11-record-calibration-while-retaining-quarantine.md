@@ -16,6 +16,6 @@ chapter_title: "Inventory materials and tools"
 
 5. Compare both surfaces after reload. Check Available Now as well as the control status. The B737 held-unit lesson deliberately retains quarantine; no loan or serviceability release follows solely from calibration.
 
-![Saved calibration fields retain the unit's quarantine and custody state](/img/guide/p163-1.jpg)
+![Saved calibration fields retain the unit's quarantine and custody state](/img/guide/fig-104.jpg)
 
 <p className="figcaption"><strong>Figure 21.2</strong> Saved calibration fields retain the unit's quarantine and custody state</p>

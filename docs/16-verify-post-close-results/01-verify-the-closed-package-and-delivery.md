@@ -20,6 +20,6 @@ chapter_title: "Verify post close results"
 
 4. Reopen in a fresh authorized session and after a page reload. Check that completed deliveries remain completed and no retry is needed. Record an unexpected missing or failed result with the exact package/source/event identity.
 
-![A saved delivery audit after a fresh session](/img/guide/p118-1.jpg)
+![A saved delivery audit after a fresh session](/img/guide/fig-076.jpg)
 
 <p className="figcaption"><strong>Figure 16.1</strong> A saved delivery audit after a fresh session</p>

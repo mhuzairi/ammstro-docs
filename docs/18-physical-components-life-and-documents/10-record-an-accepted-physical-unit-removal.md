@@ -16,6 +16,6 @@ chapter_title: "Physical components life and documents"
 
 5. If the outcome is uncertain, reopen the unit's saved state/history before another command. Continue same-unit receiving/refit or the separately supported replacement route using that actual receipt and its required independent evidence.
 
-![Removal context requires the exact physical identity and accepted work](/img/guide/p144-1.png)
+![Removal context requires the exact physical identity and accepted work](/img/guide/fig-094.png)
 
 <p className="figcaption"><strong>Figure 18.6</strong> Removal context requires the exact physical identity and accepted work</p>

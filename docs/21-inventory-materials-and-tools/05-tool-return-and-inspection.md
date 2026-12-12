@@ -6,7 +6,7 @@ chapter: 21
 chapter_title: "Inventory materials and tools"
 ---
 
-1. In **Tool Loans**, select the exact checkout. Inspect **Issued**, **Returned**, **Outstanding**, **Disposed returns**, due- back time and custody references.
+1. In **Tool Loans**, select the exact checkout. Inspect **Issued**, **Returned**, **Outstanding**, **Disposed returns**, due-back time and custody references.
 
 2. Use **Return Tool** for stock actually received back. Record the returned quantity, observed return location and required condition/return facts; review and confirm through that existing form.
 

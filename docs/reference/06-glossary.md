@@ -35,7 +35,7 @@ chapter_title: "AMMS reference and learning paths"
 | MOC | Maintenance Operations Control review/acceptance responsibility in the operational workflow |
 | MP | Maintenance Planning role code used for planning journeys |
 | MPD | Maintenance Planning Document source; its task relationships do not replace executable Task Card identity/revision |
-| MRO | Maintenance, repair and overhaul provider/route; AMMS controls handover and returned- work reconciliation separately from Internal Line execution |
+| MRO | Maintenance, repair and overhaul provider/route; AMMS controls handover and returned-work reconciliation separately from Internal Line execution |
 | MSN | Manufacturer serial number; immutable identity evidence is needed for historical registration continuity |
 | NRC | Non-routine card/finding raised from maintenance execution with controlled routing and closure effects |
 | OIL | Outstanding-item context exposed by the owning review/closure gate; inspect each listed item and its resolution owner |

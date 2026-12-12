@@ -12,4 +12,4 @@ The new five-order follow-up records0.90 MH with no missing allocation. Its inde
 
 The learner must trace source-to-delivery-to-current planning, identify the applicable control family, distinguish known from unknown readings, and name any separate remaining owner/acceptance. A local synthetic result does not establish real aircraft release.
 
-Post-close history/preservation, exact OOP/Part 1 acceptance and controlled follow-up and unknown- counter preservation support instructor verification.
+Post-close history/preservation, exact OOP/Part 1 acceptance and controlled follow-up and unknown-counter preservation support instructor verification.

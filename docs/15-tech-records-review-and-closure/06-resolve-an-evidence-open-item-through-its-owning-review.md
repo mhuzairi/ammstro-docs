@@ -20,6 +20,6 @@ chapter_title: "Tech Records review and closure"
 
 6. In **Closed history**, reopen the package and compare its resolved open item, signed work, accepted pack and post-close delivery. Preserve the original rejection description even though the current evidence is now verified.
 
-![Resolved source open item beside completed post-close delivery](/img/guide/p114-1.jpg)
+![Resolved source open item beside completed post-close delivery](/img/guide/fig-074.jpg)
 
 <p className="figcaption"><strong>Figure 15.4</strong> Resolved source open item beside completed post-close delivery</p>

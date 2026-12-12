@@ -18,6 +18,6 @@ chapter_title: "Licensing backup and recovery"
 
 6. Review deployment, affected tenants, build, rollback plan and expected write outage. Compatibility does not mean a restore has occurred.
 
-![Verified backup and compatible restore impact](/img/guide/p178-1.jpg)
+![Verified backup and compatible restore impact](/img/guide/fig-115.jpg)
 
 <p className="figcaption"><strong>Figure 24.3</strong> Verified backup and compatible restore impact</p>

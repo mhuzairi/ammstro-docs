@@ -14,7 +14,7 @@ chapter_title: "Verify post close results"
 | Stayover | Accepted maintenance source, Checks & LMR/history | Exact task checks, LMR and findings with no flight/utilization increment |
 | Event-triggered work | Saved event authority, accepted work and source projection | Actual triggering source/profile and exact applicable task; no invented periodic due date |
 | Weekly | Work Package route, MOC occurrence handover and workload/history | Full occurrence scope, required verified external LMR and separate MOC acceptance |
-| Programme OOP | Planning \> AMP OOP Work occurrence/accomplishm ent | Exact activated/reserved occurrence and separate authorized accomplishment acceptance |
+| Programme OOP | Planning \> AMP OOP Work occurrence/accomplishment | Exact activated/reserved occurrence and separate authorized accomplishment acceptance |
 | Directive requirement | Exact publication part/evidence and independent projection | Credit for that requirement only; another uncredited part keeps aggregate compliance open |
 
 The instructor control-family evidence map identifies the exact saved B737 sources, controlling counters and responsible-role proof for every row. Historical issued packages retain their recorded programme authority; the current catalogue does not rewrite those snapshots.

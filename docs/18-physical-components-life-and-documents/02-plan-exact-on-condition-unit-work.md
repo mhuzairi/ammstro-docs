@@ -18,6 +18,6 @@ chapter_title: "Physical components life and documents"
 
 6. Reopen **Details & Current Scope**. Confirm the controlled starting scope and the separate added item, instruction and source. Continue through normal PPC, qualified execution and independent Records acceptance.
 
-![Planner reviews the source and selected exact unit before saving planned work](/img/guide/p136-1.jpg)
+![Planner reviews the source and selected exact unit before saving planned work](/img/guide/fig-089.jpg)
 
 <p className="figcaption"><strong>Figure 18.1</strong> Planner reviews the source and selected exact unit before saving planned work</p>

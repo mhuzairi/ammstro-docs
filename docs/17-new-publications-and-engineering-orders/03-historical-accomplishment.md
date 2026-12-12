@@ -6,9 +6,7 @@ chapter: 17
 chapter_title: "New publications and Engineering Orders"
 ---
 
-Already accomplished uses external work provenance, exact requirement, date/counters and reviewed evidence. Former-registration evidence needs supported immutable-MSN/registration-period continuity.
-
-Submit for Records review; rejection or missing continuity must leave compliance credit unchanged. A cancelled work order is not positive accomplishment evidence.
+Already accomplished uses external work provenance, exact requirement, date/counters and reviewed evidence. Former-registration evidence needs supported immutable-MSN/registration-period continuity. Submit for Records review; rejection or missing continuity must leave compliance credit unchanged. A cancelled work order is not positive accomplishment evidence.
 
 Exercise outcome: a publication-to-requirement-to-instruction-to-accepted-evidence trace, with one uncredited sibling remaining open. Capture source review, requirement/applicability basis, approved action, Active EO/instruction and accepted projection. The selected AD packages remain source material; do not assert real-world applicability from this fictional exercise.
 

@@ -24,7 +24,7 @@ Before submission, open the registered **Artifact** and compare its actual conte
 
 The B737 example uses fictional TRAIN-B737-DOCCHANGE-001-R01, source record TRAIN-B737-EO-002-R01 and **Other Approved Engineering Source**. Its EO and work types are **Document Change**, compliance method **Reference Only**, and control mode **One Time**. It demonstrates document-control approval only. It authorizes no physical work, AD/SB compliance, counter changes, stock movement or release. Three different functional actors save their decisions. No PE or Directive is created. The earlier AD-origin EO and its unknown maintenance history remain.
 
-![Source-authority EO after independent reload](/img/guide/p128-1.jpg)
+![Source-authority EO after independent reload](/img/guide/fig-082.jpg)
 
 <p className="figcaption"><strong>Figure 17.5</strong> Source-authority EO after independent reload</p>
 

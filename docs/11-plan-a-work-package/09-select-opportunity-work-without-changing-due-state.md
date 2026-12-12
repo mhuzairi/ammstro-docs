@@ -18,6 +18,6 @@ chapter_title: "Plan a Work Package"
 
 6. After changing the discovery window or proximity, refresh candidates before saving additional scope. Reopen and reload the Draft; expand Additional Work and verify the exact task. This discovery filter can default to30 days on a later visit; each saved item's original selection context remains in its snapshot. No additional work selected means no new checkbox selection, not that the already saved scope is empty.
 
-![Normal opportunity preview with no tasks preselected](/img/guide/p089-1.jpg)
+![Normal opportunity preview with no tasks preselected](/img/guide/fig-057.jpg)
 
 <p className="figcaption"><strong>Figure 11.2</strong> Normal opportunity preview with no tasks preselected</p>

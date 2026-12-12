@@ -123,10 +123,81 @@ def table_md(rows):
     return "\n".join(lines)
 
 
+def read_docx(path):
+    """Element stream from the Word source (preferred: exact styles, full-resolution images)."""
+    import docx
+    from docx.oxml.ns import qn
+    d = docx.Document(path)
+    rels = d.part.rels
+    els = []
+    img_n = 0
+
+    def para_segs(p):
+        segs, imgs = [], []
+        for child in p._p.iterchildren():
+            runs = []
+            link = False
+            if child.tag == qn("w:hyperlink"):
+                runs = list(child.iterchildren(qn("w:r")))
+                link = child.get(qn("w:anchor")) is not None and not child.get(qn("w:anchor")).startswith("_Toc") or True
+            elif child.tag == qn("w:r"):
+                runs = [child]
+            for r in runs:
+                for blip in r.iter(qn("a:blip")):
+                    imgs.append(rels[blip.get(qn("r:embed"))].target_part)
+                text = "".join(t.text or "" for t in r.iter(qn("w:t")))
+                text += " " * len(list(r.iter(qn("w:tab"))))
+                if not text:
+                    continue
+                rpr = r.find(qn("w:rPr"))
+                fonts = rpr.find(qn("w:rFonts")) if rpr is not None else None
+                bold = rpr is not None and rpr.find(qn("w:b")) is not None and rpr.find(qn("w:b")).get(qn("w:val")) not in ("0", "false")
+                if fonts is not None and fonts.get(qn("w:ascii")) == "Consolas":
+                    st = "code"
+                elif child.tag == qn("w:hyperlink"):
+                    st = "link"
+                elif bold:
+                    st = "bold"
+                else:
+                    st = "plain"
+                segs.append((st, text))
+        return segs, imgs
+
+    body = d.element.body
+    for el in body.iterchildren():
+        if el.tag == qn("w:tbl"):
+            t = docx.table.Table(el, d)
+            rows = [[" ".join(c.text.split()) for c in r.cells] for r in t.rows]
+            els.append({"kind": "table", "rows": [r for r in rows if any(r)]})
+            continue
+        if el.tag != qn("w:p"):
+            continue
+        p = docx.text.paragraph.Paragraph(el, d)
+        style = p.style.name if p.style is not None else ""
+        text = " ".join(p.text.split())
+        if style.startswith("TOC") or style in ("Title", "Subtitle"):
+            continue
+        segs, imgs = para_segs(p)
+        for part in imgs:
+            img_n += 1
+            ext = part.partname.ext
+            els.append({"kind": "img", "data": (part.blob, ext, 0, img_n)})
+        if not text:
+            continue
+        if style == "Heading 1":
+            els.append({"kind": "h1", "text": text})
+        elif style == "Heading 2":
+            els.append({"kind": "h2", "text": text})
+        elif style == "Heading 3":
+            els.append({"kind": "h3", "text": text})
+        elif style == "Caption":
+            els.append({"kind": "cap", "text": text})
+        else:
+            els.append({"kind": "p", "segs": segs})
+    return els
+
+
 def main():
-    doc = pymupdf.open(PDF)
-    toc = doc.get_toc()
-    h3_titles = {t[1].strip() for t in toc if t[0] == 3}
 
     if os.path.exists(DOCS):
         shutil.rmtree(DOCS)
@@ -135,6 +206,14 @@ def main():
     os.makedirs(DOCS)
     os.makedirs(IMG)
 
+    els = read_docx(PDF) if PDF.lower().endswith(".docx") else read_pdf(PDF)
+    finish(els)
+
+
+def read_pdf(path):
+    doc = pymupdf.open(path)
+    toc = doc.get_toc()
+    h3_titles = {t[1].strip() for t in toc if t[0] == 3}
     # ---- 1. build a flat element stream ----
     els = []  # dicts: kind in h1,h2,h3,p,img,cap,table
     for page in doc:
@@ -225,8 +304,10 @@ def main():
                 prev["rows"] += e["rows"]
                 continue
         merged.append(e)
-    els = merged
+    return merged
 
+
+def finish(els):
     # ---- 3. split into chapters and topic pages ----
     chapters = []
     for e in els:
@@ -287,7 +368,7 @@ def main():
                     out.append(table_md(e["rows"]))
             elif k == "img":
                 raw, ext, pn, i = e["data"]
-                fname = f"p{pn:03d}-{i}.{'jpg' if ext == 'jpeg' else ext}"
+                fname = (f"p{pn:03d}-{i}" if pn else f"fig-{i:03d}") + f".{'jpg' if ext == 'jpeg' else ext}"
                 with open(os.path.join(IMG, fname), "wb") as f:
                     f.write(raw)
                 fig_count += 1

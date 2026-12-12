@@ -22,6 +22,6 @@ Keep the work result, evidence review and owning handoff separate. A signed chil
 
 For reference-based evidence, retain revision filenames, locations and checksums in the controlled source record and rejection/review notes. The moving current reference is not a managed binary version history. Never infer file custody or an immutable file pin from a filename/status badge.
 
-![A signed child can still have an evidence blocker](/img/guide/p103-1.jpg)
+![A signed child can still have an evidence blocker](/img/guide/fig-067.jpg)
 
 <p className="figcaption"><strong>Figure 13.2</strong> A signed child can still have an evidence blocker</p>

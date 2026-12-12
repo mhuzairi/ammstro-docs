@@ -18,6 +18,6 @@ Use the trainer-assigned saved examples for review; use a separate approved elig
 | Disposal and correction | Only evidenced disposition; original negative leg retained; restoration cannot release expired/blocked stock |
 | Periodic controls | Exact serial, separate asset/requirement fields, source and calendar interval; unrelated hold preserved |
 
-The connected follow-up uses two declared synthetic consumables and one non-calibrated access- equipment serial; normal issue, checkout, return and separate inspection are all retained. The full 1D example separately demonstrates 66 EA across 32 lot allocations and 30 tool serials. These are training resource sources, not manufacturer material/tool authority.
+The connected follow-up uses two declared synthetic consumables and one non-calibrated access-equipment serial; normal issue, checkout, return and separate inspection are all retained. The full 1D example separately demonstrates 66 EA across 32 lot allocations and 30 tool serials. These are training resource sources, not manufacturer material/tool authority.
 
 Connected follow-up receipts. Source-scoped full 1D allocations. Inspection outcome and quarantine. Calibration and retained quarantine.

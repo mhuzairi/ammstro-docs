@@ -16,7 +16,7 @@ chapter_title: "Reports retained results and evidence binders"
 
 5. Reload and verify the private definition, retained history and available artifact remain. Another account does not gain access to private definitions, runs or artifacts merely by holding a similar functional role.
 
-![Correct XLSX generated from the loaded 13-column definition](/img/guide/p172-1.jpg)
+![Correct XLSX generated from the loaded 13-column definition](/img/guide/fig-110.jpg)
 
 <p className="figcaption"><strong>Figure 23.2</strong> Correct XLSX generated from the loaded 13-column definition</p>
 

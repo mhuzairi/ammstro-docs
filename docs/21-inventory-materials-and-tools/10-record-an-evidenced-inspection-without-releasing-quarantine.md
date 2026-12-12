@@ -14,6 +14,6 @@ chapter_title: "Inventory materials and tools"
 
 4. Reopen the same requirement after reload. In **Tool Store**, compare Serialized Assets, Control Requirements and Stock by Location. A valid inspection requirement does not release quarantine or replace return inspection.
 
-![The new unit remains quarantined while its independently recorded inspection is valid](/img/guide/p162-1.png)
+![The new unit remains quarantined while its independently recorded inspection is valid](/img/guide/fig-103.png)
 
 <p className="figcaption"><strong>Figure 21.1</strong> The new unit remains quarantined while its independently recorded inspection is valid</p>

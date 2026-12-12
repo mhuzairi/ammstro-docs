@@ -14,10 +14,10 @@ When an authorized user returns after successful commitment, the completed sessi
 
 3. Open **Fleet**, select the same aircraft, then **Status Update & Reconciliation**. Scroll to **Baseline Import Summary**. Verify **LOCKED BASELINE**, the snapshot identity/date, baseline counters and frozen import totals.
 
-4. Keep baseline history separate from currentness. The frozen summary does not establish accepted later flight history, resolve source unknowns or prove current airworthiness. Use the owning currentness/domain- review workflow for later records; do not repeat the original import, commitment or distribution.
+4. Keep baseline history separate from currentness. The frozen summary does not establish accepted later flight history, resolve source unknowns or prove current airworthiness. Use the owning currentness/domain-review workflow for later records; do not repeat the original import, commitment or distribution.
 
 5. After an uncertain response during the original operation, give the support owner the exact session/run reference and check its saved result before any retry. A new blank intake form alone cannot decide whether the earlier work succeeded.
 
-![Phase-In after completed commitment opens with no active draft session](/img/guide/p031-1.jpg)
+![Phase-In after completed commitment opens with no active draft session](/img/guide/fig-015.png)
 
 <p className="figcaption"><strong>Figure 03.3</strong> Phase-In after completed commitment opens with no active draft session</p>

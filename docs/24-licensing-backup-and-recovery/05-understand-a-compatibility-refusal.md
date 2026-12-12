@@ -10,7 +10,7 @@ Integrity proves the package bytes match their manifest. Compatibility additiona
 
 The supervised recovery path can restore earlier business state only when the complete verified installed licence history matches. It retains the highest verified time, any clock-rollback latch and licensing audit history. It does not replace installed licences or create entitlement. A backup from an older issuance sequence remains refused. Capture a new recovery point after an authorized licence change.
 
-![Older issuance remains refused after integrity passes](/img/guide/p179-1.jpg)
+![Older issuance remains refused after integrity passes](/img/guide/fig-116.jpg)
 
 <p className="figcaption"><strong>Figure 24.4</strong> Older issuance remains refused after integrity passes</p>
 

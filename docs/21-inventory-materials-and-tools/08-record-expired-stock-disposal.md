@@ -12,7 +12,7 @@ chapter_title: "Inventory materials and tools"
 
 3. Select **Review disposition**. Review the exact quantity/UOM, selected portion, source version, expiry at posting and at the actual disposal instant. Whole sealed-unit policy and serialized one-unit rules still apply.
 
-4. Tick **I confirm the actual physical disposition of this exact stock and quantity.**, then **Confirm expired- stock disposal**. Only stock actually physically removed should be recorded. The command writes one negative scrap movement; issued/loaned, reserved/future-booked, unsuitable or excess quantities are refused.
+4. Tick **I confirm the actual physical disposition of this exact stock and quantity.**, then **Confirm expired-stock disposal**. Only stock actually physically removed should be recorded. The command writes one negative scrap movement; issued/loaned, reserved/future-booked, unsuitable or excess quantities are refused.
 
 5. Inspect the successful receipt and **Stock ledger**. **Disposal history** remains available in the Inventory header even after full depletion; on narrow screens it is the labelled history-icon button.
 

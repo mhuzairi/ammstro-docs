@@ -18,7 +18,7 @@ chapter_title: "Controlled programme and document revisions"
 
 6. Reload and repeat safe reads. A reference revision creates no maintenance or compliance credit.
 
-![Active Library R02 with its retained predecessor](/img/guide/p169-1.jpg)
+![Active Library R02 with its retained predecessor](/img/guide/fig-108.jpg)
 
 <p className="figcaption"><strong>Figure 22.3</strong> Active Library R02 with its retained predecessor</p>
 

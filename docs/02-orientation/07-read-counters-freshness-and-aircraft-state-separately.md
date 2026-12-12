@@ -12,6 +12,6 @@ Current Counters separates aircraft FH and FC, their source dates and freshness.
 
 Aircraft FH, block time, engine/APU assembly counters, calendar values and physical-unit life are different records. Open the owning view for the required subject and position; do not substitute one because it has a convenient number. A due-state refresh and a counter update are different actions.
 
-![Historical example of separate source counters and freshness](/img/guide/p024-1.jpg)
+![Historical example of separate source counters and freshness](/img/guide/fig-012.jpg)
 
 <p className="figcaption"><strong>Figure 02.3</strong> Historical example of separate source counters and freshness</p>

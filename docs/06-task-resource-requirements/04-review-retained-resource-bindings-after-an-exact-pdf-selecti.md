@@ -22,6 +22,6 @@ A linked PDF and matching matrix reference can still need separate review. **Bin
 
 No physical resources required and labour allocation are different declarations. Keep missing quantities/coverage unknown until the actual source supplies them.
 
-![Engineering reviews the exact instruction and retained declaration before selecting it](/img/guide/p046-1.png)
+![Engineering reviews the exact instruction and retained declaration before selecting it](/img/guide/fig-025.png)
 
 <p className="figcaption"><strong>Figure 06.2</strong> Engineering reviews the exact instruction and retained declaration before selecting it</p>

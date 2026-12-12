@@ -20,7 +20,7 @@ The current controlled source, its exact owner/type/aircraft applicability, the 
 
 2. Create/import the supported next Draft with a unique revision code and reviewed flat source. Resolve source validation errors using a new controlled copy; retain the invalid source/batch and its result. Do not reimport a committed source to obtain another screenshot.
 
-3. Review task identity, intervals, classification, aircraft applicability, operational policy, phased-block membership and Task Card requirements. Inspect source and readiness at both the revision and individual- task level.
+3. Review task identity, intervals, classification, aircraft applicability, operational policy, phased-block membership and Task Card requirements. Inspect source and readiness at both the revision and individual-task level.
 
 4. Resolve each predecessor decision through the supported lineage review. Link an unchanged obligation only after its identifying source and rule fields match. A genuinely new task needs its own identity; do not copy predecessor Last Done or accomplishment into it.
 

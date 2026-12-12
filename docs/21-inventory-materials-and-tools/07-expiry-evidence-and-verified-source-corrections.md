@@ -6,7 +6,7 @@ chapter: 21
 chapter_title: "Inventory materials and tools"
 ---
 
-1. Open **Expiry** and inspect each exact location/lot/unit, effective UTC cutoff, business date/time zone, shelf- life basis and blockers. A date-only shelf-life source applies through its final business day. Timestamp sources retain their exact instant.
+1. Open **Expiry** and inspect each exact location/lot/unit, effective UTC cutoff, business date/time zone, shelf-life basis and blockers. A date-only shelf-life source applies through its final business day. Timestamp sources retain their exact instant.
 
 2. Unknown or malformed required expiry evidence remains blocked. Overdue calibration/inspection, quarantine and shelf-life expiry are distinct facts. Calibration or inspection overdue alone does not qualify expired-stock disposal.
 

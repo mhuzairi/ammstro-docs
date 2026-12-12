@@ -16,7 +16,7 @@ chapter_title: "Reports retained results and evidence binders"
 
 The illustrated retained active/upcoming section contains two Draft packages; its general register separately contains the then-current CLOSED packages. The System Reports cards summarize that stored payload. A new builder preview has its own dataset and configuration; inspect the actual section rows and metadata.
 
-![Stored active/upcoming section summary and its separate builder preview](/img/guide/p173-1.jpg)
+![Stored active/upcoming section summary and its separate builder preview](/img/guide/fig-111.jpg)
 
 <p className="figcaption"><strong>Figure 23.3</strong> Stored active/upcoming section summary and its separate builder preview</p>
 

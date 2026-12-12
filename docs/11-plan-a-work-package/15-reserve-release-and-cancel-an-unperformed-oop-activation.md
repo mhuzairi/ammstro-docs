@@ -18,6 +18,6 @@ Programme OOP activations use **OOP Work** and its dedicated reservation control
 
 5. Change **Activation view** to **All Activations** or **Completed / Cancelled** to reopen the terminal record. Check **Cancelled** and its audit history after reload. Earlier Work Package references may remain as historical links.
 
-![The activation is reserved to its own rehearsal draft](/img/guide/p093-1.jpg)
+![The activation is reserved to its own rehearsal draft](/img/guide/fig-060.jpg)
 
 <p className="figcaption"><strong>Figure 11.5</strong> The activation is reserved to its own rehearsal draft</p>

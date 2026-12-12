@@ -20,6 +20,6 @@ Everyone starts with chapters 1-2 and the shared state/evidence concepts below. 
 | MRO coordinator and returned-work recorder | 12,14-16 | Controlled instructions/resources in 5-6; applicable finding/Engineering routes in 18-20 |
 | Tech Records and independent reviewers | 7-8,14-18,23 | Accepted AJL/counter source in 9; execution/supply evidence in 13,19-21 |
 | Component or Structural Engineering | 17-20,22 | Source finding/handoff in 13,19; accepted follow-up in 15-16 |
-| SCM and warehouse | 6,12,21 | Exact WP demand in 11; use/return and closure handoffs in 13- 16 |
+| SCM and warehouse | 6,12,21 | Exact WP demand in 11; use/return and closure handoffs in 13-16 |
 | Auditor or compliance reader | 2,16,23 | Source/approval chains in 3-8,17-22; retained recovery evidence in 24 |
 | Platform Owner and recovery operator | 24 | Organization authority boundary in 1; post-recovery business checks across completed exercises |

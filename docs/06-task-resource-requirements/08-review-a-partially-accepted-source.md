@@ -18,6 +18,6 @@ Use the separate partial and unlinked source only in the owned synthetic exercis
 
 5. Keep the valid row unresolved until its controlling instruction and exact mapping are established. Import acceptance alone supplies neither a library PDF nor stock, work eligibility or maintenance authority. Do not invent a manual link to an existing Task Card.
 
-![Partial import warning with one accepted row and row 3 excluded](/img/guide/p048-1.jpg)
+![Partial import warning with one accepted row and row 3 excluded](/img/guide/fig-027.jpg)
 
 <p className="figcaption"><strong>Figure 06.4</strong> Partial import warning with one accepted row and row 3 excluded</p>

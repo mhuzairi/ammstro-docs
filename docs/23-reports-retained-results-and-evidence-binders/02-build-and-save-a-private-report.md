@@ -12,11 +12,11 @@ chapter_title: "Reports retained results and evidence binders"
 
 3. Compare aircraft, stable package IDs and status with the source workspace. Compare the actual filtered result with current saved packages. A retained run keeps its generation-time rows; later accepted work can change a new preview.
 
-4. Enter a unique report name and description, then select **Save Report** once. The example is **TRAIN-B737- CLOSED-WP-001**, with 13 columns. Verify it appears in **My Reports → Private Reports**.
+4. Enter a unique report name and description, then select **Save Report** once. The example is **TRAIN-B737-CLOSED-WP-001**, with 13 columns. Verify it appears in **My Reports → Private Reports**.
 
 5. Reopen Report Centre in a fresh session. Select **Load** on that definition. Wait for **Loading selected report** to finish, then verify the columns, filter and preview. Commands are unavailable while the definition loads.
 
-![Saved private definition, columns and CLOSED filter](/img/guide/p171-1.jpg)
+![Saved private definition, columns and CLOSED filter](/img/guide/fig-109.jpg)
 
 <p className="figcaption"><strong>Figure 23.1</strong> Saved private definition, columns and CLOSED filter</p>
 

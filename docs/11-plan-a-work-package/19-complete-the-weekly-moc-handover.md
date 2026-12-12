@@ -10,6 +10,6 @@ Work Package closure and final Weekly acceptance are separate. After signed work
 
 PPC submits the original occurrence to MOC when the required scope is ready. MOC opens Operations → AJL/MOC → Checks & LMR → **Review handover**. Review the linked package, full scope, evidence and blockers. Missing LMR leaves acceptance disabled. After deficiencies are corrected, select **Accept Weekly occurrence** once. Reopen the saved occurrence and check the authoritative workload and history. Never execute the same occurrence again through AJL.
 
-![Weekly policy projection after final acceptance](/img/guide/p096-1.jpg)
+![Weekly policy projection after final acceptance](/img/guide/fig-063.jpg)
 
 <p className="figcaption"><strong>Figure 11.8</strong> Weekly policy projection after final acceptance</p>

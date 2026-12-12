@@ -18,6 +18,6 @@ An **Ambiguous** PDF state means AMMS has found more than one active library ref
 
 5. Recheck the exact instruction in the downstream saved Work Package before issuing work. Source refresh, publication and a new package need their own currentness checks; source preparation alone is not the issued-work handoff.
 
-![Ambiguous requirement has no bound instruction](/img/guide/p045-1.png)
+![Ambiguous requirement has no bound instruction](/img/guide/fig-024.png)
 
 <p className="figcaption"><strong>Figure 06.1</strong> Ambiguous requirement has no bound instruction</p>

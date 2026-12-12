@@ -20,6 +20,6 @@ Use an active, confirmed and applicable Engineering definition. An uploaded or d
 
 6. Continue through a suitable Work Package and its separate work/evidence/ acceptance controls. Activation alone does not perform the task, update Last Done or accept a Weekly check.
 
-![The reviewed definition has an accessible activation action inside its card](/img/guide/p092-1.jpg)
+![The reviewed definition has an accessible activation action inside its card](/img/guide/fig-059.jpg)
 
 <p className="figcaption"><strong>Figure 11.4</strong> The reviewed definition has an accessible activation action inside its card</p>

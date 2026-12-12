@@ -14,6 +14,6 @@ chapter_title: "AJL LMR and MOC review"
 
 4. In AJL intake, select the active template and the applicable counter profile. Review the source and confirm the declared UTC convention if prompted. Open the draft and check that the intended fields and mappings appear before submitting work.
 
-![A new AJL template draft. The guided editor shows scope, active counter profile and reviewed source-time convention.](/img/guide/p066-1.jpg)
+![A new AJL template draft. The guided editor shows scope, active counter profile and reviewed source-time convention.](/img/guide/fig-040.jpg)
 
 <p className="figcaption"><strong>Figure 09.1</strong> A new AJL template draft. The guided editor shows scope, active counter profile and reviewed source-time convention.</p>

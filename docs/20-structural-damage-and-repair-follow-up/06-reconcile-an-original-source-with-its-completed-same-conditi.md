@@ -20,6 +20,6 @@ Use this route only where the original deferred-defect source and separate NRC c
 
 6. Independently choose **All statuses**, reopen after reload and confirm CLOSED. Review both case origins and the original MOC source. This association creates no second repair or accomplishment.
 
-![Original case closure links the reviewed follow-up, accepted package, signed child and independent evidence](/img/guide/p156-1.png)
+![Original case closure links the reviewed follow-up, accepted package, signed child and independent evidence](/img/guide/fig-101.png)
 
 <p className="figcaption"><strong>Figure 20.3</strong> Original case closure links the reviewed follow-up, accepted package, signed child and independent evidence</p>

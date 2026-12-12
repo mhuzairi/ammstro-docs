@@ -16,6 +16,6 @@ chapter_title: "External MRO handover and return"
 
 5. Reload independently. Verify return ACCEPTED, Work Package CLOSED and all four issued Task Orders DONE. Keep the accepted pack and its audit/history; do not repeat acceptance or closure merely to resume the lesson.
 
-![Original 22 October acceptance and closure checkpoint after fresh reload](/img/guide/p109-1.jpg)
+![Original 22 October acceptance and closure checkpoint after fresh reload](/img/guide/fig-070.jpg)
 
 <p className="figcaption"><strong>Figure 14.3</strong> Original 22 October acceptance and closure checkpoint after fresh reload</p>

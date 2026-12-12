@@ -16,6 +16,6 @@ Open **Operations \> Tech Records**, then **Open** on the exact row or **Load Re
 
 For a completed package awaiting review, **Begin Tech Review** remains the entry action. Loading a pack is required for the later pack decisions, rather than for entering review itself.
 
-![Explicit unread Records state](/img/guide/p111-1.jpg)
+![Explicit unread Records state](/img/guide/fig-071.jpg)
 
 <p className="figcaption"><strong>Figure 15.1</strong> Explicit unread Records state</p>

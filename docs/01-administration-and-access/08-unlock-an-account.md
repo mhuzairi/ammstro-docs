@@ -20,6 +20,6 @@ The trainer has supplied an existing Locked disposable account. AMMS does not cu
 
 4. Use a separate user session to sign in again. Confirm the intended role/scope and an action outside that role. Unlock does not grant a role or restore an earlier session.
 
-![Review the Locked account before Unlock](/img/guide/p015-1.jpg)
+![Review the Locked account before Unlock](/img/guide/fig-004.jpg)
 
 <p className="figcaption"><strong>Figure 01.4</strong> Review the Locked account before Unlock</p>

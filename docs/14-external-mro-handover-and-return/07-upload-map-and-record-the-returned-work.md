@@ -12,9 +12,7 @@ chapter_title: "External MRO handover and return"
 
 3. For the supplied consolidated example, choose **Map unmapped orders** and enter the reviewed mapping reason. The file must actually cover every mapped Task Order. Match exact identities, not filename similarity.
 
-4. Select **Record all results** only when the controlled source supports the same DONE disposition, performed date, certifier and counter values for all issued Task Orders. Enter the requested date, certifier, reference and
-
-FH/FC. Leave genuinely unknown optional counters blank; do not substitute zero. Mixed task outcomes require review with the Records owner rather than using this bulk shortcut to manufacture common values.
+4. Select **Record all results** only when the controlled source supports the same DONE disposition, performed date, certifier and counter values for all issued Task Orders. Enter the requested date, certifier, reference and FH/FC. Leave genuinely unknown optional counters blank; do not substitute zero. Mixed task outcomes require review with the Records owner rather than using this bulk shortcut to manufacture common values.
 
 5. Read **Current returned results**. Scroll through every row and compare Task Order, disposition, date, FH/FC, certifier, reference and finding/deviation with the controlled returned source. **Not supplied** is not a positive finding clearance. A reported DONE disposition still requires Records acceptance.
 
@@ -22,6 +20,6 @@ FH/FC. Leave genuinely unknown optional counters blank; do not substitute zero. 
 
 To correct a mapping, upload the replacement DFP and select the exact **Current mapping** and **Replacement DFP**. Choose **Supersede mapping** and give the correction reason. **DFP mapping history** retains the original link. PPC reconciles the corrected return again. Records requires one current mapping per Task Order and verifies the selected file against its saved checksum and size before acceptance.
 
-![Current returned fields available to Records](/img/guide/p108-1.jpg)
+![Current returned fields available to Records](/img/guide/fig-069.jpg)
 
 <p className="figcaption"><strong>Figure 14.2</strong> Current returned fields available to Records</p>

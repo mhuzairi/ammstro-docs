@@ -20,6 +20,6 @@ chapter_title: "AJL LMR and MOC review"
 
 An already deferred finding or progressed Engineering disposition requires controlled review in its owning workflow. This limited action cannot supply a new observation time, change accepted checks or close a finding. Continue any required DDL/Engineering decisions separately.
 
-![Independent supervisor confirms the retained observation-time review](/img/guide/p079-1.png)
+![Independent supervisor confirms the retained observation-time review](/img/guide/fig-051.png)
 
 <p className="figcaption"><strong>Figure 09.12</strong> Independent supervisor confirms the retained observation-time review</p>

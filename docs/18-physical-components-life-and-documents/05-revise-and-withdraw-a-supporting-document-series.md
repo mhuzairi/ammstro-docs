@@ -18,6 +18,6 @@ chapter_title: "Physical components life and documents"
 
 6. Reopen through a fresh authorized session. Both exact PDFs remain downloadable in **View & history**; the metadata correction and separate review findings remain visible. Reviews become historical when their context no longer applies. A retained historical review does not make withdrawn custody eligible.
 
-![Successor starts unreviewed](/img/guide/p138-1.jpg)
+![Successor starts unreviewed](/img/guide/fig-090.jpg)
 
 <p className="figcaption"><strong>Figure 18.2</strong> Successor starts unreviewed</p>

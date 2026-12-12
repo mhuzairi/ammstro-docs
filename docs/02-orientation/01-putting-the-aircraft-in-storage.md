@@ -14,7 +14,7 @@ chapter_title: "Orientation"
 
 4. After approval, check the active episode, elapsed calendar time and next calendar slot. If no approved schedule is mapped, record the gap with Engineering. Storage uses calendar time independently of FH or cycles.
 
-5. Use **Record storage move** with effective UTC time, environment and location when the aircraft moves. Use **Record storage exit** with the actual effective time when the episode ends. A move or exit preserves already- due work. Exit does not release the aircraft or automatically change it to an operational status. Follow the separate approved return-to-service process.
+5. Use **Record storage move** with effective UTC time, environment and location when the aircraft moves. Use **Record storage exit** with the actual effective time when the episode ends. A move or exit preserves already-due work. Exit does not release the aircraft or automatically change it to an operational status. Follow the separate approved return-to-service process.
 
 **Purpose:** find the correct record, understand its current state and source, and hand work to the right owner.
 
@@ -26,10 +26,10 @@ The approved installation address, your account and intended organization/aircra
 
 :::
 
-![The proposed storage episode awaits separate approval. The aircraft retains its original status.](/img/guide/p021-1.png)
+![The proposed storage episode awaits separate approval. The aircraft retains its original status.](/img/guide/fig-010.png)
 
 <p className="figcaption"><strong>Figure 02.1</strong> The proposed storage episode awaits separate approval. The aircraft retains its original status.</p>
 
-![The approved storage episode shows the aircraft as stored, with elapsed time and the next calendar slot.](/img/guide/p022-1.jpg)
+![The approved storage episode shows the aircraft as stored, with elapsed time and the next calendar slot.](/img/guide/fig-011.jpg)
 
 <p className="figcaption"><strong>Figure 02.2</strong> The approved storage episode shows the aircraft as stored, with elapsed time and the next calendar slot.</p>
