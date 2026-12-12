@@ -22,11 +22,11 @@ Use this path for a controlled instruction that is already a separate PDF. It do
 
 In the B737 exercise, use the explicitly fictional CVR training instruction and its metadata. The example batch `TC-UP-4E65A3719122` created exactly one card, `B23-70-SKA-S0002`, revision `UG-SYN-R01`. It is a software exercise, with no aircraft test or release authority. A fresh MP review of the existing CVR Draft shows one linked PDF and zero missing PDFs. Resource coverage was missing at that checkpoint; chapter 6 follows its later requirement and stock preparation. The AMP man-hours remain unknown, even where an aggregate total displays zero. Keep the package in preparation until its other prerequisites are verified.
 
-![Resume the existing staged batch](/img/guide/fig-020.jpg)
+![Resume the existing staged batch](/img/guide/1.1/fig-020.jpg)
 
 <p className="figcaption"><strong>Figure 05.4</strong> Resume the existing staged batch</p>
 
-![Completed batch reopened in a fresh session](/img/guide/fig-021.jpg)
+![Completed batch reopened in a fresh session](/img/guide/1.1/fig-021.jpg)
 
 <p className="figcaption"><strong>Figure 05.5</strong> Completed batch reopened in a fresh session</p>
 
@@ -46,7 +46,7 @@ Source reference: docs/E2E test instructions/02-amp-publication-and-task-card-se
 
 5. When returning to execution, reselect the correct Work Package and Task Order. Changing workspaces clears the Fleet/workspace selection.
 
-![Learner sees the exact synthetic source reference after repair](/img/guide/fig-022.png)
+![Learner sees the exact synthetic source reference after repair](/img/guide/1.1/fig-022.png)
 
 <p className="figcaption"><strong>Figure 05.6</strong> Learner sees the exact synthetic source reference after repair</p>
 

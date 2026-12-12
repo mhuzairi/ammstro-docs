@@ -46,6 +46,24 @@ Clients that only speak stdio can bridge with `npx mcp-remote https://docs.ammst
 | `get_troubleshooting` | Matches a symptom to the guide's *check and next action*, with related pages. |
 | `get_learning_path` | Chapters and handoffs for each of the 13 roles. |
 
+## Editors: propose a new revision
+
+Guide editors (GitHub collaborators on [mhuzairi/ammstro-docs](https://github.com/mhuzairi/ammstro-docs)) connect a second server:
+
+```text
+https://docs.ammstro.com/mcp/editor
+```
+
+Add it as a custom connector and **sign in with GitHub** when prompted. Anyone else is refused. On top of the read tools it adds:
+
+| Tool | What it does |
+|---|---|
+| `whoami` | Shows your GitHub account and whether you may propose updates. |
+| `start_revision_upload` | Gives you a private, 60-minute link to upload the new Word file (and optional PDF). |
+| `list_changes` / `get_change` | Follow proposals: conversion report, preview link, review status. |
+
+Every upload becomes a **pull request**. It's converted automatically, the previous revision is archived, and a preview is built. **Nothing is published until the guide owner approves it on GitHub.** Editors can't publish.
+
 ## Try asking
 
 - *"Using the AMMS guide, how do I unlock a locked user account?"*
@@ -54,5 +72,5 @@ Clients that only speak stdio can bridge with `npx mcp-remote https://docs.ammst
 - *"I'm a new planner. What should I read first?"*
 
 :::note
-The server answers from the published revision of the guide (currently Rev 1.1). Training examples use fictional B737 records and confer no maintenance certification or operational release; apply your organization's approved procedures and authority.
+The server answers from the published revision of the guide (see the revision label in the site header). Training examples use fictional B737 records and confer no maintenance certification or operational release; apply your organization's approved procedures and authority.
 :::

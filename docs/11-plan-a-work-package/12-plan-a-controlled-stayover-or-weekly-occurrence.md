@@ -12,6 +12,6 @@ For Weekly, choose **Optional Operational Check** in **Create Work Package**. Wh
 
 Reopen **Weekly occurrence authority** and compare planned/current windows, state, route and route version. Resolve an unavailable owning link through the Weekly workflow; a typed reference is insufficient. Do not execute a Work Package-owned occurrence independently through AJL.
 
-![One of the five controlled Weekly items shows its owning occurrence and windows](/img/guide/fig-058.png)
+![One of the five controlled Weekly items shows its owning occurrence and windows](/img/guide/1.1/fig-058.png)
 
 <p className="figcaption"><strong>Figure 11.3</strong> One of the five controlled Weekly items shows its owning occurrence and windows</p>

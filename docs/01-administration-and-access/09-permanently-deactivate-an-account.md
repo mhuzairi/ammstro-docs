@@ -16,15 +16,15 @@ Use this action only for an approved permanent removal. Suspension is the revers
 
 4. Verify that the retired account cannot sign in. Retain the account and binding/audit history. Deactivation has no reactivation action.
 
-![Review permanent deactivation before confirming](/img/guide/fig-005.jpg)
+![Review permanent deactivation before confirming](/img/guide/1.1/fig-005.jpg)
 
 <p className="figcaption"><strong>Figure 01.5</strong> Review permanent deactivation before confirming</p>
 
-![The retired account remains visible without active role scope](/img/guide/fig-006.jpg)
+![The retired account remains visible without active role scope](/img/guide/1.1/fig-006.jpg)
 
 <p className="figcaption"><strong>Figure 01.6</strong> The retired account remains visible without active role scope</p>
 
-![The retired account is refused sign-in after restart](/img/guide/fig-007.png)
+![The retired account is refused sign-in after restart](/img/guide/1.1/fig-007.png)
 
 <p className="figcaption"><strong>Figure 01.7</strong> The retired account is refused sign-in after restart</p>
 

@@ -16,7 +16,7 @@ chapter_title: "Inherited compliance and supporting publications"
 
 The original rejected PE is `c8333775-08d8-47ae-8da5-216d180f31a4`; its separate approved successor is `8cc419b9-dc57-47ba-a85f-d95a0854ee45`. STSE and the publication author each verified the queue after fresh sign-in and reload. The queue preserves the original decisions, assignments and evaluation history. Queue visibility does not supply historical accomplishment or maintenance credit.
 
-![Publication Evaluation queue after reload with readable missing-value labels and retained decisions](/img/guide/fig-030.jpg)
+![Publication Evaluation queue after reload with readable missing-value labels and retained decisions](/img/guide/1.1/fig-030.jpg)
 
 <p className="figcaption"><strong>Figure 07.2</strong> Publication Evaluation queue after reload with readable missing-value labels and retained decisions</p>
 

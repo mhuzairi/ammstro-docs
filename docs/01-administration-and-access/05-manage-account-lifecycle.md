@@ -20,10 +20,10 @@ An administrator cannot use these controls on their own account or globally chan
 
 The existing B737 learner was suspended and reactivated through this workflow; separate login denial/restoration, reload and retained one-aircraft AUDITOR scope were observed. Unlock and permanent deactivation are demonstrated below using the separate retired training fixture. The original training screenshot shows the earlier screen. Use the first sign-in and recovery procedure above for the current release. Repair and walkthrough evidence.
 
-![Suspended learner after reload](/img/guide/fig-002.jpg)
+![Suspended learner after reload](/img/guide/1.1/fig-002.jpg)
 
 <p className="figcaption"><strong>Figure 01.2</strong> Suspended learner after reload</p>
 
-![Reactivated learner retains one-aircraft AUDITOR scope](/img/guide/fig-003.jpg)
+![Reactivated learner retains one-aircraft AUDITOR scope](/img/guide/1.1/fig-003.jpg)
 
 <p className="figcaption"><strong>Figure 01.3</strong> Reactivated learner retains one-aircraft AUDITOR scope</p>

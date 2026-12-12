@@ -16,6 +16,6 @@ chapter_title: "AJL LMR and MOC review"
 
 5. Reopen the accepted journey and inspect **Current effective journey** and **History & Audit**. After a page reload, use **Operations → History & Audit** to find and reopen the accepted entry. Verify persistence separately from a successful acceptance message.
 
-![Independent Supervisor reviews the retained two-sector source](/img/guide/fig-043.jpg)
+![Independent Supervisor reviews the retained two-sector source](/img/guide/1.1/fig-043.jpg)
 
 <p className="figcaption"><strong>Figure 09.4</strong> Independent Supervisor reviews the retained two-sector source</p>

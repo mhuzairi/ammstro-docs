@@ -18,6 +18,6 @@ chapter_title: "AJL LMR and MOC review"
 
 6. Before acceptance, the writeback table must remain **PENDING**. After acceptance, verify the accepted entry and its own LMR/check history. An **UNVERIFIED** airworthiness evaluation (AEE) state means this workspace has no entry-specific evaluation receipt; review the airworthiness audit separately. Do not borrow an earlier aircraft check's completion as proof for the new source.
 
-![Source certification remains pending before independent acceptance](/img/guide/fig-048.jpg)
+![Source certification remains pending before independent acceptance](/img/guide/1.1/fig-048.jpg)
 
 <p className="figcaption"><strong>Figure 09.9</strong> Source certification remains pending before independent acceptance</p>

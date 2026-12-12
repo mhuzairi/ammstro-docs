@@ -8,7 +8,7 @@ chapter_title: "Aircraft Phase In"
 
 The recorded B737 identity save opens Bulk Ingestion with the same saved session. This is the original intake milestone; the continuing cohort must resume its existing aircraft rather than repeat identity creation.
 
-![Saved identity opens the same session in Bulk Ingestion](/img/guide/fig-014.jpg)
+![Saved identity opens the same session in Bulk Ingestion](/img/guide/1.1/fig-014.jpg)
 
 <p className="figcaption"><strong>Figure 03.2</strong> Saved identity opens the same session in Bulk Ingestion</p>
 

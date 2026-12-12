@@ -16,6 +16,6 @@ chapter_title: "Structural damage and repair follow up"
 
 5. Review any actual linked case independently. Historical source status is not newly accepted repair evidence, and an empty active-case list does not remove monitoring obligations.
 
-![Retained closed history preserves unavailable dates](/img/guide/fig-099.jpg)
+![Retained closed history preserves unavailable dates](/img/guide/1.1/fig-099.jpg)
 
 <p className="figcaption"><strong>Figure 20.1</strong> Retained closed history preserves unavailable dates</p>

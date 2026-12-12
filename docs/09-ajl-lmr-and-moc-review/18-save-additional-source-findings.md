@@ -10,6 +10,6 @@ In Findings & Deferments, choose Add Finding for an AJL-wide observation or the 
 
 Before final save, compare every source finding with the saved list. Keep an AJL-wide observation separate from individually nil checks. Link a task/check or LMR only when the source declares that association; leave an undeclared observation time unknown. Review again after final save and before independent acceptance.
 
-![Reopened saved AJL-wide finding and proposed route](/img/guide/fig-049.jpg)
+![Reopened saved AJL-wide finding and proposed route](/img/guide/1.1/fig-049.jpg)
 
 <p className="figcaption"><strong>Figure 09.10</strong> Reopened saved AJL-wide finding and proposed route</p>

@@ -22,6 +22,6 @@ For partial acceptance, review the warning, accepted counts and invalid-row reas
 
 Retain detailed result feedback before leaving the page; a later reload need not reproduce the original session toast.
 
-![Invalid source row excluded with its reason](/img/guide/fig-026.jpg)
+![Invalid source row excluded with its reason](/img/guide/1.1/fig-026.jpg)
 
 <p className="figcaption"><strong>Figure 06.3</strong> Invalid source row excluded with its reason</p>

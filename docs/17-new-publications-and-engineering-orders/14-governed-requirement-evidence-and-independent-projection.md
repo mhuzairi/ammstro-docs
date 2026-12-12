@@ -22,6 +22,6 @@ The B737 Part 1 result is PROJECTED, with one of two requirements satisfied. Par
 
 Worked acceptance.
 
-![Accepted exact Part 1 evidence after projection](/img/guide/fig-088.jpg)
+![Accepted exact Part 1 evidence after projection](/img/guide/1.1/fig-088.jpg)
 
 <p className="figcaption"><strong>Figure 17.11</strong> Accepted exact Part 1 evidence after projection</p>

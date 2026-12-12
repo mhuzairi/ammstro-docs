@@ -16,6 +16,6 @@ chapter_title: "Structural damage and repair follow up"
 
 5. Independently reopen after reload. Check assessment, repair basis, RI requirement, controlling instruction/work and the displayed closure blocker. Missing references require source reconciliation, not invented values.
 
-![Independent Engineering review retains the controlled source decision](/img/guide/fig-100.jpg)
+![Independent Engineering review retains the controlled source decision](/img/guide/1.1/fig-100.jpg)
 
 <p className="figcaption"><strong>Figure 20.2</strong> Independent Engineering review retains the controlled source decision</p>

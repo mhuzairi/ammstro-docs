@@ -10,7 +10,7 @@ The current Task Card library displays revision metadata and linking controls, b
 
 Library → Upload Revision applies to separate Library reference documents. It does not revise an executable Task Card, change its AMP links or replace an instruction pinned to accepted work. See chapter 22 for the separate Library reference exercise. Preserve previous artifacts and accepted maintenance history.
 
-![Existing Task Card revision metadata and available actions](/img/guide/fig-019.jpg)
+![Existing Task Card revision metadata and available actions](/img/guide/1.1/fig-019.jpg)
 
 <p className="figcaption"><strong>Figure 05.3</strong> Existing Task Card revision metadata and available actions</p>
 

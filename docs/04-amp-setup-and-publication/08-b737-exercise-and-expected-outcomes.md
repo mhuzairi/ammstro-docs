@@ -12,7 +12,7 @@ The fictional operational policies retain their declared certification/evidence/
 
 The latest retained exercise revision is **UG-B737-20261027-R05 / Active** with 1,562 profiles:1,298publishable and 264explicit exclusions. R04 is Superseded. Its simulation adds one virtual register-event task without changing source intervals or crediting maintenance. The event's source is the first Part 1 EO approval/activation; indexing that EO does not perform the EO's work.
 
-![R05 saved Active publication record](/img/guide/fig-016.jpg)
+![R05 saved Active publication record](/img/guide/1.1/fig-016.jpg)
 
 <p className="figcaption"><strong>Figure 04.1</strong> R05 saved Active publication record</p>
 

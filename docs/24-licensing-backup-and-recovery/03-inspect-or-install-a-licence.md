@@ -18,7 +18,7 @@ A role assignment does not supply a licensed module. A signature, identity or se
 
 The synthetic B737 example installed sequence3 through the normal owner workflow. Reporting is granted to the training tenant only, with the existing20 November2026expiry and other tenant's grants retained. Ordinary startup does not renew that finite entitlement. This example supplies no commercial issuance authority.
 
-![Installed scoped Reporting grant and retained history](/img/guide/fig-114.jpg)
+![Installed scoped Reporting grant and retained history](/img/guide/1.1/fig-114.jpg)
 
 <p className="figcaption"><strong>Figure 24.2</strong> Installed scoped Reporting grant and retained history</p>
 

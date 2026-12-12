@@ -14,17 +14,17 @@ Flight/counter-profile runbook, task-bound profile evidence, retained-source cor
 
 The completed28 October ground003 readback retains 14 nil task checks and two separate AJL-wide training-record observations. Its source performance/LMR time is10:58 UTC,15minutes after the separately accepted context005 circuit shutdown. It adds no sectors or utilization.
 
-![The independent fresh MOC view confirms accepted AJL/LMR and applied check writeback](/img/guide/fig-052.jpg)
+![The independent fresh MOC view confirms accepted AJL/LMR and applied check writeback](/img/guide/1.1/fig-052.jpg)
 
 <p className="figcaption"><strong>Figure 09.13</strong> The independent fresh MOC view confirms accepted AJL/LMR and applied check writeback</p>
 
 The workspace's entry-specific AEE receipt remains **UNVERIFIED**; this figure does not establish aircraft release.
 
-![Both accepted observation-only findings remain separate from nil task checks](/img/guide/fig-053.jpg)
+![Both accepted observation-only findings remain separate from nil task checks](/img/guide/1.1/fig-053.jpg)
 
 <p className="figcaption"><strong>Figure 09.14</strong> Both accepted observation-only findings remain separate from nil task checks</p>
 
-![Open an accepted finding to compare its exact source description in read-only mode](/img/guide/fig-054.jpg)
+![Open an accepted finding to compare its exact source description in read-only mode](/img/guide/1.1/fig-054.jpg)
 
 <p className="figcaption"><strong>Figure 09.15</strong> Open an accepted finding to compare its exact source description in read-only mode</p>
 

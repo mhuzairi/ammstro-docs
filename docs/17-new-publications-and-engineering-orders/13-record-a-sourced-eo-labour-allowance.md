@@ -10,6 +10,6 @@ Open the intended EO and choose **Resources**. Select **Labour**, enter the sour
 
 A planning allowance does not record actual elapsed work. Keep missing rates or costs unrecorded. In the B737 example the approved fictional Part 1 instruction declares0.10 MH; this is separate from its zero-physical-resource declaration.
 
-![Independent saved EO resource panel shows the source-declared Part 1 labour allowance](/img/guide/fig-087.jpg)
+![Independent saved EO resource panel shows the source-declared Part 1 labour allowance](/img/guide/1.1/fig-087.jpg)
 
 <p className="figcaption"><strong>Figure 17.10</strong> Independent saved EO resource panel shows the source-declared Part 1 labour allowance</p>

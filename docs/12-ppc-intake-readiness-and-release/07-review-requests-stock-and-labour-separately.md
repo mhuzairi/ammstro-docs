@@ -10,6 +10,6 @@ Review BOM, BOT and BOS against the exact generated Task Orders. Issue the requi
 
 Read the AMP estimate, full BOS, missing-allocation count and Legacy BCLH as distinct values. A grouped card retains all scope members and declared labour. Zero in an aggregate does not make an unknown allocation known. Save the approved planned date/BCLH and verify both after reload. Confirm resources only after their actual prerequisites are satisfied.
 
-![Saved planned date and BCLH after reload](/img/guide/fig-065.jpg)
+![Saved planned date and BCLH after reload](/img/guide/1.1/fig-065.jpg)
 
 <p className="figcaption"><strong>Figure 12.1</strong> Saved planned date and BCLH after reload</p>

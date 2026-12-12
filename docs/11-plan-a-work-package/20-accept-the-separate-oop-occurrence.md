@@ -10,6 +10,6 @@ Plan only the explicitly activated applicable OOP definition and its controlled 
 
 For the separate positive occurrence, execute the issued scope, verify evidence and complete the normal Production/Records handoff. Then TRE opens Planning → AMP OOP Work, selects the aircraft and All states, opens Details, checks acceptance readiness and uses Accept OOP Accomplishment. Reload and confirm both occurrence and accomplishment ACCEPTED. Package closure alone does not perform this action. The observed reservation remains ASSIGNED; do not label it consumed. Weekly acceptance and OOP acceptance remain separate.
 
-![Independent accepted OOP occurrence and audit](/img/guide/fig-064.jpg)
+![Independent accepted OOP occurrence and audit](/img/guide/1.1/fig-064.jpg)
 
 <p className="figcaption"><strong>Figure 11.9</strong> Independent accepted OOP occurrence and audit</p>

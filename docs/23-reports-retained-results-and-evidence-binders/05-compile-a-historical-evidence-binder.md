@@ -18,7 +18,7 @@ chapter_title: "Reports retained results and evidence binders"
 
 6. Confirm compilation added no accepted utilization, check-history credit, component life, Last Done or directive accomplishment. In this exercise, all 106 tracked current business tables remain unchanged across Reporting.
 
-![One frozen binder containing the two historical evidence files](/img/guide/fig-112.jpg)
+![One frozen binder containing the two historical evidence files](/img/guide/1.1/fig-112.jpg)
 
 <p className="figcaption"><strong>Figure 23.4</strong> One frozen binder containing the two historical evidence files</p>
 

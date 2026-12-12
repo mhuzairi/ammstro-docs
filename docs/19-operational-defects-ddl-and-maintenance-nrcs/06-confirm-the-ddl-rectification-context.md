@@ -18,6 +18,6 @@ chapter_title: "Operational defects DDL and maintenance NRCs"
 
 6. Complete the required work and independent Records/evidence handoffs. For a converted DDL, retain proof of its owning converted-source work as well as the actual rectification. Close against the exact accepted rectification result; an administrative review alone is not rectification evidence.
 
-![MOC assigns the exact rectification package with a local target time; unknown FH/FC stay blank](/img/guide/fig-097.png)
+![MOC assigns the exact rectification package with a local target time; unknown FH/FC stay blank](/img/guide/1.1/fig-097.png)
 
 <p className="figcaption"><strong>Figure 19.3</strong> MOC assigns the exact rectification package with a local target time; unknown FH/FC stay blank</p>

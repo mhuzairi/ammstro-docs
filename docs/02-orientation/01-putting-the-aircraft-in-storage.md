@@ -26,10 +26,10 @@ The approved installation address, your account and intended organization/aircra
 
 :::
 
-![The proposed storage episode awaits separate approval. The aircraft retains its original status.](/img/guide/fig-010.png)
+![The proposed storage episode awaits separate approval. The aircraft retains its original status.](/img/guide/1.1/fig-010.png)
 
 <p className="figcaption"><strong>Figure 02.1</strong> The proposed storage episode awaits separate approval. The aircraft retains its original status.</p>
 
-![The approved storage episode shows the aircraft as stored, with elapsed time and the next calendar slot.](/img/guide/fig-011.jpg)
+![The approved storage episode shows the aircraft as stored, with elapsed time and the next calendar slot.](/img/guide/1.1/fig-011.jpg)
 
 <p className="figcaption"><strong>Figure 02.2</strong> The approved storage episode shows the aircraft as stored, with elapsed time and the next calendar slot.</p>

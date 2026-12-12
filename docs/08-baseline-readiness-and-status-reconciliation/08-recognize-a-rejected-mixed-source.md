@@ -22,23 +22,23 @@ The recorded negative example uses TRAIN-B737-STATUS-INVALID-001-R01. The first 
 
 7. Close, sign out, reopen and reload the same batch. The recorded saved result remains VALIDATION FAILED with two unrouted records and zero pending or committed domain records. Resume now opens **Validate** with all five issues and the corrected-source/new-draft guidance. **Back** shows **Retained source records**; choosing a file, Upload source and Add record are disabled. Return with **Continue to validation**. Do not revalidate to reproduce a screen.
 
-![A durable draft can be closed and resumed without creating a replacement](/img/guide/fig-033.jpg)
+![A durable draft can be closed and resumed without creating a replacement](/img/guide/1.1/fig-033.jpg)
 
 <p className="figcaption"><strong>Figure 08.3</strong> A durable draft can be closed and resumed without creating a replacement</p>
 
-![Unresolved source aircraft identity receives a controlled rejection](/img/guide/fig-034.jpg)
+![Unresolved source aircraft identity receives a controlled rejection](/img/guide/1.1/fig-034.jpg)
 
 <p className="figcaption"><strong>Figure 08.4</strong> Unresolved source aircraft identity receives a controlled rejection</p>
 
-![One AJL and one accomplishment are staged without domain acceptance](/img/guide/fig-035.jpg)
+![One AJL and one accomplishment are staged without domain acceptance](/img/guide/1.1/fig-035.jpg)
 
 <p className="figcaption"><strong>Figure 08.5</strong> One AJL and one accomplishment are staged without domain acceptance</p>
 
-![Resume reopens the five retained validation issues and supported correction guidance](/img/guide/fig-036.jpg)
+![Resume reopens the five retained validation issues and supported correction guidance](/img/guide/1.1/fig-036.jpg)
 
 <p className="figcaption"><strong>Figure 08.6</strong> Resume reopens the five retained validation issues and supported correction guidance</p>
 
-![Retained source controls cannot overwrite the staged records](/img/guide/fig-037.jpg)
+![Retained source controls cannot overwrite the staged records](/img/guide/1.1/fig-037.jpg)
 
 <p className="figcaption"><strong>Figure 08.7</strong> Retained source controls cannot overwrite the staged records</p>
 

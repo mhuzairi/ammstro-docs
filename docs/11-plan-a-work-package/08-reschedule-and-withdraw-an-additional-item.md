@@ -22,6 +22,6 @@ PPC owns these changes after Planning submits a package. Check the exact aircraf
 
 Use an eligible unperformed addition for withdrawal practice. Retain required scheduled scope, completed work, signatures and audit history. Recheck affected supply and execution readiness after a change.
 
-![Optional item retained as withdrawn after a fresh login](/img/guide/fig-056.jpg)
+![Optional item retained as withdrawn after a fresh login](/img/guide/1.1/fig-056.jpg)
 
 <p className="figcaption"><strong>Figure 11.1</strong> Optional item retained as withdrawn after a fresh login</p>

@@ -32,6 +32,6 @@ Learning outcome: inspect entitlement, capture and verify a deployment backup, a
 
 Training evidence: scoped licence installation, populated capture/integrity/compatibility, separate operator approval, actual supervisor restore COMPLETE and post-restart functional/byte continuity are verified in the owned synthetic installation. Use the restore procedure only in an authorized deployment-wide exercise window.
 
-![The Platform Owner sees the three new destination cards. The empty approved profile selectors indicate no service was configured in this fixture.](/img/guide/fig-113.png)
+![The Platform Owner sees the three new destination cards. The empty approved profile selectors indicate no service was configured in this fixture.](/img/guide/1.1/fig-113.png)
 
 <p className="figcaption"><strong>Figure 24.1</strong> The Platform Owner sees the three new destination cards. The empty approved profile selectors indicate no service was configured in this fixture.</p>

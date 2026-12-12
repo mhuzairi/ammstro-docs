@@ -20,13 +20,13 @@ Do not close a gap by assuming that no activity occurred during an undocumented 
 
 The historical import totals come from the exact committed Phase-In validation, not from today's aircraft records. In the B737 example they remain 1,559 LDND, 1,051 compliance and 808 components after later work. The historical quality-warning total was not recorded, so **Not recorded** is the correct result. Validation errors, current warnings and historical quality warnings are different measures.
 
-![Frozen B737 import totals after an independent planner reload](/img/guide/fig-031.png)
+![Frozen B737 import totals after an independent planner reload](/img/guide/1.1/fig-031.png)
 
 <p className="figcaption"><strong>Figure 08.1</strong> Frozen B737 import totals after an independent planner reload</p>
 
 A reconciliation session still under review has no closure date. **Not recorded** does not mean the session closed on its initiation date. Known zero counts remain zero; unavailable values are not converted to zero.
 
-![An unclosed session keeps its review state and unavailable closure date](/img/guide/fig-032.png)
+![An unclosed session keeps its review state and unavailable closure date](/img/guide/1.1/fig-032.png)
 
 <p className="figcaption"><strong>Figure 08.2</strong> An unclosed session keeps its review state and unavailable closure date</p>
 

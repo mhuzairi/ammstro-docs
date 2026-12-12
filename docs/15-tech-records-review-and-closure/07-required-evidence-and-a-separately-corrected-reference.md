@@ -22,6 +22,6 @@ Keep the work result, evidence review and owning handoff separate. A signed chil
 
 For reference-based evidence, retain revision filenames, locations and checksums in the controlled source record and rejection/review notes. The moving current reference is not a managed binary version history. Never infer file custody or an immutable file pin from a filename/status badge.
 
-![Historical R01 rejection excerpt; full reason retained in OIL and case evidence](/img/guide/fig-075.png)
+![Historical R01 rejection excerpt; full reason retained in OIL and case evidence](/img/guide/1.1/fig-075.png)
 
 <p className="figcaption"><strong>Figure 15.5</strong> Historical R01 rejection excerpt; full reason retained in OIL and case evidence</p>

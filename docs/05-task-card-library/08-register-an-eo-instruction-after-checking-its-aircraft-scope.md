@@ -10,7 +10,7 @@ In **Engineering \> Task Cards \> EO Task Cards**, find the intended EO and chec
 
 Select **Register** once. Reopen the list and confirm **Registered**, then use **Artifact** to inspect the retained instruction. A separate reviewer should reopen the saved row after reload. Registration does not approve the EO or accomplish its work.
 
-![Registered Part 1 instruction and aircraft scope after independent STSE reload](/img/guide/fig-023.jpg)
+![Registered Part 1 instruction and aircraft scope after independent STSE reload](/img/guide/1.1/fig-023.jpg)
 
 <p className="figcaption"><strong>Figure 05.7</strong> Registered Part 1 instruction and aircraft scope after independent STSE reload</p>
 

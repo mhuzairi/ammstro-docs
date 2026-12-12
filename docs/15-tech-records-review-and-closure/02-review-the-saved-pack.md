@@ -20,7 +20,7 @@ chapter_title: "Tech Records review and closure"
 
 Check calendar and counter results separately. A saved performed date can advance a calendar Last Done while unobserved FH/FC remain unknown. Verify the actual writeback and subsequent forecast; do not infer counter-based readiness from the date alone.
 
-![Package awaits its separate closure action after Records acceptance](/img/guide/fig-072.jpg)
+![Package awaits its separate closure action after Records acceptance](/img/guide/1.1/fig-072.jpg)
 
 <p className="figcaption"><strong>Figure 15.2</strong> Package awaits its separate closure action after Records acceptance</p>
 

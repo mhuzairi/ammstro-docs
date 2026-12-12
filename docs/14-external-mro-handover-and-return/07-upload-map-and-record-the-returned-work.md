@@ -20,6 +20,6 @@ chapter_title: "External MRO handover and return"
 
 To correct a mapping, upload the replacement DFP and select the exact **Current mapping** and **Replacement DFP**. Choose **Supersede mapping** and give the correction reason. **DFP mapping history** retains the original link. PPC reconciles the corrected return again. Records requires one current mapping per Task Order and verifies the selected file against its saved checksum and size before acceptance.
 
-![Current returned fields available to Records](/img/guide/fig-069.jpg)
+![Current returned fields available to Records](/img/guide/1.1/fig-069.jpg)
 
 <p className="figcaption"><strong>Figure 14.2</strong> Current returned fields available to Records</p>

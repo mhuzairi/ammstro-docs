@@ -79,6 +79,6 @@ const learningPaths = tableRows(ref('learning-paths-by-responsibility')).map(([r
 fs.mkdirSync(path.dirname(OUT), {recursive: true});
 fs.writeFileSync(
   OUT,
-  JSON.stringify({revision: 'Rev 1.1', site: SITE, chapters, pages, glossary, troubleshooting, learningPaths}),
+  JSON.stringify({revision: JSON.parse(fs.readFileSync(path.join(ROOT, 'revision.json'), 'utf8')).label, site: SITE, chapters, pages, glossary, troubleshooting, learningPaths}),
 );
 console.log(`mcp index: ${pages.length} pages, ${glossary.length} glossary terms, ${troubleshooting.length} problems, ${learningPaths.length} roles`);

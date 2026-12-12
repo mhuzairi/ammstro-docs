@@ -10,7 +10,7 @@ Reopen the saved PE after independent approval and confirm **Approved**. The B73
 
 In **Action Plan**, use **Create EO** on the intended Part 1 action. Review the inherited PE/action context and the one-time document-change scope, then save one draft. After that draft exists, use the same action's **Open EO** link. Wait for the EO workspace to finish loading and verify its reference before editing or capturing the screen. **Create Another EO** is not a reload action.
 
-![Independent STSE reopens the exact linked Part 1 EO draft after reload](/img/guide/fig-085.jpg)
+![Independent STSE reopens the exact linked Part 1 EO draft after reload](/img/guide/1.1/fig-085.jpg)
 
 <p className="figcaption"><strong>Figure 17.8</strong> Independent STSE reopens the exact linked Part 1 EO draft after reload</p>
 

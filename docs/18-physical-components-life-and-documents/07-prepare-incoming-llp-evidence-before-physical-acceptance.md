@@ -16,7 +16,7 @@ chapter_title: "Physical components life and documents"
 
 5. Continue the separate qualified work, signed completion, accepted Records and independently verified outgoing-disposition evidence. **Accept physical replacement** remains unavailable until its prerequisites are satisfied. Pending submission or verification alone does not create an incoming unit.
 
-![Exact pending identity and full hash remain readable after reload](/img/guide/fig-092.jpg)
+![Exact pending identity and full hash remain readable after reload](/img/guide/1.1/fig-092.jpg)
 
 <p className="figcaption"><strong>Figure 18.4</strong> Exact pending identity and full hash remain readable after reload</p>
 

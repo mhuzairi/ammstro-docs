@@ -16,6 +16,6 @@ chapter_title: "Operational defects DDL and maintenance NRCs"
 
 Reopen the saved finding and child identities. Raising a child does not sign it, resolve the finding or release the source task. A component or structural route must continue through its owning Engineering workflow.
 
-![Reviewed Cleaning child and explicit source blocker](/img/guide/fig-095.jpg)
+![Reviewed Cleaning child and explicit source blocker](/img/guide/1.1/fig-095.jpg)
 
 <p className="figcaption"><strong>Figure 19.1</strong> Reviewed Cleaning child and explicit source blocker</p>

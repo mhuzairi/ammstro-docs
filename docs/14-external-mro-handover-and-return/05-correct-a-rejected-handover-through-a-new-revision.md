@@ -18,6 +18,6 @@ chapter_title: "External MRO handover and return"
 
 For the fictional CVR exercise, R01 deliberately used visit reference `SYN-UG-B737-CVR-VISIT-OLD`. Receiving rejected it under `SYN-UG-B737-CVR-REJECT-R01`. R02 was issued with `SYN-UG-B737-CVR-VISIT-R02` and acknowledged under `SYN-UG-B737-CVR-ACK-R02`. Only the handover reference was corrected: the one Task Order and scope hash are unchanged, and source man-hours remain unknown. The two receiving decisions are retained separately; attempts to overwrite either are rejected. The CVR Task Order is still NOT\_STARTED at this checkpoint. Declared exercise.
 
-![Retained rejection and current revision issue control](/img/guide/fig-068.jpg)
+![Retained rejection and current revision issue control](/img/guide/1.1/fig-068.jpg)
 
 <p className="figcaption"><strong>Figure 14.1</strong> Retained rejection and current revision issue control</p>

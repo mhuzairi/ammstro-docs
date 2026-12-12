@@ -18,6 +18,6 @@ chapter_title: "Physical components life and documents"
 
 6. Confirm the saved installed state. In a fresh reviewer session, search by serial number, then open **History**. Inspect both the original removal and the single install; open **Detail** to trace the installed identity, date and source work. Reload the page and repeat those checks.
 
-![Same physical unit installed after an independent actual page reload](/img/guide/fig-091.jpg)
+![Same physical unit installed after an independent actual page reload](/img/guide/1.1/fig-091.jpg)
 
 <p className="figcaption"><strong>Figure 18.3</strong> Same physical unit installed after an independent actual page reload</p>

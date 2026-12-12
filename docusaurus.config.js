@@ -1,5 +1,11 @@
 // @ts-check
 import {themes as prismThemes} from 'prism-react-renderer';
+import fs from 'node:fs';
+const revision = JSON.parse(fs.readFileSync('./revision.json', 'utf8'));
+
+// Archived revisions (created by `docusaurus docs:version <id>` in the convert-revision workflow)
+const archived = fs.existsSync('./versions.json') ? JSON.parse(fs.readFileSync('./versions.json', 'utf8')) : [];
+const PDF = `pathname:///pdf/AMMS_User_Guide_Rev_${revision.id}.pdf`;
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -33,7 +39,8 @@ const config = {
           showLastUpdateTime: false,
           lastVersion: 'current',
           versions: {
-            current: {label: 'Rev 1.1', badge: true},
+            current: {label: revision.label, badge: true},
+            ...Object.fromEntries(archived.map((v) => [v, {label: `Rev ${v}`, path: `rev-${v}`, banner: 'unmaintained'}])),
           },
         },
         blog: false,
@@ -69,9 +76,9 @@ const config = {
         background: {light: 'rgba(255,255,255,0.95)', dark: 'rgba(20,24,33,0.95)'},
       },
       announcementBar: {
-        id: 'rev-1-1',
+        id: `rev-${revision.id}`,
         content:
-          'Revision 1.1 (10/12/2026). Training examples use fictional B737 records and confer no maintenance certification or operational release.',
+          `Revision ${revision.id} (${revision.date}). Training examples use fictional B737 records and confer no maintenance certification or operational release.`,
         isCloseable: true,
       },
       navbar: {
@@ -84,7 +91,7 @@ const config = {
           {to: '/guide/reference/common-problems-and-safe-recovery', label: 'Troubleshooting', position: 'left'},
           {to: '/mcp-server', label: 'MCP', position: 'right'},
           {type: 'docsVersionDropdown', position: 'right'},
-          {href: 'pathname:///AMMS_User_Guide_Rev_1_1.pdf', label: 'PDF', position: 'right'},
+          {href: PDF, label: 'PDF', position: 'right'},
           {href: 'https://ammstro.com', label: 'ammstro.com', position: 'right'},
         ],
       },
@@ -104,7 +111,7 @@ const config = {
             items: [
               {label: 'Glossary', to: '/guide/reference/glossary'},
               {label: 'Common problems', to: '/guide/reference/common-problems-and-safe-recovery'},
-              {label: 'Download PDF (Rev 1.1)', href: 'pathname:///AMMS_User_Guide_Rev_1_1.pdf'},
+              {label: `Download PDF (${revision.label})`, href: PDF},
             ],
           },
           {

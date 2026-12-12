@@ -24,11 +24,11 @@ Use this after Phase-In for controlled evidence that belongs after the locked ba
 
 8. **Refresh domain status** and require both rows to show **Committed**. After a fresh sign-in/reload, find the same source under **Aircraft Status Update Batches \> View result**. Open batches are listed first; committed/cancelled results remain available. Check the task-specific history and independent counters. Do not repeat upload, flight acceptance or Records acceptance to prove persistence.
 
-![One accepted flight and a separately pending Records task](/img/guide/fig-038.jpg)
+![One accepted flight and a separately pending Records task](/img/guide/1.1/fig-038.jpg)
 
 <p className="figcaption"><strong>Figure 08.8</strong> One accepted flight and a separately pending Records task</p>
 
-![Independent Records user reopens the committed result after reload](/img/guide/fig-039.jpg)
+![Independent Records user reopens the committed result after reload](/img/guide/1.1/fig-039.jpg)
 
 <p className="figcaption"><strong>Figure 08.9</strong> Independent Records user reopens the committed result after reload</p>
 

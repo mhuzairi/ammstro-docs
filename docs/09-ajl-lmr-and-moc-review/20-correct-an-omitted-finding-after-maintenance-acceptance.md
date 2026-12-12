@@ -22,6 +22,6 @@ Responsible role: MOC reviewer. Use this route only for an omitted finding from 
 
 7. Hand the pending DDL to its authorized reviewer, or the structural record to Engineering. Recording the supplement does not approve a deferment, certify a repair or release the aircraft.
 
-![Enter a source finding supplement before recording](/img/guide/fig-050.jpg)
+![Enter a source finding supplement before recording](/img/guide/1.1/fig-050.jpg)
 
 <p className="figcaption"><strong>Figure 09.11</strong> Enter a source finding supplement before recording</p>

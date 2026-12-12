@@ -1,7 +1,24 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
-  "rewrites": [{"source": "/mcp", "destination": "/api/mcp"}],
-  "functions": {"api/mcp.js": {"includeFiles": "api/_data/**"}},
-  "headers": [{"source": "/mcp", "headers": [{"key": "Cache-Control", "value": "no-store"}]}]
+  "rewrites": [
+    {"source": "/mcp", "destination": "/api/mcp"},
+    {"source": "/mcp/editor", "destination": "/api/mcp-editor"},
+    {"source": "/.well-known/oauth-protected-resource", "destination": "/api/oauth?step=resource-metadata"},
+    {"source": "/.well-known/oauth-protected-resource/mcp/editor", "destination": "/api/oauth?step=resource-metadata"},
+    {"source": "/.well-known/oauth-authorization-server", "destination": "/api/oauth?step=as-metadata"},
+    {"source": "/.well-known/oauth-authorization-server/mcp/editor", "destination": "/api/oauth?step=as-metadata"},
+    {"source": "/oauth/register", "destination": "/api/oauth?step=register"},
+    {"source": "/oauth/authorize", "destination": "/api/oauth?step=authorize"},
+    {"source": "/oauth/callback", "destination": "/api/oauth?step=callback"},
+    {"source": "/oauth/token", "destination": "/api/oauth?step=token"}
+  ],
+  "functions": {
+    "api/mcp.js": {"includeFiles": "api/_data/**"},
+    "api/mcp-editor.js": {"includeFiles": "{api/_data/**,revision.json}"},
+    "api/editor-upload.js": {"maxDuration": 60, "includeFiles": "revision.json"}
+  },
+  "headers": [
+    {"source": "/(mcp|mcp/editor|oauth/.*)", "headers": [{"key": "Cache-Control", "value": "no-store"}]}
+  ]
 }

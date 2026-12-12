@@ -18,11 +18,11 @@ Use an administrator account and the approved access request. Role selection and
 
 5. For the training exercise, deactivate only the temporary full-fleet binding, then reactivate the original specific-aircraft binding. Enter reasons/references for both commands. Reopen after reload and check separate-user access again. Retain inactive bindings and audit history.
 
-![Review the existing role and explicit full-fleet scope before assigning](/img/guide/fig-008.jpg)
+![Review the existing role and explicit full-fleet scope before assigning](/img/guide/1.1/fig-008.jpg)
 
 <p className="figcaption"><strong>Figure 01.8</strong> Review the existing role and explicit full-fleet scope before assigning</p>
 
-![The original aircraft scope is restored and the temporary assignment remains inactive](/img/guide/fig-009.jpg)
+![The original aircraft scope is restored and the temporary assignment remains inactive](/img/guide/1.1/fig-009.jpg)
 
 <p className="figcaption"><strong>Figure 01.9</strong> The original aircraft scope is restored and the temporary assignment remains inactive</p>
 

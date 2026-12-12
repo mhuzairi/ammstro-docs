@@ -18,6 +18,6 @@ chapter_title: "Inherited compliance and supporting publications"
 
 Engineering -\> Technical Publications -\> Staged Missing TP Queue -\> Run Missing TP Scan is the observed queue-population action. Wait for successful completion, then inspect the saved queue. The B737 repair rerun recorded 1,050 open directive gaps (959 distinct references); the visible list shows the first 50. A fresh repeat added zero gaps and a separate reload retained the queue. These are missing-source obligations, not accepted applicability or accomplishment. Repair evidence and final-check status.
 
-![Saved Missing TP queue retains the unresolved source obligations](/img/guide/fig-029.jpg)
+![Saved Missing TP queue retains the unresolved source obligations](/img/guide/1.1/fig-029.jpg)
 
 <p className="figcaption"><strong>Figure 07.1</strong> Saved Missing TP queue retains the unresolved source obligations</p>

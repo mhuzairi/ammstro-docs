@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Convert the AMMS user guide PDF into Docusaurus Markdown pages.
 
-Usage: python3 scripts/convert/convert.py <guide.pdf> <repo-root>
+Usage: python3 scripts/convert/convert.py <guide.docx|guide.pdf> <repo-root> <revision-id>
+  e.g. python3 scripts/convert/convert.py source/AMMS_User_Guide.docx . 1.2
+Figures go to static/img/guide/<revision-id>/ so archived revisions keep their own screenshots.
 
 Structure rules (derived from the Word styles used in the PDF):
   Calibri-Bold 18pt  -> chapter (H1)  -> folder
@@ -21,8 +23,9 @@ import sys
 import pymupdf
 
 PDF, ROOT = sys.argv[1], sys.argv[2]
+REV = sys.argv[3] if len(sys.argv) > 3 else "current"
 DOCS = os.path.join(ROOT, "docs")
-IMG = os.path.join(ROOT, "static", "img", "guide")
+IMG = os.path.join(ROOT, "static", "img", "guide", REV)
 LINK_COLOR = 0x0563C1
 CAPTION_COLOR = 0x4F81BD
 
@@ -372,7 +375,7 @@ def finish(els):
                 with open(os.path.join(IMG, fname), "wb") as f:
                     f.write(raw)
                 fig_count += 1
-                out.append(f"![](/img/guide/{fname})")
+                out.append(f"![](/img/guide/{REV}/{fname})")
                 pending_img = len(out) - 1
             elif k == "cap":
                 cap = e["text"].strip()

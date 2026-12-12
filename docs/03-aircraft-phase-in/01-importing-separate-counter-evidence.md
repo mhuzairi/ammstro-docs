@@ -26,6 +26,6 @@ The approved aircraft identity/type, source manifest and complete reviewed basel
 
 Use **Resume Draft Phase-In** from Phase-In to resume the appropriate existing draft at its saved stage. Review the retained aircraft type, owner and drawing-group scope when opening or editing a draft. A restart that discards downstream draft work requires the UI confirmation. Keep committed or distributed evidence under controlled correction and reconciliation.
 
-![The Phase-In entry screen before importing or committing maintenance evidence.](/img/guide/fig-013.png)
+![The Phase-In entry screen before importing or committing maintenance evidence.](/img/guide/1.1/fig-013.png)
 
 <p className="figcaption"><strong>Figure 03.1</strong> The Phase-In entry screen before importing or committing maintenance evidence.</p>

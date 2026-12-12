@@ -38,12 +38,12 @@ The B737 standalone AD first opened its saved Draft PE without adding type scope
 
 The B737 exercise's synthetic form is saved after reload. It stipulates fictional Configuration 2 and budget figures while preserving unknown original inspection history. Attaching a PDF does not apply its assumptions to structured decisions. Artifact lesson evidence.
 
-![Saved primary AD and separately controlled supporting bulletin](/img/guide/fig-078.jpg)
+![Saved primary AD and separately controlled supporting bulletin](/img/guide/1.1/fig-078.jpg)
 
 <p className="figcaption"><strong>Figure 17.1</strong> Saved primary AD and separately controlled supporting bulletin</p>
 
 The B737 budget exercise is 3 labour hours at rate 100, with both totals 300. Save, reopen in the checker account and compare every entered value before submission. Blank currency/manpower/elapsed-time values remain unknown. In the observed PE route, the checker name is metadata; TSE submission and CAMO Head approval are separate audited actions. EO approval positions apply later. Preparation, repaired Save and approval evidence.
 
-![Independent approval and next Instruction step](/img/guide/fig-079.jpg)
+![Independent approval and next Instruction step](/img/guide/1.1/fig-079.jpg)
 
 <p className="figcaption"><strong>Figure 17.2</strong> Independent approval and next Instruction step</p>

@@ -12,7 +12,7 @@ Reopen the saved PE and verify the aircraft, outcome, basis and status. Ask the 
 
 The separate B737 qualification source is **TRAIN-TP-B737-APPLICABILITY-005 R01**, page1. The fictional virtual exercise applies to9M-SKA. One native TSE Directive decision is visible after reload and an independent STSE read. Keep this qualification PE in **DRAFT** with no action items; it is separate from the two-part operational exercise.
 
-![Independent STSE read of the saved draft applicability decision](/img/guide/fig-084.jpg)
+![Independent STSE read of the saved draft applicability decision](/img/guide/1.1/fig-084.jpg)
 
 <p className="figcaption"><strong>Figure 17.7</strong> Independent STSE read of the saved draft applicability decision</p>
 

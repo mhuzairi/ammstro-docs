@@ -10,7 +10,7 @@ Use the workbook's dated baseline and accepted source timeline. Small synthetic 
 
 The learner should trace one phased block, one independent calendar/counter task and one operational/occurrence-controlled record to their respective authority and view. Explain why a counter-only candidate can lack a projected date, why an unknown reading is not zero, and why calendar accomplishment alone need not supply new FH/FC.
 
-![Historical example of a completed NRC's source-linked LDND](/img/guide/fig-055.jpg)
+![Historical example of a completed NRC's source-linked LDND](/img/guide/1.1/fig-055.jpg)
 
 <p className="figcaption"><strong>Figure 10.1</strong> Historical example of a completed NRC's source-linked LDND</p>
 

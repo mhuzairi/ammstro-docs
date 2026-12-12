@@ -14,6 +14,6 @@ chapter_title: "AJL LMR and MOC review"
 
 4. For a rejected canonical interpretation, Line can open its saved workspace, enter a reason and choose **Reopen capture**. Recheck the retained source, then **Submit for MOC review**. Acceptance remains a later authorized decision; reopening an accepted workspace is a read-only action, not editing its original facts.
 
-![Separate reviewer confirms the returned source after reload](/img/guide/fig-045.jpg)
+![Separate reviewer confirms the returned source after reload](/img/guide/1.1/fig-045.jpg)
 
 <p className="figcaption"><strong>Figure 09.6</strong> Separate reviewer confirms the returned source after reload</p>

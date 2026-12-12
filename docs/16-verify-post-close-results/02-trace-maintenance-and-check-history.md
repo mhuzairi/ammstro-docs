@@ -14,6 +14,6 @@ chapter_title: "Verify post close results"
 
 4. Distinguish imported baseline facts from later accepted maintenance. Preserve original history, withdrawn items, earlier rejected evidence and the actual scope members of grouped orders.
 
-![Planning reads the exact completed package's history](/img/guide/fig-077.jpg)
+![Planning reads the exact completed package's history](/img/guide/1.1/fig-077.jpg)
 
 <p className="figcaption"><strong>Figure 16.2</strong> Planning reads the exact completed package's history</p>

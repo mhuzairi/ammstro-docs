@@ -16,6 +16,6 @@ chapter_title: "AJL LMR and MOC review"
 
 5. Apply once through the supported action. Reopen in a fresh session and after reload. Compare the effective journey, preserved original source, difference readings and downstream reconciliation. Investigate an uncertain response on the same record before retrying.
 
-![New correction evidence retained with exact metadata](/img/guide/fig-047.jpg)
+![New correction evidence retained with exact metadata](/img/guide/1.1/fig-047.jpg)
 
 <p className="figcaption"><strong>Figure 09.8</strong> New correction evidence retained with exact metadata</p>

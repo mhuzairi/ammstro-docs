@@ -8,7 +8,7 @@ chapter_title: "New publications and Engineering Orders"
 
 After completing the EO details, resources and exact TSF003/task-card review, open **Approval / Activation** and submit once. The creator's submission, independent reviewer and final approver are separate recorded decisions. Each reviewer must inspect the exact retained instruction and scope before signing. Reopen the saved record to confirm the resulting status and chain.
 
-![Active Part 1 EO with separate creator, reviewer and approver decisions](/img/guide/fig-086.jpg)
+![Active Part 1 EO with separate creator, reviewer and approver decisions](/img/guide/1.1/fig-086.jpg)
 
 <p className="figcaption"><strong>Figure 17.9</strong> Active Part 1 EO with separate creator, reviewer and approver decisions</p>
 

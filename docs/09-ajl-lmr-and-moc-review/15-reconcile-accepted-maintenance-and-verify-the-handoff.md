@@ -10,6 +10,6 @@ With MOC authority, open the accepted journey's **Certification & Acceptance** s
 
 Use **Operations \> Checks & LMR** for operational Transit checks. Inspect actual performance, source AJL/LMR links, evidence and certification. Confirmed operational checks are separate from the scheduled **Fleet \> LDND / Planning** list. A prior performed check does not establish the next flight's check.
 
-![MOC reviews the retained accepted flight and reconciliation control](/img/guide/fig-046.jpg)
+![MOC reviews the retained accepted flight and reconciliation control](/img/guide/1.1/fig-046.jpg)
 
 <p className="figcaption"><strong>Figure 09.7</strong> MOC reviews the retained accepted flight and reconciliation control</p>

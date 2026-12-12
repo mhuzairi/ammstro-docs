@@ -1,0 +1,76 @@
+name: convert-revision
+
+# Runs when a pull request changes the Word source (normally opened by the MCP editor upload).
+# Converts it to site pages on the same branch, archives the previous revision and reports back.
+# Publishing still requires the code owner's approval (ruleset protect-main).
+on:
+  pull_request:
+    paths: ['source/**']
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: convert-${{ github.head_ref }}
+  cancel-in-progress: true
+
+jobs:
+  convert:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref }}
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          npm ci
+          pip install python-docx pymupdf
+
+      - name: Install LibreOffice (only if no PDF was uploaded)
+        if: hashFiles('source/AMMS_User_Guide.pdf') == ''
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends libreoffice-writer >/dev/null
+
+      - name: Convert revision
+        env:
+          REPORT: ${{ runner.temp }}/report.md
+        run: bash scripts/convert/revision.sh
+
+      - name: Commit converted pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+          else
+            git commit -q -m "Convert $(jq -r .label revision.json) to site pages"
+            git push origin HEAD:${{ github.head_ref }}
+          fi
+
+      - name: Post report
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPORT: ${{ runner.temp }}/report.md
+        run: |
+          if [ ! -s "$REPORT" ]; then
+            printf '<!-- convert-revision -->\n### Conversion failed\n\nSee the [workflow log](%s). The published site is unchanged.\n' \
+              "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" > "$REPORT"
+          fi
+          gh pr comment ${{ github.event.pull_request.number }} --body-file "$REPORT" --edit-last --create-if-none \
+            || gh pr comment ${{ github.event.pull_request.number }} --body-file "$REPORT"

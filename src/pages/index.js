@@ -3,8 +3,9 @@ import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import manifest from '@site/src/data/manifest.json';
 import styles from './index.module.css';
+import revision from '@site/revision.json';
 
-// From "Learning paths by responsibility" (Rev 1.1). Everyone starts with chapters 1-2.
+// From "Learning paths by responsibility". Everyone starts with chapters 1-2.
 const ROLES = [
   {role: 'Organization administrator', primary: [1, 2], handoffs: 'Role/scope checks for each functional path; Platform Owner separation in 24'},
   {role: 'Phase-In and AMP Engineering', primary: [3, 4, 5, 6, 7, 8, 22], handoffs: 'Accepted baseline/currentness in 9-10; instruction/resource use in 11-16'},
@@ -47,7 +48,7 @@ export default function Home() {
     <Layout title="AMMS user guide" description="AMMSTRO AMMS user guide: staff procedures, learning paths and training examples.">
       <header className={styles.hero}>
         <div className="container">
-          <p className={styles.eyebrow}>AMMS user guide · Revision 1.1</p>
+          <p className={styles.eyebrow}>AMMS user guide · Revision {revision.id}</p>
           <h1 className={styles.title}>Learn AMMS by the work you do</h1>
           <p className={styles.lead}>
             Step-by-step procedures for every AMMS workflow, from first sign-in and aircraft Phase-In to Work Package

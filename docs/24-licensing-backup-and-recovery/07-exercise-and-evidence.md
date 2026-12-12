@@ -18,7 +18,7 @@ Sources: docs/runbooks/licensing\_runbook.md; docs/runbooks/backup\_restore\_run
 
 Backup includes the deployment database and its managed files. A rejected metadata-only intake may remain in the database without stored document bytes. Its retained browser reference is not a PDF. Where the strict rejected-source checks establish that no accepted or other live use exists, the package inventory declares the record non-custodial and explicitly says content was not captured. Other unsupported references and missing managed files continue to block capture.
 
-![Successful current-schema capture with earlier failed attempts retained](/img/guide/fig-117.jpg)
+![Successful current-schema capture with earlier failed attempts retained](/img/guide/1.1/fig-117.jpg)
 
 <p className="figcaption"><strong>Figure 24.5</strong> Successful current-schema capture with earlier failed attempts retained</p>
 
@@ -26,15 +26,15 @@ The final28 October 2026 populated backup contains 1262 managed files and 1216 r
 
 Immediately after restore,133of136checked cohorts match exactly; only policy-refresh timestamps, the successful licence recovery-safety audit and the advancing verified clock differ. After functional history/download checks,130remain exact: the additional differences are 7normal document-access audit events with matching inbox records and2managed-file integrity-check timestamps. No existing audit/history row was removed or rewritten. Installed licences, users, roles/bindings, maintenance, stock and component history are exact. The cutover retained the highest verified time,12:17:54.772833 UTC, and subsequent normal use advanced it. Ordinary restart did not renew the20 November2026licence.
 
-![Final populated backup passes integrity and compatibility for all four tenants](/img/guide/fig-118.jpg)
+![Final populated backup passes integrity and compatibility for all four tenants](/img/guide/1.1/fig-118.jpg)
 
 <p className="figcaption"><strong>Figure 24.6</strong> Final populated backup passes integrity and compatibility for all four tenants</p>
 
-![Exact independently approved request is COMPLETE after native owner reauthentication](/img/guide/fig-119.jpg)
+![Exact independently approved request is COMPLETE after native owner reauthentication](/img/guide/1.1/fig-119.jpg)
 
 <p className="figcaption"><strong>Figure 24.7</strong> Exact independently approved request is COMPLETE after native owner reauthentication</p>
 
-![Restored historical custody decisions and immutable versions remain available](/img/guide/fig-120.jpg)
+![Restored historical custody decisions and immutable versions remain available](/img/guide/1.1/fig-120.jpg)
 
 <p className="figcaption"><strong>Figure 24.8</strong> Restored historical custody decisions and immutable versions remain available</p>
 

@@ -18,6 +18,6 @@ When an authorized user returns after successful commitment, the completed sessi
 
 5. After an uncertain response during the original operation, give the support owner the exact session/run reference and check its saved result before any retry. A new blank intake form alone cannot decide whether the earlier work succeeded.
 
-![Phase-In after completed commitment opens with no active draft session](/img/guide/fig-015.png)
+![Phase-In after completed commitment opens with no active draft session](/img/guide/1.1/fig-015.png)
 
 <p className="figcaption"><strong>Figure 03.3</strong> Phase-In after completed commitment opens with no active draft session</p>

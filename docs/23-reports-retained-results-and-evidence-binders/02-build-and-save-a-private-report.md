@@ -16,7 +16,7 @@ chapter_title: "Reports retained results and evidence binders"
 
 5. Reopen Report Centre in a fresh session. Select **Load** on that definition. Wait for **Loading selected report** to finish, then verify the columns, filter and preview. Commands are unavailable while the definition loads.
 
-![Saved private definition, columns and CLOSED filter](/img/guide/fig-109.jpg)
+![Saved private definition, columns and CLOSED filter](/img/guide/1.1/fig-109.jpg)
 
 <p className="figcaption"><strong>Figure 23.1</strong> Saved private definition, columns and CLOSED filter</p>
 

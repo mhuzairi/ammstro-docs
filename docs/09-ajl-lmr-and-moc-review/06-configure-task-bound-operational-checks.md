@@ -10,6 +10,6 @@ Use **Templates & Profiles → Operational Check Profiles** with configuration a
 
 Save the draft and inspect validation, exact AMP task identities, phase, source certification and LMR requirements before **Activate**. Reopen after reload. Active definitions remain immutable; do not retire a system starter simply to activate an organization override. Two active definitions at the same organization/aircraft or organization/type tier are a configuration conflict.
 
-![Supervisor reviews the active organization check profile](/img/guide/fig-042.jpg)
+![Supervisor reviews the active organization check profile](/img/guide/1.1/fig-042.jpg)
 
 <p className="figcaption"><strong>Figure 09.3</strong> Supervisor reviews the active organization check profile</p>

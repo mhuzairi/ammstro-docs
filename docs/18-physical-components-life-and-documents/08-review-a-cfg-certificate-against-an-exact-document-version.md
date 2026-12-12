@@ -22,6 +22,6 @@ chapter_title: "Physical components life and documents"
 
 8. Complete independent custody review through **Review custody** when required. This requires TRE/STSE custody authority and independence from that version's author. Reopen the drawer and distinguish **Custody review** from **CFG certificate review**.
 
-![Independent reviewer selects the exact CFG certificate and source version](/img/guide/fig-093.jpg)
+![Independent reviewer selects the exact CFG certificate and source version](/img/guide/1.1/fig-093.jpg)
 
 <p className="figcaption"><strong>Figure 18.5</strong> Independent reviewer selects the exact CFG certificate and source version</p>

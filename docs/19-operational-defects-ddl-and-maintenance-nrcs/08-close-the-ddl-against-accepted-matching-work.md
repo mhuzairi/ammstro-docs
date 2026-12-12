@@ -16,6 +16,6 @@ chapter_title: "Operational defects DDL and maintenance NRCs"
 
 For a converted DDL, the exact converted-source work must also have its own completed, independently verified and accepted receipt. An administrative source-review task cannot replace the actual AMM rectification result. Keep both identities traceable; do not manufacture legacy work or clear dispatch impact directly.
 
-![Independent reviewer confirms a closed DDL after reload](/img/guide/fig-098.jpg)
+![Independent reviewer confirms a closed DDL after reload](/img/guide/1.1/fig-098.jpg)
 
 <p className="figcaption"><strong>Figure 19.4</strong> Independent reviewer confirms a closed DDL after reload</p>

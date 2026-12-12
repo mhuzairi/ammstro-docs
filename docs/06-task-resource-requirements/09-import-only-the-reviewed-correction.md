@@ -18,6 +18,6 @@ For this software-only lesson, the R02 declaration expressly supplies a new fict
 
 4. Reopen the workspace after a fresh sign-in and reload. Check the original controlled requirements and preserve any unresolved PDF/source mapping. This exercise's new resource still has no linked Task Card, stock or Work Package; successful import is not work readiness.
 
-![Correction-only source accepted without replaying the prior accepted row](/img/guide/fig-028.jpg)
+![Correction-only source accepted without replaying the prior accepted row](/img/guide/1.1/fig-028.jpg)
 
 <p className="figcaption"><strong>Figure 06.5</strong> Correction-only source accepted without replaying the prior accepted row</p>

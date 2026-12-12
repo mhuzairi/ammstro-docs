@@ -10,6 +10,6 @@ A manually selected event task has a controlling event and approved AMP profile.
 
 If **Event task authority unavailable** appears, recheck the source, task, aircraft applicability and trigger before release. Keep genuine periodic **Snapshot differs from current** warnings under review as well.
 
-![Independent senior reload shows the exact event authority in the same saved scope](/img/guide/fig-062.png)
+![Independent senior reload shows the exact event authority in the same saved scope](/img/guide/1.1/fig-062.png)
 
 <p className="figcaption"><strong>Figure 11.7</strong> Independent senior reload shows the exact event authority in the same saved scope</p>

@@ -8,7 +8,7 @@ chapter_title: "Controlled programme and document revisions"
 
 Compare added/removed tasks, interval changes, block membership and cadence against the active source. Review every simulation impact; an Amber result requires a source-based decision. A phased block remains atomic where the programme defines it that way. Review aircraft serviceability independently of the draft's prospective coverage.
 
-![A controlled comparison identifies the added task and retained phased blocks](/img/guide/fig-106.jpg)
+![A controlled comparison identifies the added task and retained phased blocks](/img/guide/1.1/fig-106.jpg)
 
 <p className="figcaption"><strong>Figure 22.1</strong> A controlled comparison identifies the added task and retained phased blocks</p>
 

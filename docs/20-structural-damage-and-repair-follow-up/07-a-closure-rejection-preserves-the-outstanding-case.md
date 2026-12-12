@@ -8,7 +8,7 @@ chapter_title: "Structural damage and repair follow up"
 
 Missing verified work or evidence is a refusal. Read the error, reopen the case and inspect its actual status before another action. Do not replace pending classification, unassessed limits or empty work/evidence references with invented values. When a closed record disappears from an active-only filter, select **All statuses** before treating it as missing.
 
-![A premature closure attempt is visibly refused](/img/guide/fig-102.png)
+![A premature closure attempt is visibly refused](/img/guide/1.1/fig-102.png)
 
 <p className="figcaption"><strong>Figure 20.4</strong> A premature closure attempt is visibly refused</p>
 

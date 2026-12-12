@@ -10,7 +10,7 @@ For unchanged source rows, preserve programme-obligation identity through review
 
 After publication, inspect the active instruction requirement. A staging link is not proof that issued work inherits the correct canonical instruction. Open the actual active requirement and subsequent issued order, checking reference, revision and retained source. Do not force a due state or infer authority from a similar alias.
 
-![R05 is active after its controlled publication](/img/guide/fig-107.jpg)
+![R05 is active after its controlled publication](/img/guide/1.1/fig-107.jpg)
 
 <p className="figcaption"><strong>Figure 22.2</strong> R05 is active after its controlled publication</p>
 

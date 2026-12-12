@@ -12,7 +12,7 @@ chapter_title: "New publications and Engineering Orders"
 
 3. Reload, find the same EO and repeat the safe source read. Then choose Open EO to inspect its saved status and approval history. A readable PDF or Registered badge does not itself approve the EO or record maintenance accomplishment.
 
-![EO Task Card viewer identifies the exact retained source after repair](/img/guide/fig-083.png)
+![EO Task Card viewer identifies the exact retained source after repair](/img/guide/1.1/fig-083.png)
 
 <p className="figcaption"><strong>Figure 17.6</strong> EO Task Card viewer identifies the exact retained source after repair</p>
 

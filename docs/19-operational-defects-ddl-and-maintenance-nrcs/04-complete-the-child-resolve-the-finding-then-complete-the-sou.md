@@ -22,6 +22,6 @@ chapter_title: "Operational defects DDL and maintenance NRCs"
 
 Complete independent evidence review, any tool return/inspection, Line/PPC handoff, Records acceptance and closure separately. Generic-child resolution is not a shortcut for structural case closure or accepted component work.
 
-![Review the completed child and its exact evidence reference](/img/guide/fig-096.png)
+![Review the completed child and its exact evidence reference](/img/guide/1.1/fig-096.png)
 
 <p className="figcaption"><strong>Figure 19.2</strong> Review the completed child and its exact evidence reference</p>
