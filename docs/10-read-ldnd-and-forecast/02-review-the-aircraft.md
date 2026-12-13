@@ -1,9 +1,11 @@
 ---
 title: "Review the aircraft"
-sidebar_position: 2
 slug: review-the-aircraft
 chapter: 10
 chapter_title: "Read LDND and Forecast"
+sidebar_position: 1
+pagination_prev: null
+pagination_next: "read-ldnd-and-forecast/reading-ldnd-and-forecast-by-counter-subject"
 ---
 
 1. Open Fleet and select the intended aircraft.

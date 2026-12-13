@@ -1,9 +1,12 @@
 ---
 title: "Plan a controlled Stayover or Weekly occurrence"
-sidebar_position: 12
 slug: plan-a-controlled-stayover-or-weekly-occurrence
 chapter: 11
 chapter_title: "Plan a Work Package"
+sidebar_position: 16
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Plan a controlled Stayover or Weekly occurrence"
 ---
 
 For Stayover, select **New Draft WP \> Optional Operational Check \> Stayover**. Review the fixed controlled checklist, applicable route and justified window. Added EO work retains its own instruction, resource and acceptance requirements.

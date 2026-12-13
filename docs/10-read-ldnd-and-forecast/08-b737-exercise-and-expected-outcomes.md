@@ -1,9 +1,12 @@
 ---
 title: "B737 exercise and expected outcomes"
-sidebar_position: 8
 slug: b737-exercise-and-expected-outcomes
 chapter: 10
 chapter_title: "Read LDND and Forecast"
+sidebar_position: 8
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · B737 exercise and expected outcomes"
 ---
 
 Use the workbook's dated baseline and accepted source timeline. Small synthetic flight contributions do not make the high-threshold rudder examples due. The existing Line, MRO, NRC, Weekly, full1D and follow-up cases are readback exercises; do not package the same accepted occurrence again.

@@ -1,9 +1,11 @@
 ---
 title: "Enter and review sectors"
-sidebar_position: 8
 slug: enter-and-review-sectors
 chapter: 9
 chapter_title: "AJL LMR and MOC review"
+sidebar_position: 2
+pagination_prev: "ajl-lmr-and-moc-review/retain-the-source-and-create-a-draft"
+pagination_next: "ajl-lmr-and-moc-review/checks-findings-and-certification"
 ---
 
 1. Open Flight & Utilisation and select Add Sector.

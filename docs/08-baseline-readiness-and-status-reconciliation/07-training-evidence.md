@@ -1,9 +1,12 @@
 ---
 title: "Training evidence"
-sidebar_position: 7
 slug: training-evidence
 chapter: 8
 chapter_title: "Baseline readiness and status reconciliation"
+sidebar_position: 9
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Training evidence"
 ---
 
 Show one pending mixed batch, a legitimate partial result and the final accepted result where all prerequisites can be supplied. Capture the read-only baseline, gap review, saved/resumed batch, validation, authority handoffs and persisted results.

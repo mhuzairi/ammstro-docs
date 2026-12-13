@@ -1,9 +1,11 @@
 ---
 title: "Read counters freshness and aircraft state separately"
-sidebar_position: 7
 slug: read-counters-freshness-and-aircraft-state-separately
 chapter: 2
 chapter_title: "Orientation"
+sidebar_position: 6
+pagination_prev: "orientation/work-with-dates-counters-and-evidence"
+pagination_next: "orientation/complete-an-action-and-hand-over"
 ---
 
 The aircraft record's **ACTIVE** label is its lifecycle state. Read the loaded Summary's airworthiness result and actual operational blockers separately. Neither ACTIVE nor a counter freshness badge authorizes a flight or maintenance release.

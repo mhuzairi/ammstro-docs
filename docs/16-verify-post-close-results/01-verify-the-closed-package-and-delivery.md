@@ -1,9 +1,11 @@
 ---
 title: "Verify the closed package and delivery"
-sidebar_position: 1
 slug: verify-the-closed-package-and-delivery
 chapter: 16
 chapter_title: "Verify post close results"
+sidebar_position: 1
+pagination_prev: null
+pagination_next: "verify-post-close-results/trace-maintenance-and-check-history"
 ---
 
 **Purpose:** trace accepted work to its own completed delivery, maintenance/check history and current planning position.

@@ -1,9 +1,11 @@
 ---
 title: "Review Forecast"
-sidebar_position: 3
 slug: review-forecast
 chapter: 10
 chapter_title: "Read LDND and Forecast"
+sidebar_position: 3
+pagination_prev: "read-ldnd-and-forecast/reading-ldnd-and-forecast-by-counter-subject"
+pagination_next: "read-ldnd-and-forecast/verify-an-accepted-change"
 ---
 
 1. Open Planning → Compliance Forecast.

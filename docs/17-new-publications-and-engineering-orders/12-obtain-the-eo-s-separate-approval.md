@@ -1,9 +1,11 @@
 ---
 title: "Obtain the EO s separate approval"
-sidebar_position: 12
 slug: obtain-the-eo-s-separate-approval
 chapter: 17
 chapter_title: "New publications and Engineering Orders"
+sidebar_position: 8
+pagination_prev: "new-publications-and-engineering-orders/create-and-execute-an-eo"
+pagination_next: "new-publications-and-engineering-orders/reopen-a-registered-eo-instruction"
 ---
 
 After completing the EO details, resources and exact TSF003/task-card review, open **Approval / Activation** and submit once. The creator's submission, independent reviewer and final approver are separate recorded decisions. Each reviewer must inspect the exact retained instruction and scope before signing. Reopen the saved record to confirm the resulting status and chain.

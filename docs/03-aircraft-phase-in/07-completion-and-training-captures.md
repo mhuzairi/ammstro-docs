@@ -1,9 +1,12 @@
 ---
 title: "Completion and training captures"
-sidebar_position: 7
 slug: completion-and-training-captures
 chapter: 3
 chapter_title: "Aircraft Phase In"
+sidebar_position: 8
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Completion and training captures"
 ---
 
 Confirm one intended aircraft, correct major assemblies and subordinate ownership, retained cold-storage evidence, resolved mandatory blockers and a locked baseline. Capture identity, manifest/mapping, ownership exception, cold-storage result, validation and locked baseline.

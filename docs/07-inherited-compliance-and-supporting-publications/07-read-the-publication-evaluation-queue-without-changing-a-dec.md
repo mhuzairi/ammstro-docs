@@ -1,9 +1,12 @@
 ---
 title: "Read the Publication Evaluation queue without changing a decision"
-sidebar_position: 7
 slug: read-the-publication-evaluation-queue-without-changing-a-dec
 chapter: 7
 chapter_title: "Inherited compliance and supporting publications"
+sidebar_position: 5
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Read the Publication Evaluation queue without changing a decision"
 ---
 
 1. As the publication author or authorized reviewer, open **Engineering → Publication Evaluation**. Use **All** and **All Evidence** when reviewing retained earlier decisions.

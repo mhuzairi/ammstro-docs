@@ -1,9 +1,11 @@
 ---
 title: "Physical serial and fitted component history"
-sidebar_position: 1
 slug: physical-serial-and-fitted-component-history
 chapter: 18
 chapter_title: "Physical components life and documents"
+sidebar_position: 1
+pagination_prev: null
+pagination_next: "physical-components-life-and-documents/inspect-the-installed-unit"
 ---
 
 When inspecting utilization or hard-time/LLP/HTC due evidence, identify the same physical item using the retained part and serial identity, then confirm the installation event, aircraft and position as at the fact. Use the effective date for applicability. The record creation date is useful for audit. A changed fitment does not erase earlier accepted usage. A due record remains bound to its own component or occurrence and does not follow a replacement merely because it occupies the same position.

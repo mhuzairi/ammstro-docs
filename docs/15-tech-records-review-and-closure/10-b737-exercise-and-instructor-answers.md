@@ -1,9 +1,12 @@
 ---
 title: "B737 exercise and instructor answers"
-sidebar_position: 10
 slug: b737-exercise-and-instructor-answers
 chapter: 15
 chapter_title: "Tech Records review and closure"
+sidebar_position: 10
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · B737 exercise and instructor answers"
 ---
 
 Use the workbook's exact accepted packages and current evidence references as readback exercises. The learner must distinguish PROVIDED from VERIFIED, the original Handoff Evidence Snapshot from Current Evidence Review, pack acceptance from closure, and closure from source writeback. Verify a rejection/correction/OIL history and identify its separate responsible actors.

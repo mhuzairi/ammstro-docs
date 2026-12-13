@@ -1,9 +1,12 @@
 ---
 title: "Prepare incoming LLP evidence before physical acceptance"
-sidebar_position: 7
 slug: prepare-incoming-llp-evidence-before-physical-acceptance
 chapter: 18
 chapter_title: "Physical components life and documents"
+sidebar_position: 6
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Prepare incoming LLP evidence before physical acceptance"
 ---
 
 1. As TRO, open **Maintenance**, the correct Work Package and **Details** for its issued LLP Task Order. Check the printed Component Change Card and the outgoing PN/SN, position, controlling life track and current revision.

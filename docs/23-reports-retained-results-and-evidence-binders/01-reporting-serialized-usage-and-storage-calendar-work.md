@@ -1,9 +1,12 @@
 ---
 title: "Reporting serialized usage and storage calendar work"
-sidebar_position: 1
 slug: reporting-serialized-usage-and-storage-calendar-work
 chapter: 23
 chapter_title: "Reports retained results and evidence binders"
+sidebar_position: 3
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Reporting serialized usage and storage calendar work"
 ---
 
 In **Report Centre**, review the serialized maintenance dataset filters before generating or exporting. Check the aircraft and serial for counter reports, and review occurrence identity and calendar state in the storage calendar dataset. Use the result and its visible evidence reference to reconcile an import, accepted AJL or storage occurrence against its owning record.

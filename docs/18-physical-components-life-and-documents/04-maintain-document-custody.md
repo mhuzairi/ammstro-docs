@@ -1,9 +1,11 @@
 ---
 title: "Maintain document custody"
-sidebar_position: 4
 slug: maintain-document-custody
 chapter: 18
 chapter_title: "Physical components life and documents"
+sidebar_position: 5
+pagination_prev: "physical-components-life-and-documents/review-removal-and-installation-prerequisites"
+pagination_next: "physical-components-life-and-documents/record-an-accepted-physical-unit-removal"
 ---
 
 1. From the exact installed unit select Documents, or Documents in Life & Certificates. Recheck physical identity in the drawer.

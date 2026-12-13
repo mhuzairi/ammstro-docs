@@ -1,9 +1,12 @@
 ---
 title: "Exercise and evidence"
-sidebar_position: 7
 slug: exercise-and-evidence
 chapter: 24
 chapter_title: "Licensing backup and recovery"
+sidebar_position: 7
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Exercise and evidence"
 ---
 
 Explain the distinction between a tenant role and module entitlement. Record one accepted backup job, successful integrity and compatible impact, then explain why the older-sequence example remains refused. In the supervised restore exercise, record the exact request, independent approval, final status and post-restart business/document comparisons.

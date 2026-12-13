@@ -1,9 +1,11 @@
 ---
 title: "Assign a role and replace aircraft scope"
-sidebar_position: 10
 slug: assign-a-role-and-replace-aircraft-scope
 chapter: 1
 chapter_title: "Administration and access"
+sidebar_position: 4
+pagination_prev: "administration-and-access/assign-or-change-a-role"
+pagination_next: "administration-and-access/manage-account-lifecycle"
 ---
 
 Use an administrator account and the approved access request. Role selection and aircraft scope are separate decisions. Full fleet access applies within the current tenant; it does not grant a different functional role.

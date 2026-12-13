@@ -1,9 +1,11 @@
 ---
 title: "Revise the AMP"
-sidebar_position: 1
 slug: revise-the-amp
 chapter: 22
 chapter_title: "Controlled programme and document revisions"
+sidebar_position: 1
+pagination_prev: null
+pagination_next: "controlled-programme-and-document-revisions/review-task-and-block-changes-before-authorization"
 ---
 
 **Purpose:** introduce a reviewed source revision while retaining predecessor identity, decisions and accepted work.
@@ -29,3 +31,9 @@ The current controlled source, its exact owner/type/aircraft applicability, the 
 6. In **Controlled publication**, obtain the required actor/confirmation and single-use authorization. Publish only when all required gates pass. Wait for the saved result before leaving the workflow.
 
 7. Reopen the active revision and predecessor after reload. Verify the prior status, retained source, publication outcome and authorization use. Recheck LDND/Forecast and affected Planning work separately.
+
+{/* generated guide navigation */}
+
+### Related paths
+
+Choose the controlled route for an [AMP revision](/guide/controlled-programme-and-document-revisions/review-task-and-block-changes-before-authorization), [publication or artifact revision](/guide/controlled-programme-and-document-revisions/revise-publications-and-artifacts), or [Library reference revision](/guide/controlled-programme-and-document-revisions/revise-a-library-reference). Check the applicable predecessor and evidence in that workflow.

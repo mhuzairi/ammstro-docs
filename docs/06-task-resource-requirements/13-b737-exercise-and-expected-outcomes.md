@@ -1,9 +1,12 @@
 ---
 title: "B737 exercise and expected outcomes"
-sidebar_position: 13
 slug: b737-exercise-and-expected-outcomes
 chapter: 6
 chapter_title: "Task resource requirements"
+sidebar_position: 13
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · B737 exercise and expected outcomes"
 ---
 
 The original synthetic workbook's normalized AMMS Import Matrix contains 2,158 rows for1,079card references across spare/consumable/tool/equipment categories. Its coverage-review sheets are dated source notes; recheck the active programme. These fabricated resources are software training inputs, not approved procurement, maintenance or substitution instructions.

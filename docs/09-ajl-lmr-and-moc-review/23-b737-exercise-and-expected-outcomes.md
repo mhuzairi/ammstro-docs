@@ -1,9 +1,12 @@
 ---
 title: "B737 exercise and expected outcomes"
-sidebar_position: 23
 slug: b737-exercise-and-expected-outcomes
 chapter: 9
 chapter_title: "AJL LMR and MOC review"
+sidebar_position: 23
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · B737 exercise and expected outcomes"
 ---
 
 Use the workbook's source register and timeline for the exact aircraft, source versions, seven independently declared counters and named role accounts. The existing accepted flights, corrections and maintenance sources are readback exercises; do not replay them.

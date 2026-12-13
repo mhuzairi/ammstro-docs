@@ -1,9 +1,12 @@
 ---
 title: "Reschedule and withdraw an additional item"
-sidebar_position: 8
 slug: reschedule-and-withdraw-an-additional-item
 chapter: 11
 chapter_title: "Plan a Work Package"
+sidebar_position: 9
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Reschedule and withdraw an additional item"
 ---
 
 PPC owns these changes after Planning submits a package. Check the exact aircraft, package and route before opening an action.

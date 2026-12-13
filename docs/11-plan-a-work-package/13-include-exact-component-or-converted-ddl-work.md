@@ -1,9 +1,12 @@
 ---
 title: "Include exact component or converted DDL work"
-sidebar_position: 13
 slug: include-exact-component-or-converted-ddl-work
 chapter: 11
 chapter_title: "Plan a Work Package"
+sidebar_position: 18
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Include exact component or converted DDL work"
 ---
 
 Use the ordinary New Draft WP wizard with an eligible scheduled AMP or block-check base. A component-only or manual-only Draft does not satisfy scheduled starting authority. Preserve full atomic membership, then add only the intended serial or converted source.

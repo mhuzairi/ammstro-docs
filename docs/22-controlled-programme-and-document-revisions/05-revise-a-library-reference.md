@@ -1,9 +1,12 @@
 ---
 title: "Revise a Library reference"
-sidebar_position: 5
 slug: revise-a-library-reference
 chapter: 22
 chapter_title: "Controlled programme and document revisions"
+sidebar_position: 5
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Revise a Library reference"
 ---
 
 1. In **Library**, select the category and exact reference, then **Details**. Compare type, owner, applicability, current revision and file.

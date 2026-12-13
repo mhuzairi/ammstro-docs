@@ -1,9 +1,12 @@
 ---
 title: "Ground run recording and acceptance"
-sidebar_position: 2
 slug: ground-run-recording-and-acceptance
 chapter: 9
 chapter_title: "AJL LMR and MOC review"
+sidebar_position: 21
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Ground run recording and acceptance"
 ---
 
 1. Review the active counter profile for the applicable **Weekly** or **Stayover** context. Each context can explicitly disable usage or permit declared engine hours, fuel-ignition cycles, or both. The approved profile and original source control adoption. Check that the correct serialized installed engine and its independent baseline are available.

@@ -1,9 +1,12 @@
 ---
 title: "Review retained resource bindings after an exact PDF selection"
-sidebar_position: 4
 slug: review-retained-resource-bindings-after-an-exact-pdf-selecti
 chapter: 6
 chapter_title: "Task resource requirements"
+sidebar_position: 4
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Review retained resource bindings after an exact PDF selection"
 ---
 
 A linked PDF and matching matrix reference can still need separate review. **Binding Review Required** means the retained rows have not established resource coverage for this selected instruction. Keep the hold until Engineering compares and confirms the actual source. Do not reimport the matrix or retire an unrelated active instruction just to obtain a match.

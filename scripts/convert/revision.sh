@@ -37,7 +37,7 @@ cp source/revision.json revision.json
 
 npm run build >/tmp/build.log 2>&1 || { tail -40 /tmp/build.log; echo "Site build failed"; exit 1; }
 
-git add -A docs static revision.json versions.json versioned_docs versioned_sidebars source api/_data 2>/dev/null || true
+git add -A docs static revision.json versions.json versioned_docs versioned_sidebars source api/_data src/data/manifest.json 2>/dev/null || true
 changes=$(git diff --cached --name-status origin/main -- docs | sed 's#docs/[0-9]*-##' || true)
 added=$(echo "$changes" | grep -c '^A' || true)
 removed=$(echo "$changes" | grep -c '^D' || true)

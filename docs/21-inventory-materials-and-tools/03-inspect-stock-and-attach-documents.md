@@ -1,9 +1,11 @@
 ---
 title: "Inspect stock and attach documents"
-sidebar_position: 3
 slug: inspect-stock-and-attach-documents
 chapter: 21
 chapter_title: "Inventory materials and tools"
+sidebar_position: 3
+pagination_prev: "inventory-materials-and-tools/receive-and-import-exact-identities"
+pagination_next: "inventory-materials-and-tools/choose-eligible-lots-and-exact-units"
 ---
 
 1. Select **Material Stock** or **Tool Store**, then the exact item. Read **Stock by Location**, internal lot/asset ID, physical quantity, committed quantity, inspection hold, available quantity and expiry evidence. Supplier labels alone are insufficient when two independent lots share a label.

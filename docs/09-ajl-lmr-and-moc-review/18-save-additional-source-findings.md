@@ -1,9 +1,12 @@
 ---
 title: "Save additional source findings"
-sidebar_position: 18
 slug: save-additional-source-findings
 chapter: 9
 chapter_title: "AJL LMR and MOC review"
+sidebar_position: 5
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Save additional source findings"
 ---
 
 In Findings & Deferments, choose Add Finding for an AJL-wide observation or the specific check's finding action when the source explicitly links it. Enter the source description, supported classification, proposed route and its references or documented blocker. Save Finding Draft, then reopen the source and confirm the saved details. Saving a proposed route does not create an accepted DDL, Engineering case or maintenance release. Review each handoff separately.

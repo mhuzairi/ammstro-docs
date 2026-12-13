@@ -1,9 +1,11 @@
 ---
 title: "Review and submit"
-sidebar_position: 5
 slug: review-and-submit
 chapter: 11
 chapter_title: "Plan a Work Package"
+sidebar_position: 6
+pagination_prev: "plan-a-work-package/read-labour-totals-correctly"
+pagination_next: "plan-a-work-package/verify-the-saved-result-and-hand-off"
 ---
 
 Open the saved draft and inspect scope, linked instructions, resource demands and blockers. Correct draft scope only through its supported editing controls. Before submission, verify that each scheduled item belongs to the intended aircraft and programme authority.

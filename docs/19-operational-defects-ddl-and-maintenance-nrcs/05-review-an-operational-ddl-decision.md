@@ -1,9 +1,12 @@
 ---
 title: "Review an operational DDL decision"
-sidebar_position: 5
 slug: review-an-operational-ddl-decision
 chapter: 19
 chapter_title: "Operational defects DDL and maintenance NRCs"
+sidebar_position: 3
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Review an operational DDL decision"
 ---
 
 Open Operations → AJL / MOC → Findings & DDL → DDL and select the exact source. Compare the aircraft, finding and AJL identities with the retained source. **Authoritative record** contains saved data. An unassigned basis, category or target stays unassigned; the dropdown choices under **Apply deferment** are a proposal until a controlled decision is saved.

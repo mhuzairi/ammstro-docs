@@ -1,9 +1,11 @@
 ---
 title: "Review task authority"
-sidebar_position: 4
 slug: review-task-authority
 chapter: 4
 chapter_title: "AMP setup and publication"
+sidebar_position: 3
+pagination_prev: "amp-setup-and-publication/import-the-draft"
+pagination_next: "amp-setup-and-publication/choosing-routine-intervals-initial-thresholds-and-storage-ev"
 ---
 
 | Category | Required treatment |

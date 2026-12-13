@@ -1,9 +1,11 @@
 ---
 title: "Create the draft"
-sidebar_position: 4
 slug: create-the-draft
 chapter: 11
 chapter_title: "Plan a Work Package"
+sidebar_position: 3
+pagination_prev: "plan-a-work-package/current-workflow-controls"
+pagination_next: "plan-a-work-package/review-controlled-instruction-and-resource-coverage"
 ---
 
 1. Open Planning → Compliance Forecast and select the intended eligible occurrence. Alternatively use the supported New Draft WP path under Workpackages for an explicitly selected scheduled scope.

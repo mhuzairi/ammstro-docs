@@ -1,9 +1,11 @@
 ---
 title: "Choosing routine intervals initial thresholds and storage events"
-sidebar_position: 1
 slug: choosing-routine-intervals-initial-thresholds-and-storage-ev
 chapter: 4
 chapter_title: "AMP setup and publication"
+sidebar_position: 4
+pagination_prev: "amp-setup-and-publication/review-task-authority"
+pagination_next: "amp-setup-and-publication/configure-and-confirm"
 ---
 
 Confirm the reviewed control class and tracking basis before publication. Keep operational tasks and Event Triggered tasks in their existing classes. A storage calendar is a mapping for an Event Triggered task. It is authorized through the approved event and aircraft mapping, with separate authority for first due and repeat cadence. Do not infer a cadence from the aircraft type or create a utilization counter for storage.

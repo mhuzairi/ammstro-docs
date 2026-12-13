@@ -1,9 +1,12 @@
 ---
 title: "Review a partially accepted source"
-sidebar_position: 8
 slug: review-a-partially-accepted-source
 chapter: 6
 chapter_title: "Task resource requirements"
+sidebar_position: 6
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Review a partially accepted source"
 ---
 
 Use the separate partial and unlinked source only in the owned synthetic exercise. It contains two invented rows: one valid resource reference with no matching Task Card PDF, and one deliberately blank Task Card Number. It does not amend the accepted B737 matrix or completed Work Packages.

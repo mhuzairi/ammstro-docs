@@ -1,9 +1,12 @@
 ---
 title: "Revise and withdraw a supporting document series"
-sidebar_position: 5
 slug: revise-and-withdraw-a-supporting-document-series
 chapter: 18
 chapter_title: "Physical components life and documents"
+sidebar_position: 11
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Revise and withdraw a supporting document series"
 ---
 
 1. In the active current document select **Supersede Document**. Choose the separately versioned R02 source and review category, reference, description and source reference. Enter a specific **Supersession reason** and select **Save new version** once.

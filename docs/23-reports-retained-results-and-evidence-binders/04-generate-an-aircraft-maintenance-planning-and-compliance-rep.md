@@ -1,9 +1,12 @@
 ---
 title: "Generate an aircraft maintenance planning and compliance report"
-sidebar_position: 4
 slug: generate-an-aircraft-maintenance-planning-and-compliance-rep
 chapter: 23
 chapter_title: "Reports retained results and evidence binders"
+sidebar_position: 4
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Generate an aircraft maintenance planning and compliance report"
 ---
 
 1. In **System Reports**, select the aircraft and **Live/current** or **Immutable forecast snapshot**. For snapshot mode, select the exact snapshot.

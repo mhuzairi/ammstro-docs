@@ -1,9 +1,11 @@
 ---
 title: "Choose eligible lots and exact units"
-sidebar_position: 12
 slug: choose-eligible-lots-and-exact-units
 chapter: 21
 chapter_title: "Inventory materials and tools"
+sidebar_position: 4
+pagination_prev: "inventory-materials-and-tools/inspect-stock-and-attach-documents"
+pagination_next: "inventory-materials-and-tools/set-supply-sources-reserve-and-issue"
 ---
 
 Review stock only within the request's selected supply locations. Among eligible stock, earlier effective expiry has priority; for equal expiry, compare receipt priority. A manufacture or serviceable date is not a receipt time. An earlier-expiring lot in another store cannot silently replace the approved source. Unknown or expired shelf-life evidence, quarantine, active loans and unsuitable controls remain blockers.

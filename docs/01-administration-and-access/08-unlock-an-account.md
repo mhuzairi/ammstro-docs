@@ -1,9 +1,12 @@
 ---
 title: "Unlock an account"
-sidebar_position: 8
 slug: unlock-an-account
 chapter: 1
 chapter_title: "Administration and access"
+sidebar_position: 6
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Unlock an account"
 ---
 
 :::info[Before you begin]

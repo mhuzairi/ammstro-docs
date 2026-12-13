@@ -1,9 +1,12 @@
 ---
 title: "B737 practice and answer checks"
-sidebar_position: 13
 slug: b737-practice-and-answer-checks
 chapter: 18
 chapter_title: "Physical components life and documents"
+sidebar_position: 13
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · B737 practice and answer checks"
 ---
 
 Trace both the original APU's accepted removal/same-unit refit and the separately supported different-unit LLP replacement. Identify the accepted work, current and historical units, source mount or receiving review, exact independent certificate/evidence decisions, and paired history where applicable. Explain the difference between assembly counters and physical-unit life, and between custody review and CFG certificate review.

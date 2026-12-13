@@ -1,9 +1,12 @@
 ---
 title: "Compile a historical evidence binder"
-sidebar_position: 5
 slug: compile-a-historical-evidence-binder
 chapter: 23
 chapter_title: "Reports retained results and evidence binders"
+sidebar_position: 5
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Compile a historical evidence binder"
 ---
 
 1. Sign in with the authorized Tech Records role. Open **End-of-Lease Evidence Binder**, select the aircraft and review eligible cold-storage files.

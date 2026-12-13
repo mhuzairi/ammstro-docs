@@ -1,9 +1,12 @@
 ---
 title: "Plan exact on condition unit work"
-sidebar_position: 2
 slug: plan-exact-on-condition-unit-work
 chapter: 18
 chapter_title: "Physical components life and documents"
+sidebar_position: 3
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Plan exact on condition unit work"
 ---
 
 1. Open the draft in **Planning**, then **Add Additional Work → Special Request**.

@@ -1,9 +1,11 @@
 ---
 title: "Compare Last Done and Forecast"
-sidebar_position: 3
 slug: compare-last-done-and-forecast
 chapter: 16
 chapter_title: "Verify post close results"
+sidebar_position: 3
+pagination_prev: "verify-post-close-results/trace-maintenance-and-check-history"
+pagination_next: "verify-post-close-results/check-each-control-family-in-its-owning-view"
 ---
 
 1. Open the supported **LDND** view for the exact task/control family. Compare the actual performed date, FH/FC and source reference with the accepted accomplishment.

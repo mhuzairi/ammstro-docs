@@ -1,9 +1,12 @@
 ---
 title: "Read independent assembly counters"
-sidebar_position: 5
 slug: read-independent-assembly-counters
 chapter: 10
 chapter_title: "Read LDND and Forecast"
+sidebar_position: 4
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Read independent assembly counters"
 ---
 
 Open the intended aircraft's counter/assembly view and identify each subject, position, unit and source date. Aircraft FH/FC, engine/APU assembly usage, calendar values and physical-unit lifetime are separate. Unknown rates, periods or readings are not zero; a later evaluation does not refresh the original observation date.

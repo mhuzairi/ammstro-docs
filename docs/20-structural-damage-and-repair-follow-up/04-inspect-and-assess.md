@@ -1,9 +1,11 @@
 ---
 title: "Inspect and assess"
-sidebar_position: 4
 slug: inspect-and-assess
 chapter: 20
 chapter_title: "Structural damage and repair follow up"
+sidebar_position: 4
+pagination_prev: null
+pagination_next: "structural-damage-and-repair-follow-up/control-instructions-and-closure"
 ---
 
 1. Select the exact active case in **Engineering → Structural Damage**. Compare its source NRC/defect, package, order and aircraft with the controlled source.

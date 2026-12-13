@@ -1,9 +1,12 @@
 ---
 title: "Resolve an ambiguous instruction before relying on it"
-sidebar_position: 3
 slug: resolve-an-ambiguous-instruction-before-relying-on-it
 chapter: 6
 chapter_title: "Task resource requirements"
+sidebar_position: 3
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Resolve an ambiguous instruction before relying on it"
 ---
 
 An **Ambiguous** PDF state means AMMS has found more than one active library reference with the same normalized identity. It must not be treated as an instruction selection. Check the exact source reference, aircraft type, revision and PDF identity with Engineering.

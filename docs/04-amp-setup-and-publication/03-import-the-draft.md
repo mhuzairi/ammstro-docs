@@ -1,9 +1,11 @@
 ---
 title: "Import the draft"
-sidebar_position: 3
 slug: import-the-draft
 chapter: 4
 chapter_title: "AMP setup and publication"
+sidebar_position: 2
+pagination_prev: "amp-setup-and-publication/responsibilities-and-starting-state"
+pagination_next: "amp-setup-and-publication/review-task-authority"
 ---
 
 1. Open Engineering, then AMP Management.

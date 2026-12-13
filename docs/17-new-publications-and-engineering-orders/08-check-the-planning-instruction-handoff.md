@@ -1,9 +1,11 @@
 ---
 title: "Check the planning instruction handoff"
-sidebar_position: 8
 slug: check-the-planning-instruction-handoff
 chapter: 17
 chapter_title: "New publications and Engineering Orders"
+sidebar_position: 11
+pagination_prev: "new-publications-and-engineering-orders/reopen-a-registered-eo-instruction"
+pagination_next: "new-publications-and-engineering-orders/governed-requirement-evidence-and-independent-projection"
 ---
 
 Keep the aircraft Directive and executable EO identities separate. A saved compliance OOP item may retain the AD reference while its controlled instruction belongs to the applicable active EO. Check the actual linked instruction and version; do not relabel the Directive or register the same PDF again.

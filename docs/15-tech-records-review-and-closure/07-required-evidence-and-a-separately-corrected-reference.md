@@ -1,9 +1,12 @@
 ---
 title: "Required evidence and a separately corrected reference"
-sidebar_position: 7
 slug: required-evidence-and-a-separately-corrected-reference
 chapter: 15
 chapter_title: "Tech Records review and closure"
+sidebar_position: 7
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Required evidence and a separately corrected reference"
 ---
 
 Keep the work result, evidence review and owning handoff separate. A signed child may remain blocked at structural finding resolution until its current DFP is independently VERIFIED and Engineering has closed the exact case.

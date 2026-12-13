@@ -85,7 +85,7 @@ const config = {
         title: 'AMMSTRO',
         logo: {alt: 'AMMSTRO', src: 'img/logo.svg', srcDark: 'img/logo-dark.svg'},
         items: [
-          {type: 'docSidebar', sidebarId: 'guide', position: 'left', label: 'User guide'},
+          {type: 'docSidebar', sidebarId: 'guide', position: 'left', label: 'Start Here'},
           {to: '/guide/reference/learning-paths-by-responsibility', label: 'Learning paths', position: 'left'},
           {to: '/guide/reference/glossary', label: 'Glossary', position: 'left'},
           {to: '/guide/reference/common-problems-and-safe-recovery', label: 'Troubleshooting', position: 'left'},
@@ -100,8 +100,9 @@ const config = {
         logo: {alt: 'AMMSTRO', src: 'img/logo-dark.svg', srcDark: 'img/logo-dark.svg', href: 'https://ammstro.com', width: 42, height: 36},
         links: [
           {
-            title: 'Start here',
+            title: 'Start Here',
             items: [
+              {label: 'Start Here', to: '/guide/start-here'},
               {label: 'How to use this guide', to: '/guide/reference/how-to-use-this-guide'},
               {label: 'Learning paths', to: '/guide/reference/learning-paths-by-responsibility'},
               {label: 'Administration and access', to: '/guide/administration-and-access'},

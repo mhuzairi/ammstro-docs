@@ -1,9 +1,11 @@
 ---
 title: "Return after commitment without repeating intake"
-sidebar_position: 8
 slug: return-after-commitment-without-repeating-intake
 chapter: 3
 chapter_title: "Aircraft Phase In"
+sidebar_position: 6
+pagination_prev: "aircraft-phase-in/validate-and-commit-the-baseline"
+pagination_next: null
 ---
 
 When an authorized user returns after successful commitment, the completed session is no longer a resumable draft. **NO ACTIVE SESSION** describes the Phase-In workspace; it does not mean the aircraft or its baseline is absent.
@@ -21,3 +23,9 @@ When an authorized user returns after successful commitment, the completed sessi
 ![Phase-In after completed commitment opens with no active draft session](/img/guide/1.1/fig-015.png)
 
 <p className="figcaption"><strong>Figure 03.3</strong> Phase-In after completed commitment opens with no active draft session</p>
+
+{/* generated guide navigation */}
+
+### Related paths
+
+Confirm the saved distribution result using [Validate and commit the baseline](/guide/aircraft-phase-in/validate-and-commit-the-baseline). After readback, continue with [AMP setup and publication](/guide/amp-setup-and-publication). When the relevant inputs are ready, use [Inherited compliance and supporting publications](/guide/inherited-compliance-and-supporting-publications) and [Baseline readiness and status reconciliation](/guide/baseline-readiness-and-status-reconciliation).

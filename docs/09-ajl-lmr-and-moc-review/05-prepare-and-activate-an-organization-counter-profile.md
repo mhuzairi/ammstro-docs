@@ -1,9 +1,12 @@
 ---
 title: "Prepare and activate an organization counter profile"
-sidebar_position: 5
 slug: prepare-and-activate-an-organization-counter-profile
 chapter: 9
 chapter_title: "AJL LMR and MOC review"
+sidebar_position: 18
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Prepare and activate an organization counter profile"
 ---
 
 Use the configuration administrator role, MOC Supervisor in this exercise. Ordinary MOC reviews configuration but cannot change it.

@@ -1,9 +1,12 @@
 ---
 title: "Expiry evidence and verified source corrections"
-sidebar_position: 7
 slug: expiry-evidence-and-verified-source-corrections
 chapter: 21
 chapter_title: "Inventory materials and tools"
+sidebar_position: 8
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Expiry evidence and verified source corrections"
 ---
 
 1. Open **Expiry** and inspect each exact location/lot/unit, effective UTC cutoff, business date/time zone, shelf-life basis and blockers. A date-only shelf-life source applies through its final business day. Timestamp sources retain their exact instant.

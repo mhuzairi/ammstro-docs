@@ -1,9 +1,12 @@
 ---
 title: "Register an EO instruction after checking its aircraft scope"
-sidebar_position: 8
 slug: register-an-eo-instruction-after-checking-its-aircraft-scope
 chapter: 5
 chapter_title: "Task Card library"
+sidebar_position: 7
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Register an EO instruction after checking its aircraft scope"
 ---
 
 In **Engineering \> Task Cards \> EO Task Cards**, find the intended EO and check its reference, title, aircraft/type and applicability. **TSF-003 Ready** means an artifact is present. Confirm the scope is correct before selecting **Register**. If a single applicable type cannot be resolved, review the visible reason with Engineering; do not choose an unrelated type to clear the message.

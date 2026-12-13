@@ -1,9 +1,12 @@
 ---
 title: "Review a CFG certificate against an exact document version"
-sidebar_position: 8
 slug: review-a-cfg-certificate-against-an-exact-document-version
 chapter: 18
 chapter_title: "Physical components life and documents"
+sidebar_position: 7
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Review a CFG certificate against an exact document version"
 ---
 
 1. In **Engineering → Component Management**, find the actual physical unit by part number, serial and position. Open its **Documents** drawer.

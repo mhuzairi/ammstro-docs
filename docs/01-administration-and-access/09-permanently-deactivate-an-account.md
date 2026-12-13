@@ -1,9 +1,12 @@
 ---
 title: "Permanently deactivate an account"
-sidebar_position: 9
 slug: permanently-deactivate-an-account
 chapter: 1
 chapter_title: "Administration and access"
+sidebar_position: 7
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Permanently deactivate an account"
 ---
 
 Use this action only for an approved permanent removal. Suspension is the reversible access-hold lesson described above.

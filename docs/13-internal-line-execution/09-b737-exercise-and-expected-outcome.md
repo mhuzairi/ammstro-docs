@@ -1,9 +1,12 @@
 ---
 title: "B737 exercise and expected outcome"
-sidebar_position: 9
 slug: b737-exercise-and-expected-outcome
 chapter: 13
 chapter_title: "Internal Line execution"
+sidebar_position: 9
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · B737 exercise and expected outcome"
 ---
 
 Use the workbook's exact task/performer/source records and the approved isolated synthetic qualification. The completed two-task and six-pylon examples are readback exercises; do not repeat their signatures. The six-pylon package retains six DONE orders and two optional WITHDRAWN orders. Neither a typed LAE label nor the workflow owner label Line PIC grants a role or real licence.

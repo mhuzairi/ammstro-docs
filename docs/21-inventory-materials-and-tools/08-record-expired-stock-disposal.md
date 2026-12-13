@@ -1,9 +1,12 @@
 ---
 title: "Record expired stock disposal"
-sidebar_position: 8
 slug: record-expired-stock-disposal
 chapter: 21
 chapter_title: "Inventory materials and tools"
+sidebar_position: 9
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Record expired stock disposal"
 ---
 
 1. Open the exact expired **Stock by Location** row and select **Record expired-stock disposal**. Verify internal identity, location, physical/committed/inspection-held quantities and retained shelf-life evidence.

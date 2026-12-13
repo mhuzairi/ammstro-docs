@@ -1,9 +1,12 @@
 ---
 title: "Import only the reviewed correction"
-sidebar_position: 9
 slug: import-only-the-reviewed-correction
 chapter: 6
 chapter_title: "Task resource requirements"
+sidebar_position: 7
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Import only the reviewed correction"
 ---
 
 Continue the partial-source exercise only after Engineering has reviewed the excluded row and its proposed correction. Keep the original two-row file, original result and accepted row. A correction does not erase the predecessor's exclusion history.
