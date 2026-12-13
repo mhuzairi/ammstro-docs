@@ -1,6 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 360" role="img" aria-label="AMMSTRO">
-  <polygon points="217,4 6,354 66,354 217,112" fill="#2B303A"/>
-  <polygon points="217,4 217,112 370,354 434,354" fill="#E3241B"/>
-  <polygon points="217,4 222,12 434,354 428,354" fill="#B81C14" opacity="0.55"/>
-  <path d="M217,224 L232,272 L310,326 L268,322 L248,314 L234,332 L217,338 L200,332 L186,314 L166,322 L124,326 L202,272 Z" fill="#2B303A"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="160 145 702 606" role="img" aria-label="AMMSTRO">
+  <defs><linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E44B37"/><stop offset="1" stop-color="#C9311E"/></linearGradient></defs>
+  <polygon points="511,157 172,740 278,740 511,343" fill="#9A938B"/>
+  <polygon points="511,343 278,740 288,740 516,352" fill="#7C756E"/>
+  <polygon points="511,157 511,343 740,738 851,738" fill="url(#r)"/>
+  <polygon points="511,343 740,738 732,738 507,350" fill="#A8261A"/>
+  <polygon points="511,494 511,707 492,688 466,688 449,665 381,697 365,684 455,600" fill="#A39C94"/>
+  <polygon points="511,494 567,600 657,684 642,697 574,665 557,688 531,688 511,707" fill="#5F5953"/>
 </svg>

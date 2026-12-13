@@ -97,7 +97,7 @@ const config = {
       },
       footer: {
         style: 'dark',
-        logo: {alt: 'AMMSTRO', src: 'img/logo-dark.svg', srcDark: 'img/logo-dark.svg', href: 'https://ammstro.com', width: 44, height: 36},
+        logo: {alt: 'AMMSTRO', src: 'img/logo-dark.svg', srcDark: 'img/logo-dark.svg', href: 'https://ammstro.com', width: 42, height: 36},
         links: [
           {
             title: 'Start here',
