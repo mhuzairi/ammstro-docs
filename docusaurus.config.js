@@ -83,7 +83,7 @@ const config = {
       },
       navbar: {
         title: 'AMMSTRO',
-        logo: {alt: 'AMMSTRO', src: 'img/logo.svg'},
+        logo: {alt: 'AMMSTRO', src: 'img/logo.svg', srcDark: 'img/logo-dark.svg'},
         items: [
           {type: 'docSidebar', sidebarId: 'guide', position: 'left', label: 'User guide'},
           {to: '/guide/reference/learning-paths-by-responsibility', label: 'Learning paths', position: 'left'},
@@ -97,7 +97,7 @@ const config = {
       },
       footer: {
         style: 'dark',
-        logo: {alt: 'AMMSTRO', src: 'img/logo.svg', href: 'https://ammstro.com', width: 28, height: 28},
+        logo: {alt: 'AMMSTRO', src: 'img/logo-dark.svg', srcDark: 'img/logo-dark.svg', href: 'https://ammstro.com', width: 44, height: 36},
         links: [
           {
             title: 'Start here',
