@@ -97,6 +97,7 @@ const config = {
       },
       footer: {
         style: 'dark',
+        logo: {alt: 'AMMSTRO', src: 'img/logo.svg', href: 'https://ammstro.com', width: 28, height: 28},
         links: [
           {
             title: 'Start here',
@@ -122,7 +123,9 @@ const config = {
             ],
           },
         ],
-        copyright: `© ${new Date().getFullYear()} AMMSTRO. Local policy and approved technical instructions remain separate controlled sources.`,
+        copyright:
+          `<span class="footer__brand">AMMSTRO</span> · AMMS user guide ${revision.label} (${revision.date})<br/>` +
+          `<span class="footer__note">© ${new Date().getFullYear()} AMMSTRO. Training examples use fictional records. Local policy and approved technical instructions remain separate controlled sources.</span>`,
       },
       prism: {theme: prismThemes.github, darkTheme: prismThemes.dracula},
     }),

@@ -1,10 +1,10 @@
-/* IBM Plex: self-hosted (no Google Fonts call), designed for technical documentation */
-@import '@fontsource/ibm-plex-sans/latin-400.css';
-@import '@fontsource/ibm-plex-sans/latin-400-italic.css';
-@import '@fontsource/ibm-plex-sans/latin-500.css';
-@import '@fontsource/ibm-plex-sans/latin-600.css';
-@import '@fontsource/ibm-plex-sans/latin-700.css';
-@import '@fontsource/ibm-plex-mono/latin-400.css';
+/* Source Sans 3 + Source Code Pro: self-hosted (no Google Fonts call) */
+@import '@fontsource/source-sans-3/latin-400.css';
+@import '@fontsource/source-sans-3/latin-400-italic.css';
+@import '@fontsource/source-sans-3/latin-500.css';
+@import '@fontsource/source-sans-3/latin-600.css';
+@import '@fontsource/source-sans-3/latin-700.css';
+@import '@fontsource/source-code-pro/latin-400.css';
 
 :root {
   --ammstro-blue: #1f6fae;
@@ -16,10 +16,10 @@
   --ifm-color-primary-light: #227abf;
   --ifm-color-primary-lighter: #2480c8;
   --ifm-color-primary-lightest: #3592da;
-  --ifm-font-family-base: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --ifm-heading-font-family: 'IBM Plex Sans', system-ui, sans-serif;
-  --ifm-font-family-monospace: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-  --ifm-font-size-base: 16px;
+  --ifm-font-family-base: 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ifm-heading-font-family: 'Source Sans 3', system-ui, sans-serif;
+  --ifm-font-family-monospace: 'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --ifm-font-size-base: 17px;
   --ifm-line-height-base: 1.65;
   --ifm-heading-font-weight: 600;
   --ifm-h1-font-size: 2.1rem;
@@ -77,3 +77,41 @@ h1, h2, h3 { letter-spacing: -0.01em; }
 
 /* Numbered procedure paragraphs */
 .markdown ol > li { margin-bottom: 0.6rem; }
+
+/* Footer: same deep navy in light and dark mode, brand gradient rule on top */
+.footer--dark {
+  --ifm-footer-background-color: #0e1520;
+  --ifm-footer-link-color: rgba(255, 255, 255, 0.72);
+  --ifm-footer-link-hover-color: #ffffff;
+  --ifm-footer-title-color: rgba(255, 255, 255, 0.5);
+  --ifm-footer-color: rgba(255, 255, 255, 0.6);
+  position: relative;
+  padding: 3rem 0 2.25rem;
+}
+.footer--dark::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--ammstro-blue), var(--ammstro-orange));
+}
+.footer__title {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  margin-bottom: 0.9rem;
+}
+.footer__item { padding: 0.2rem 0; }
+.footer__link-item { font-size: 0.95rem; transition: color 0.15s ease; }
+.footer__link-item:hover { text-decoration: none; }
+.footer__link-item svg { opacity: 0.5; }
+.footer__bottom {
+  margin-top: 2.25rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.footer__logo { margin-bottom: 0.2rem; }
+.footer__copyright { font-size: 0.9rem; line-height: 1.6; }
+.footer__copyright .footer__brand { color: #fff; font-weight: 700; letter-spacing: 0.06em; }
+.footer__copyright .footer__note { font-size: 0.8rem; color: rgba(255, 255, 255, 0.42); }
+.footer__bottom .margin-bottom--sm { margin-bottom: 0.4rem !important; }
+.footer__logo { opacity: 1; margin-top: 0; }
