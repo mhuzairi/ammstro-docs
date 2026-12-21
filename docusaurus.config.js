@@ -5,7 +5,8 @@ const revision = JSON.parse(fs.readFileSync('./revision.json', 'utf8'));
 
 // Archived revisions (created by `docusaurus docs:version <id>` in the convert-revision workflow)
 const archived = fs.existsSync('./versions.json') ? JSON.parse(fs.readFileSync('./versions.json', 'utf8')) : [];
-const PDF = `pathname:///pdf/AMMS_User_Guide_Rev_${revision.id}.pdf`;
+// revision.pdf lets a web-only revision keep pointing at the unchanged printed edition
+const PDF = `pathname:///pdf/${revision.pdf || `AMMS_User_Guide_Rev_${revision.id}.pdf`}`;
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {

@@ -1,5 +1,7 @@
 {
-  "id": "1.1",
-  "label": "Rev 1.1",
-  "date": "10/12/2026"
+  "id": "1.2",
+  "label": "Rev 1.2",
+  "date": "21/12/2026",
+  "notes": "Journey-first navigation (Start Here, work-order sidebar, related paths). Procedure content unchanged from Rev 1.1.",
+  "pdf": "AMMS_User_Guide_Rev_1.1.pdf"
 }
