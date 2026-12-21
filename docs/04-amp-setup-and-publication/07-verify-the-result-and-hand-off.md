@@ -1,9 +1,11 @@
 ---
 title: "Verify the result and hand off"
-sidebar_position: 7
 slug: verify-the-result-and-hand-off
 chapter: 4
 chapter_title: "AMP setup and publication"
+sidebar_position: 7
+pagination_prev: "amp-setup-and-publication/establish-lineage-and-publish"
+pagination_next: null
 ---
 
 Reopen the exact revision in a fresh functional session and after reload. Verify Active, the used authorization, predecessor supersession, actual materialized scope, explicit exclusions and delivery result. Keep original source identities, baseline/accomplishment history and accepted counters separate from programme publication. A newly published definition does not accomplish work or activate an OOP occurrence.

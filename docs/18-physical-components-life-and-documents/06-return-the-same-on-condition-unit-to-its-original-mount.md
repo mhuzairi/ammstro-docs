@@ -1,9 +1,12 @@
 ---
 title: "Return the same on condition unit to its original mount"
-sidebar_position: 6
 slug: return-the-same-on-condition-unit-to-its-original-mount
 chapter: 18
 chapter_title: "Physical components life and documents"
+sidebar_position: 10
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Return the same on condition unit to its original mount"
 ---
 
 1. Confirm the original removal receipt and the current removed unit/revision. Match the aircraft, PN/SN, original position, assembly and parent to the separately accepted receiving Work Package and exact Task Order.

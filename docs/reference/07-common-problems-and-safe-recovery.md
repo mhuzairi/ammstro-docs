@@ -1,9 +1,11 @@
 ---
 title: "Common problems and safe recovery"
-sidebar_position: 7
 slug: common-problems-and-safe-recovery
 chapter: 0
 chapter_title: "AMMS reference and learning paths"
+sidebar_position: 7
+pagination_prev: "reference/glossary"
+pagination_next: null
 ---
 
 | What the user sees | Check and next action |

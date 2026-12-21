@@ -1,9 +1,11 @@
 ---
 title: "Assign or change a role"
-sidebar_position: 4
 slug: assign-or-change-a-role
 chapter: 1
 chapter_title: "Administration and access"
+sidebar_position: 3
+pagination_prev: "administration-and-access/create-a-user"
+pagination_next: "administration-and-access/assign-a-role-and-replace-aircraft-scope"
 ---
 
 1. Select the exact user in the directory and open Manage Roles.
@@ -19,3 +21,9 @@ chapter_title: "Administration and access"
 6. Use the functional user's session to verify one permitted action and one action outside their authority. Administrator visibility is not proof of functional access.
 
 The role-binding workflow assigns existing roles. It is not a general-purpose permission-definition editor. A role label alone does not establish operational signing authority; verify any separate professional qualification required by the maintenance workflow.
+
+{/* generated guide navigation */}
+
+### Related paths
+
+To replace aircraft scope, follow [Assign a role and replace aircraft scope](/guide/administration-and-access/assign-a-role-and-replace-aircraft-scope). For an existing account, use [Manage account lifecycle](/guide/administration-and-access/manage-account-lifecycle).

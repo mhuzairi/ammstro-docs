@@ -1,9 +1,11 @@
 ---
 title: "Purpose and responsibilities"
-sidebar_position: 2
 slug: purpose-and-responsibilities
 chapter: 1
 chapter_title: "Administration and access"
+sidebar_position: 1
+pagination_prev: null
+pagination_next: "administration-and-access/create-a-user"
 ---
 
 An administrator establishes who may sign in, which organization they belong to and what actions they may perform. A job title is descriptive; the assigned active roles, aircraft scope and action-specific controls determine authority. A maintenance qualification is a separate requirement.

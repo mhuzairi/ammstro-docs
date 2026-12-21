@@ -1,9 +1,11 @@
 ---
 title: "Receive and import exact identities"
-sidebar_position: 2
 slug: receive-and-import-exact-identities
 chapter: 21
 chapter_title: "Inventory materials and tools"
+sidebar_position: 2
+pagination_prev: "inventory-materials-and-tools/locations-business-settings-and-unresolved-stock"
+pagination_next: "inventory-materials-and-tools/inspect-stock-and-attach-documents"
 ---
 
 1. Open **Receiving** and select the required material or tool receipt. Record the delivery/supplier reference and the actual receiving location.

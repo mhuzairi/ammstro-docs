@@ -1,9 +1,11 @@
 ---
 title: "Review the saved pack"
-sidebar_position: 2
 slug: review-the-saved-pack
 chapter: 15
 chapter_title: "Tech Records review and closure"
+sidebar_position: 2
+pagination_prev: "tech-records-review-and-closure/load-the-selected-review-before-drawing-conclusions"
+pagination_next: "tech-records-review-and-closure/verify-current-evidence-against-the-handoff-snapshot"
 ---
 
 1. Sign in with the configured Records authority, select the correct organization/aircraft and open Maintenance.

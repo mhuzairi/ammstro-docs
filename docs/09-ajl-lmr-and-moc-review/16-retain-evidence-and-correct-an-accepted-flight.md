@@ -1,9 +1,12 @@
 ---
 title: "Retain evidence and correct an accepted flight"
-sidebar_position: 16
 slug: retain-evidence-and-correct-an-accepted-flight
 chapter: 9
 chapter_title: "AJL LMR and MOC review"
+sidebar_position: 13
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Retain evidence and correct an accepted flight"
 ---
 
 1. Reopen the exact accepted journey and compare **Current effective journey** with its retained original source. Select the supported correction action with MOC authority.

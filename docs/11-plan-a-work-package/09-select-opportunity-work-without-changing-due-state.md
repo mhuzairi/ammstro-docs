@@ -1,9 +1,12 @@
 ---
 title: "Select opportunity work without changing due state"
-sidebar_position: 9
 slug: select-opportunity-work-without-changing-due-state
 chapter: 11
 chapter_title: "Plan a Work Package"
+sidebar_position: 11
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Select opportunity work without changing due state"
 ---
 
 1. As MP, choose New Draft WP and the correct aircraft/starting point. Use Start from Scratch when explicitly selecting an independent task rather than a whole phased or operational check.

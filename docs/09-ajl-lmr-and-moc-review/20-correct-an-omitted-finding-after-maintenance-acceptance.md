@@ -1,9 +1,12 @@
 ---
 title: "Correct an omitted finding after maintenance acceptance"
-sidebar_position: 20
 slug: correct-an-omitted-finding-after-maintenance-acceptance
 chapter: 9
 chapter_title: "AJL LMR and MOC review"
+sidebar_position: 14
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Correct an omitted finding after maintenance acceptance"
 ---
 
 Responsible role: MOC reviewer. Use this route only for an omitted finding from the retained source of an accepted maintenance-only entry whose processing has completed. Check the source document first. The supplement is an additional record with its own reason, author and recording time; it preserves the original acceptance, checks, LMR and maintenance credit.

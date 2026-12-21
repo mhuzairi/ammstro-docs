@@ -1,9 +1,11 @@
 ---
 title: "Read labour totals correctly"
-sidebar_position: 3
 slug: read-labour-totals-correctly
 chapter: 11
 chapter_title: "Plan a Work Package"
+sidebar_position: 5
+pagination_prev: "plan-a-work-package/review-controlled-instruction-and-resource-coverage"
+pagination_next: "plan-a-work-package/review-and-submit"
 ---
 
 A planning estimate and recorded BOS can have different source coverage. Read the recorded total together with its **missing allocation** count. A partial known total is not the total labour for an item whose allocation is unknown. Review the exact issued instructions and structured resource coverage before treating the bill as complete.

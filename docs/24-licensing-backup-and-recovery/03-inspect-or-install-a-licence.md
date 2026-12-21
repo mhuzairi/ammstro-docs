@@ -1,9 +1,12 @@
 ---
 title: "Inspect or install a licence"
-sidebar_position: 3
 slug: inspect-or-install-a-licence
 chapter: 24
 chapter_title: "Licensing backup and recovery"
+sidebar_position: 2
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Inspect or install a licence"
 ---
 
 1. Open **Platform Owner Sign In**, sign in, then open **Licensing → Current license**.

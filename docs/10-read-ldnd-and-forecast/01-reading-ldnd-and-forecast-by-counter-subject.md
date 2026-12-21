@@ -1,9 +1,11 @@
 ---
 title: "Reading LDND and Forecast by counter subject"
-sidebar_position: 1
 slug: reading-ldnd-and-forecast-by-counter-subject
 chapter: 10
 chapter_title: "Read LDND and Forecast"
+sidebar_position: 2
+pagination_prev: "read-ldnd-and-forecast/review-the-aircraft"
+pagination_next: "read-ldnd-and-forecast/review-forecast"
 ---
 
 Review the aircraft, component serial, fitment position and counter type together. Airframe FH and FC remain independent of each engine's hours and cycles and the APU's hours and cycles. A time-effective swap changes the aircraft and position for subsequent usage. Prior accepted observations and lifetime history stay with the physical unit. A replacement does not inherit another serial's Last Done or due work.

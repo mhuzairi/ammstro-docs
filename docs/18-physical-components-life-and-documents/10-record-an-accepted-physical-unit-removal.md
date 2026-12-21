@@ -1,9 +1,11 @@
 ---
 title: "Record an accepted physical unit removal"
-sidebar_position: 10
 slug: record-an-accepted-physical-unit-removal
 chapter: 18
 chapter_title: "Physical components life and documents"
+sidebar_position: 9
+pagination_prev: "physical-components-life-and-documents/maintain-document-custody"
+pagination_next: "physical-components-life-and-documents/reconcile-the-result-and-next-owner"
 ---
 
 1. Complete the exact unit-scoped work through qualified signing, Line completion, PPC review and independent Records acceptance. Check the accepted package/order and controlling instruction; a preparation task is a different record.
@@ -19,3 +21,9 @@ chapter_title: "Physical components life and documents"
 ![Removal context requires the exact physical identity and accepted work](/img/guide/1.1/fig-094.png)
 
 <p className="figcaption"><strong>Figure 18.6</strong> Removal context requires the exact physical identity and accepted work</p>
+
+{/* generated guide navigation */}
+
+### Related paths
+
+For a same-unit refit, see [Return the same on-condition unit to its original mount](/guide/physical-components-life-and-documents/return-the-same-on-condition-unit-to-its-original-mount). For the applicable LLP route, verify the [incoming LLP evidence](/guide/physical-components-life-and-documents/prepare-incoming-llp-evidence-before-physical-acceptance).

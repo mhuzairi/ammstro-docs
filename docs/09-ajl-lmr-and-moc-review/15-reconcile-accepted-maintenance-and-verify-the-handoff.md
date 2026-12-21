@@ -1,9 +1,12 @@
 ---
 title: "Reconcile accepted maintenance and verify the handoff"
-sidebar_position: 15
 slug: reconcile-accepted-maintenance-and-verify-the-handoff
 chapter: 9
 chapter_title: "AJL LMR and MOC review"
+sidebar_position: 12
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Reconcile accepted maintenance and verify the handoff"
 ---
 
 With MOC authority, open the accepted journey's **Certification & Acceptance** step and select **Reconcile maintenance** when a recognized maintenance projection needs recovery. The command preserves the accepted interpretation and usage receipt. Review the result, then inspect **History & Audit** and **Checks & LMR**; a repeated healthy reconciliation must add no credit.

@@ -1,9 +1,11 @@
 ---
 title: "Review the inherited population"
-sidebar_position: 2
 slug: review-the-inherited-population
 chapter: 7
 chapter_title: "Inherited compliance and supporting publications"
+sidebar_position: 2
+pagination_prev: "inherited-compliance-and-supporting-publications/keep-the-records-distinct"
+pagination_next: "inherited-compliance-and-supporting-publications/retain-the-source-publication"
 ---
 
 1. Open the intended aircraft's inherited/staged compliance context.

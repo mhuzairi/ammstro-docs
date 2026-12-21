@@ -1,0 +1,106 @@
+{
+  "Organization administrator": {
+    "reading": [
+      1,
+      2
+    ]
+  },
+  "Phase-In and AMP Engineering": {
+    "reading": [
+      3,
+      4,
+      7,
+      8
+    ],
+    "extra": "When inputs are ready, use the controlled instruction and resource routes in 5-6 and the applicable controlled revisions in 22."
+  },
+  "Directive Engineering and approvers": {
+    "reading": [
+      7,
+      17,
+      22
+    ]
+  },
+  "Line author and MOC": {
+    "reading": [
+      9,
+      10
+    ],
+    "extra": "Use chapter 19 when operational or maintenance findings need their owning workflow."
+  },
+  "Planner": {
+    "reading": [
+      10,
+      11,
+      16,
+      23
+    ]
+  },
+  "Production Control": {
+    "reading": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      21
+    ],
+    "extra": "Choose chapter 13 or 14 according to the saved execution route."
+  },
+  "Line execution": {
+    "reading": [
+      12,
+      13,
+      19
+    ]
+  },
+  "MRO coordinator and returned-work recorder": {
+    "reading": [
+      12,
+      14,
+      15,
+      16
+    ]
+  },
+  "Tech Records and independent reviewers": {
+    "reading": [
+      15,
+      16,
+      7,
+      8,
+      14,
+      17,
+      18,
+      23
+    ]
+  },
+  "Component or Structural Engineering": {
+    "reading": [
+      17,
+      18,
+      19,
+      20,
+      22
+    ]
+  },
+  "SCM and warehouse": {
+    "reading": [
+      21,
+      6,
+      12
+    ]
+  },
+  "Auditor or compliance reader": {
+    "reading": [
+      2,
+      16,
+      23
+    ]
+  },
+  "Platform Owner and recovery operator": {
+    "reading": [
+      24
+    ]
+  }
+}

@@ -1,9 +1,11 @@
 ---
 title: "Reconcile to AMP requirements"
-sidebar_position: 4
 slug: reconcile-to-amp-requirements
 chapter: 5
 chapter_title: "Task Card library"
+sidebar_position: 5
+pagination_prev: null
+pagination_next: "task-card-library/controlled-changes-and-handoff"
 ---
 
 1. Open the active AMP revision's Task Card Requirements.

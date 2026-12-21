@@ -1,9 +1,11 @@
 ---
 title: "Completion and handoff"
-sidebar_position: 6
 slug: completion-and-handoff
 chapter: 7
 chapter_title: "Inherited compliance and supporting publications"
+sidebar_position: 7
+pagination_prev: "inherited-compliance-and-supporting-publications/reconcile-historical-accomplishment"
+pagination_next: null
 ---
 
 Verify that only the accepted requirement/aircraft receives its intended projection and that remaining requirements/evidence gaps stay open. Outstanding work proceeds through its reviewed instruction/planning route; the full new-publication/EO execution lesson follows later.

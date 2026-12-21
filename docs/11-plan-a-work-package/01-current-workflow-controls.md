@@ -1,9 +1,11 @@
 ---
 title: "Current workflow controls"
-sidebar_position: 1
 slug: current-workflow-controls
 chapter: 11
 chapter_title: "Plan a Work Package"
+sidebar_position: 2
+pagination_prev: "plan-a-work-package/select-the-work-and-route"
+pagination_next: "plan-a-work-package/create-the-draft"
 ---
 
 Open the Forecast view available to your planning role and choose the aircraft, horizon and saved profile within your scope. A Planning Manager review or a saved MP profile follows its own role and aircraft boundaries. A broad report view, where enabled, does not confer permission to edit another planner’s profile.

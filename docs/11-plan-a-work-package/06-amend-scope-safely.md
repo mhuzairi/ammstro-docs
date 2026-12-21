@@ -1,9 +1,12 @@
 ---
 title: "Amend scope safely"
-sidebar_position: 6
 slug: amend-scope-safely
 chapter: 11
 chapter_title: "Plan a Work Package"
+sidebar_position: 7
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Amend scope safely"
 ---
 
 Draft editing is limited to Draft. Later changes use return-to-draft or the applicable audited added-scope/injection workflow, preserving original sequence, completed execution and evidence.

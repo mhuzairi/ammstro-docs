@@ -1,9 +1,11 @@
 ---
 title: "Verify correct and hand over"
-sidebar_position: 13
 slug: verify-correct-and-hand-over
 chapter: 21
 chapter_title: "Inventory materials and tools"
+sidebar_position: 13
+pagination_prev: "inventory-materials-and-tools/tool-return-and-inspection"
+pagination_next: null
 ---
 
 Reopen the exact receipt, request, loan or correction after reload. Match its reference with stock positions, ledger legs and history. A return awaiting inspection remains held. Inspect the original and linked correction together; a correction never erases the original receipt, issue, transfer or disposal.

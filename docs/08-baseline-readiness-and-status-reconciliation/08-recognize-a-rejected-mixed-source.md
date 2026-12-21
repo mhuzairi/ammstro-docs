@@ -1,9 +1,12 @@
 ---
 title: "Recognize a rejected mixed source"
-sidebar_position: 8
 slug: recognize-a-rejected-mixed-source
 chapter: 8
 chapter_title: "Baseline readiness and status reconciliation"
+sidebar_position: 4
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Recognize a rejected mixed source"
 ---
 
 The recorded negative example uses TRAIN-B737-STATUS-INVALID-001-R01. The first CSV is an unchanged copy of the repository's deliberately invalid fixture. Its AC-STATUS-API aircraft identity is unavailable in this installation; its old dates, negative counters and unknown task/check references are not authoritative B737 records. Never route or accept it to complete a lesson.

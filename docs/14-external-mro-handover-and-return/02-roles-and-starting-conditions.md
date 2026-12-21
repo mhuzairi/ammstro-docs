@@ -1,9 +1,11 @@
 ---
 title: "Roles and starting conditions"
-sidebar_position: 2
 slug: roles-and-starting-conditions
 chapter: 14
 chapter_title: "External MRO handover and return"
+sidebar_position: 1
+pagination_prev: null
+pagination_next: "external-mro-handover-and-return/plan-release-and-prepare-the-controlled-pack"
 ---
 
 Planning prepares the eligible scope; PPC releases and controls handover, receiving evidence, returned results and reconciliation. The external receiving representative/certifier named in the records is distinct from the authenticated recorder. Separate Tech Records reviews, rejects or accepts the return. SCM owns stock and tool custody. Use active configured authority; a role label alone is not qualification or permission.

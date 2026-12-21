@@ -1,9 +1,11 @@
 ---
 title: "Check each control family in its owning view"
-sidebar_position: 4
 slug: check-each-control-family-in-its-owning-view
 chapter: 16
 chapter_title: "Verify post close results"
+sidebar_position: 4
+pagination_prev: "verify-post-close-results/compare-last-done-and-forecast"
+pagination_next: "verify-post-close-results/review-recorded-labour-and-physical-results-separately"
 ---
 
 | Family | Where to verify | What accepted work must establish |

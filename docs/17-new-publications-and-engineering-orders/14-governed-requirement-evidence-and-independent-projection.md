@@ -1,9 +1,11 @@
 ---
 title: "Governed requirement evidence and independent projection"
-sidebar_position: 14
 slug: governed-requirement-evidence-and-independent-projection
 chapter: 17
 chapter_title: "New publications and Engineering Orders"
+sidebar_position: 12
+pagination_prev: "new-publications-and-engineering-orders/check-the-planning-instruction-handoff"
+pagination_next: null
 ---
 
 After execution, Production verification, Records acceptance and package closure, open Engineering → EO / Directives for the aircraft. Choose the exact directive's Record Accomplishment or Accomplishment / Evidence history. Package closure alone does not accept a publication requirement.

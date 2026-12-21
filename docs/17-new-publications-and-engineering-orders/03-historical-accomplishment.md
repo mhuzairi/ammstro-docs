@@ -1,9 +1,12 @@
 ---
 title: "Historical accomplishment"
-sidebar_position: 3
 slug: historical-accomplishment
 chapter: 17
 chapter_title: "New publications and Engineering Orders"
+sidebar_position: 13
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Historical accomplishment"
 ---
 
 Already accomplished uses external work provenance, exact requirement, date/counters and reviewed evidence. Former-registration evidence needs supported immutable-MSN/registration-period continuity. Submit for Records review; rejection or missing continuity must leave compliance credit unchanged. A cancelled work order is not positive accomplishment evidence.

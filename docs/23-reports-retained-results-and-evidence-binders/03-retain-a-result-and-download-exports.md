@@ -1,9 +1,11 @@
 ---
 title: "Retain a result and download exports"
-sidebar_position: 3
 slug: retain-a-result-and-download-exports
 chapter: 23
 chapter_title: "Reports retained results and evidence binders"
+sidebar_position: 2
+pagination_prev: "reports-retained-results-and-evidence-binders/build-and-save-a-private-report"
+pagination_next: null
 ---
 
 1. With the intended definition loaded, select **Create Snapshot** once.
@@ -21,3 +23,9 @@ chapter_title: "Reports retained results and evidence binders"
 <p className="figcaption"><strong>Figure 23.2</strong> Correct XLSX generated from the loaded 13-column definition</p>
 
 The retained B737 CSV and XLSX example contains the same six CLOSED package IDs at its generation time. This is an historical result, not the current installation count. Retained exports keep their original configuration and generation time; review metadata before choosing an exercise file.
+
+{/* generated guide navigation */}
+
+### Related paths
+
+Open a recipe as needed. See [serialized usage and storage calendar work](/guide/reports-retained-results-and-evidence-binders/reporting-serialized-usage-and-storage-calendar-work), [aircraft maintenance planning and compliance report](/guide/reports-retained-results-and-evidence-binders/generate-an-aircraft-maintenance-planning-and-compliance-rep), or [historical evidence binder](/guide/reports-retained-results-and-evidence-binders/compile-a-historical-evidence-binder).

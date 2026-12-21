@@ -1,9 +1,12 @@
 ---
 title: "Superseding an MRO DFP mapping"
-sidebar_position: 1
 slug: superseding-an-mro-dfp-mapping
 chapter: 14
 chapter_title: "External MRO handover and return"
+sidebar_position: 7
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Superseding an MRO DFP mapping"
 ---
 
 Send a controlled mapping correction through its native review. Select the current mapping and review the proposed replacement and reason. Keep the original returned evidence, mapping and audit trail available as history. Confirm the superseding mapping is the one resolved in the current work package before submitting to Records. See Tech Records and closure.

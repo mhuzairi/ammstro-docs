@@ -1,9 +1,12 @@
 ---
 title: "Correct disposal history without erasing it"
-sidebar_position: 9
 slug: correct-disposal-history-without-erasing-it
 chapter: 21
 chapter_title: "Inventory materials and tools"
+sidebar_position: 10
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Correct disposal history without erasing it"
 ---
 
 1. Open **Disposal history** and the original transaction. **Correct transaction details** changes only its descriptive reference/time through an append-only evidenced correction. Inspect **Descriptive correction history** afterward; original header and quantity legs remain immutable.

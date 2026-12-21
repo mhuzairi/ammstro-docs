@@ -1,9 +1,12 @@
 ---
 title: "Configure task bound operational checks"
-sidebar_position: 6
 slug: configure-task-bound-operational-checks
 chapter: 9
 chapter_title: "AJL LMR and MOC review"
+sidebar_position: 20
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Configure task bound operational checks"
 ---
 
 Use **Templates & Profiles → Operational Check Profiles** with configuration administrator authority. Review a suitable starter, select **Clone to Draft**, name the organization version and select **Edit Draft**. Bind each credit-bearing check to its reviewed existing AMP task identity. A check label or definition alone does not establish that identity.

@@ -1,9 +1,11 @@
 ---
 title: "Control instructions and closure"
-sidebar_position: 5
 slug: control-instructions-and-closure
 chapter: 20
 chapter_title: "Structural damage and repair follow up"
+sidebar_position: 5
+pagination_prev: "structural-damage-and-repair-follow-up/inspect-and-assess"
+pagination_next: null
 ---
 
 1. For a beyond-SRM route, use the RI request/received lifecycle. Retain the actual instruction reference and document evidence. If required external instruction is absent, keep the case pending its responsible owner.

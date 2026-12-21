@@ -1,9 +1,12 @@
 ---
 title: "Return or reject an unaccepted interpretation"
-sidebar_position: 13
 slug: return-or-reject-an-unaccepted-interpretation
 chapter: 9
 chapter_title: "AJL LMR and MOC review"
+sidebar_position: 8
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Return or reject an unaccepted interpretation"
 ---
 
 1. Open the exact source in **Operations \> AJL Entries** and compare its AJL serial with the retained evidence. Open the final review.

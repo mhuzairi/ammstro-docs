@@ -1,9 +1,12 @@
 ---
 title: "Handle an invalid resource row"
-sidebar_position: 7
 slug: handle-an-invalid-resource-row
 chapter: 6
 chapter_title: "Task resource requirements"
+sidebar_position: 5
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Handle an invalid resource row"
 ---
 
 In the owned synthetic exercise, the separately declared missing-reference fixture intentionally omits Task Card Number. **Selecting a resource file submits the import immediately; it is not a preview.** Retain the original accepted matrix. For a real source, use its actual result counts and source-row reasons.

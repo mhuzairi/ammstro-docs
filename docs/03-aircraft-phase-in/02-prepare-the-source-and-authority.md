@@ -1,9 +1,11 @@
 ---
 title: "Prepare the source and authority"
-sidebar_position: 2
 slug: prepare-the-source-and-authority
 chapter: 3
 chapter_title: "Aircraft Phase In"
+sidebar_position: 1
+pagination_prev: null
+pagination_next: "aircraft-phase-in/create-and-stage-a-phase-in-session"
 ---
 
 The authorized Phase-In preparer assembles aircraft and assembly identities, counters, component records, inherited compliance and supporting sources. The appropriate reviewers resolve authority and currentness before a baseline is committed.

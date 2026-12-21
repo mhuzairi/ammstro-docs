@@ -41,7 +41,7 @@ Clients that only speak stdio can bridge with `npx mcp-remote https://docs.ammst
 |---|---|
 | `search_docs` | Ranked full-text search across every procedure. Optional `role` (e.g. *Planner*) limits results to that role's learning path; optional `chapter`. |
 | `get_doc` | Full page as Markdown: steps, tables, figure links, previous/next page. |
-| `list_chapters` | Table of contents for all 24 chapters and the reference section. |
+| `list_chapters` | Start Here and the ordered table of contents for all 24 chapters and the reference section. |
 | `get_glossary_term` | Meaning of AMMS terms and abbreviations (AJL, LDND, BCLH, PPC, DDL…). |
 | `get_troubleshooting` | Matches a symptom to the guide's *check and next action*, with related pages. |
 | `get_learning_path` | Chapters and handoffs for each of the 13 roles. |
@@ -62,6 +62,8 @@ Add it as a custom connector and **sign in with GitHub** when prompted. Anyone e
 | `start_revision_upload` | Gives you a private, 60-minute link to upload the new Word file (and optional PDF). |
 | `list_changes` / `get_change` | Follow proposals: conversion report, preview link, review status. |
 | `publish_change` | Publish a proposal to the live site once its conversion has passed. |
+
+The upload accepts a Word source and optional PDF. Changes to site navigation, learning order and MCP presentation are maintained in the docs repository.
 
 Every upload becomes a **pull request**. It's converted automatically, the previous revision is archived, and a preview is built. **Nothing is live until it is published.** Check the preview first. Every publication is recorded on GitHub with who published it.
 

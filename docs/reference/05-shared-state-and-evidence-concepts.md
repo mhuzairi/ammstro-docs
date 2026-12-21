@@ -1,9 +1,11 @@
 ---
 title: "Shared state and evidence concepts"
-sidebar_position: 5
 slug: shared-state-and-evidence-concepts
 chapter: 0
 chapter_title: "AMMS reference and learning paths"
+sidebar_position: 5
+pagination_prev: "reference/learning-paths-by-responsibility"
+pagination_next: "reference/glossary"
 ---
 
 A draft can be edited within its supported lifecycle. Submission hands work to its reviewer/controller; it does not itself approve the work. Approval authorizes the configured decision or instruction. Acceptance applies the owning workflow's evidence decision and any controlled projection. Closure is the package/case's terminal gate after required acceptance and evidence are complete. Read the actual module state because these terms do not define one universal transition sequence.

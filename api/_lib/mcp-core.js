@@ -9,7 +9,7 @@ const INSTRUCTIONS =
   `Search and read the AMMS (AMMSTRO aircraft maintenance management system) user guide, ${INDEX.revision}. ` +
   'Use search_docs to find procedures, then get_doc to read the full page before answering. ' +
   'Use get_glossary_term for abbreviations (AJL, LDND, BCLH, PPC, DDL...), get_troubleshooting for error symptoms, ' +
-  'and get_learning_path for which chapters a role should read. Always cite the page URL. ' +
+  'and get_learning_path for which chapters a role should read. For a journey, read /guide/start-here. Always cite the page URL. ' +
   'The guide uses fictional B737 training records (9M-SKA) and confers no maintenance certification or operational release.';
 
 // ---------- search (BM25 over title, headings and body) ----------
@@ -71,15 +71,13 @@ function snippet(md, terms) {
 function search({query, role, chapter, limit = 8}) {
   const terms = tokenize(query || '');
   if (!terms.length) throw new RpcError(-32602, 'query must contain at least one search word');
-  let allowed = null;
-  if (chapter != null) allowed = new Set([Number(chapter)]);
   const lp = findRole(role);
-  if (lp) allowed = new Set([0, 1, 2, ...parseChapters(lp.primary_chapters)]);
+  const allowed = lp ? new Set([0, 2, ...parseChapters(lp.primary_chapters)]) : null;
   const k1 = 1.2;
   const b = 0.75;
   const scored = [];
   for (const d of docs) {
-    if (allowed && !allowed.has(d.p.chapter)) continue;
+    if ((chapter != null && Number(chapter) !== d.p.chapter) || (allowed && !allowed.has(d.p.chapter))) continue;
     let s = 0;
     for (const t of terms) {
       const f = d.tf.get(t);
@@ -116,7 +114,7 @@ const READ_TOOLS = [
       type: 'object',
       properties: {
         query: {type: 'string', description: 'What to look for, e.g. "work package cannot start" or "unlock account"'},
-        role: {type: 'string', description: 'Optional role name to restrict results to that role\'s primary chapters (plus 1-2 and reference)'},
+        role: {type: 'string', description: 'Optional role name to restrict results to that role\'s primary chapters (plus Orientation, Start Here and reference)'},
         chapter: {type: 'integer', minimum: 0, maximum: 24, description: 'Optional chapter number (0 = reference section)'},
         limit: {type: 'integer', minimum: 1, maximum: 20, default: 8},
       },
@@ -139,18 +137,16 @@ const READ_TOOLS = [
       const p0 = String(path || '').replace(/^https?:\/\/[^/]+/, '').replace(/[?#].*$/, '').replace(/\/$/, '');
       const page = INDEX.pages.find((p) => p.path === p0);
       if (!page) {
-        const chap = INDEX.chapters.find((c) => c.url.endsWith(p0));
+        const chap = INDEX.chapters.find((c) => new URL(c.url).pathname === p0);
         if (chap) return {chapter: chap.title, url: chap.url, topics: chap.topics};
         throw new RpcError(-32602, `No page at ${p0}. Use search_docs or list_chapters to find a valid path.`);
       }
-      const ch = INDEX.chapters.find((c) => c.number === page.chapter);
-      const i = ch.topics.findIndex((t) => t.path === page.path);
       return {
         title: page.title,
         chapter: page.chapter ? `${page.chapter}. ${page.chapter_title}` : page.chapter_title,
         url: page.url,
-        previous: ch.topics[i - 1]?.path || null,
-        next: ch.topics[i + 1]?.path || null,
+        previous: page.previous,
+        next: page.next,
         markdown: page.markdown,
       };
     },
@@ -158,11 +154,12 @@ const READ_TOOLS = [
   {
     name: 'list_chapters',
     title: 'List chapters and topics',
-    description: 'Table of contents: the 24 chapters plus the reference section, each with its topic pages and paths.',
+    description: 'Table of contents: Start Here, the 24 chapters and the reference section, each with its topic pages and paths.',
     inputSchema: {type: 'object', properties: {chapter: {type: 'integer', minimum: 0, maximum: 24, description: 'Optional: only this chapter'}}},
     annotations: {readOnlyHint: true, openWorldHint: false},
     run: ({chapter} = {}) => ({
       revision: INDEX.revision,
+      start_here: INDEX.startHere,
       chapters: INDEX.chapters.filter((c) => chapter == null || c.number === Number(chapter)),
     }),
   },
@@ -215,10 +212,10 @@ const READ_TOOLS = [
     inputSchema: {type: 'object', properties: {role: {type: 'string', description: 'e.g. "Planner", "SCM", "Tech Records", "Line execution"'}}},
     annotations: {readOnlyHint: true, openWorldHint: false},
     run: ({role} = {}) => {
-      if (!role) return {roles: INDEX.learningPaths, note: 'Everyone starts with chapters 1-2.'};
+      if (!role) return {roles: INDEX.learningPaths, start_here: INDEX.startHere, note: 'A learning path does not grant any account permission.'};
       const lp = findRole(role);
       if (!lp) return {role, match: null, roles: INDEX.learningPaths.map((r) => r.role)};
-      const nums = [...new Set([1, 2, ...parseChapters(lp.primary_chapters)])];
+      const nums = parseChapters(lp.primary_chapters);
       return {
         role: lp.role,
         primary_chapters: lp.primary_chapters,
@@ -227,7 +224,8 @@ const READ_TOOLS = [
           const c = INDEX.chapters.find((x) => x.number === n);
           return {chapter: n, title: c.title, url: c.url, topics: c.topics.length};
         }),
-        note: 'Everyone starts with chapters 1-2. A learning path does not grant any account permission.',
+        start_here: INDEX.startHere,
+        note: 'A learning path does not grant any account permission.',
       };
     },
   },

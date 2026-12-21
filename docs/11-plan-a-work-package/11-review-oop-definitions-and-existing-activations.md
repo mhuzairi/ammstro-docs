@@ -1,9 +1,12 @@
 ---
 title: "Review OOP definitions and existing activations"
-sidebar_position: 11
 slug: review-oop-definitions-and-existing-activations
 chapter: 11
 chapter_title: "Plan a Work Package"
+sidebar_position: 12
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Review OOP definitions and existing activations"
 ---
 
 An OOP-only definition is not ordinary scheduled due work. Engineering must first establish its confirmed, applicable AMP authority. Planning activation creates an aircraft-specific occurrence; it does not create a Work Package or accomplish maintenance. The requested window is planning context, not a new due date.

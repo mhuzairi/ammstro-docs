@@ -1,9 +1,12 @@
 ---
 title: "Revise publications and artifacts"
-sidebar_position: 4
 slug: revise-publications-and-artifacts
 chapter: 22
 chapter_title: "Controlled programme and document revisions"
+sidebar_position: 4
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Revise publications and artifacts"
 ---
 
 A revised Technical Publication needs its own requirements/applicability/action review through chapter 17. Earlier PE or EO acceptance does not accept a changed publication. Identify which instructions remain current and which need controlled replacement.

@@ -1,9 +1,12 @@
 ---
 title: "Activate a reviewed OOP task"
-sidebar_position: 14
 slug: activate-a-reviewed-oop-task
 chapter: 11
 chapter_title: "Plan a Work Package"
+sidebar_position: 13
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Activate a reviewed OOP task"
 ---
 
 Use an active, confirmed and applicable Engineering definition. An uploaded or draft programme row does not provide activation authority.

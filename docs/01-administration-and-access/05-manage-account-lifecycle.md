@@ -1,9 +1,11 @@
 ---
 title: "Manage account lifecycle"
-sidebar_position: 5
 slug: manage-account-lifecycle
 chapter: 1
 chapter_title: "Administration and access"
+sidebar_position: 5
+pagination_prev: "administration-and-access/assign-a-role-and-replace-aircraft-scope"
+pagination_next: null
 ---
 
 1. In User Management, locate the exact person and open their More actions menu. Choose Suspend for an active account, Reactivate for a suspended/expired account, Unlock Account for a locked account, or Deactivate only when permanent removal of access is approved.
@@ -27,3 +29,9 @@ The existing B737 learner was suspended and reactivated through this workflow; s
 ![Reactivated learner retains one-aircraft AUDITOR scope](/img/guide/1.1/fig-003.jpg)
 
 <p className="figcaption"><strong>Figure 01.3</strong> Reactivated learner retains one-aircraft AUDITOR scope</p>
+
+{/* generated guide navigation */}
+
+### Related paths
+
+For the relevant account state, see [Unlock an account](/guide/administration-and-access/unlock-an-account) or [Permanently deactivate an account](/guide/administration-and-access/permanently-deactivate-an-account).

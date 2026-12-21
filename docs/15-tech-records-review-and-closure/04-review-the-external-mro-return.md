@@ -1,9 +1,12 @@
 ---
 title: "Review the external MRO return"
-sidebar_position: 4
 slug: review-the-external-mro-return
 chapter: 15
 chapter_title: "Tech Records review and closure"
+sidebar_position: 4
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Review the external MRO return"
 ---
 
 For the separate route in chapter 14, open the issued package's BOW workspace with the configured Records authority. Compare **Current returned results** with the controlled supplied DFP: exact Task Order, disposition, date, counters, certifier and authorisation/reference. Scroll the result table to review every row; its focusable region supports keyboard navigation. **Not supplied** is an unentered value, not positive evidence.

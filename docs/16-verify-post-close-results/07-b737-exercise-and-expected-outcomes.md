@@ -1,9 +1,12 @@
 ---
 title: "B737 exercise and expected outcomes"
-sidebar_position: 7
 slug: b737-exercise-and-expected-outcomes
 chapter: 16
 chapter_title: "Verify post close results"
+sidebar_position: 7
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · B737 exercise and expected outcomes"
 ---
 
 Use the workbook's exact closed cases and dated answers. Trace the independent Line and atomic MRO cases separately; inspect the full1D component package, accepted Weekly occurrence, positive OOP occurrence and exact Part 1 credit. Part 1 PROJECTED does not mean both publication parts are complete: Part 2 remains uncredited.

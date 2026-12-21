@@ -1,9 +1,11 @@
 ---
 title: "Load the selected review before drawing conclusions"
-sidebar_position: 1
 slug: load-the-selected-review-before-drawing-conclusions
 chapter: 15
 chapter_title: "Tech Records review and closure"
+sidebar_position: 1
+pagination_prev: null
+pagination_next: "tech-records-review-and-closure/review-the-saved-pack"
 ---
 
 **Purpose:** independently verify the completed work/evidence, accept its Records pack, close the Work Package and verify the separate downstream delivery.

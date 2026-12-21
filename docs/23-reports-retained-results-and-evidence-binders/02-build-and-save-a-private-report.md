@@ -1,9 +1,11 @@
 ---
 title: "Build and save a private report"
-sidebar_position: 2
 slug: build-and-save-a-private-report
 chapter: 23
 chapter_title: "Reports retained results and evidence binders"
+sidebar_position: 1
+pagination_prev: null
+pagination_next: "reports-retained-results-and-evidence-binders/retain-a-result-and-download-exports"
 ---
 
 1. Open **Reports → Report Centre** in the intended organization. Select **Work Package Control** and read its row grain, fields and limits.

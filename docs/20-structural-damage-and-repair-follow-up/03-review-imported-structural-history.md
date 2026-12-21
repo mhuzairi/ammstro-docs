@@ -1,9 +1,12 @@
 ---
 title: "Review imported structural history"
-sidebar_position: 3
 slug: review-imported-structural-history
 chapter: 20
 chapter_title: "Structural damage and repair follow up"
+sidebar_position: 2
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Review imported structural history"
 ---
 
 1. In **Fleet → aircraft → Structural**, distinguish the Structural Damage Register from the separate Case Status panel.

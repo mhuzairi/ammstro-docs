@@ -1,9 +1,12 @@
 ---
 title: "Establish Internal Line start readiness"
-sidebar_position: 2
 slug: establish-internal-line-start-readiness
 chapter: 12
 chapter_title: "PPC intake readiness and release"
+sidebar_position: 4
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Establish Internal Line start readiness"
 ---
 
 1. Select Set Start / BCLH.

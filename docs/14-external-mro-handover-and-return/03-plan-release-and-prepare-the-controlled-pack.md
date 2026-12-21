@@ -1,9 +1,11 @@
 ---
 title: "Plan release and prepare the controlled pack"
-sidebar_position: 3
 slug: plan-release-and-prepare-the-controlled-pack
 chapter: 14
 chapter_title: "External MRO handover and return"
+sidebar_position: 2
+pagination_prev: "external-mro-handover-and-return/roles-and-starting-conditions"
+pagination_next: "external-mro-handover-and-return/issue-and-record-receiving-confirmation"
 ---
 
 1. In **Planning → Workpackages**, select **New Draft WP**, the aircraft and the eligible source occurrence. Review the full scope before continuing.

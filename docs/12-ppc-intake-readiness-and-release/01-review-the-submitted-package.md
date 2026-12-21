@@ -1,9 +1,11 @@
 ---
 title: "Review the submitted package"
-sidebar_position: 1
 slug: review-the-submitted-package
 chapter: 12
 chapter_title: "PPC intake readiness and release"
+sidebar_position: 1
+pagination_prev: null
+pagination_next: "ppc-intake-readiness-and-release/review-requests-stock-and-labour-separately"
 ---
 
 **Purpose:** receive the planner's controlled scope, obtain required reviews, release the correct execution route and deliver completed production to Records.

@@ -1,9 +1,12 @@
 ---
 title: "Review a legacy inferred observation time"
-sidebar_position: 21
 slug: review-a-legacy-inferred-observation-time
 chapter: 9
 chapter_title: "AJL LMR and MOC review"
+sidebar_position: 15
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Review a legacy inferred observation time"
 ---
 
 **Responsible role:** MOC reviewer; an independent supervisor checks the saved result. **Starting state:** an accepted maintenance source has completed its processing, and AMMS offers **Source observation review** for an undisposed finding whose undeclared observation time was previously filled from capture. New source capture preserves an undeclared observation time as unknown.

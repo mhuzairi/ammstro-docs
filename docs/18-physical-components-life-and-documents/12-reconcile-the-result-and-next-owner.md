@@ -1,9 +1,11 @@
 ---
 title: "Reconcile the result and next owner"
-sidebar_position: 12
 slug: reconcile-the-result-and-next-owner
 chapter: 18
 chapter_title: "Physical components life and documents"
+sidebar_position: 12
+pagination_prev: "physical-components-life-and-documents/record-an-accepted-physical-unit-removal"
+pagination_next: null
 ---
 
 After the physical action, reopen by exact serial and component ID. Review installed/removed/retired state, current revision, assembly/position, accepted work reference and **Change History → Detail**. A replacement has paired outgoing and incoming events; a same-unit refit retains one physical identity through removal and installation. Inspect the original document associations and exact accepted evidence pins after reload.

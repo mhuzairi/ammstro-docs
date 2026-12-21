@@ -1,9 +1,12 @@
 ---
 title: "Complete a mixed AJL and maintenance catch up"
-sidebar_position: 9
 slug: complete-a-mixed-ajl-and-maintenance-catch-up
 chapter: 8
 chapter_title: "Baseline readiness and status reconciliation"
+sidebar_position: 7
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Complete a mixed AJL and maintenance catch up"
 ---
 
 Use this after Phase-In for controlled evidence that belongs after the locked baseline. The original baseline remains read-only. A batch can contain separate flight and maintenance streams; routing, acceptance and observed commitment are different stages.

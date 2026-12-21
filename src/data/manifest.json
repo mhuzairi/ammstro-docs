@@ -1,16 +1,6 @@
 {
   "chapters": [
     {
-      "num": 0,
-      "title": "AMMS reference and learning paths",
-      "path": "/guide/reference"
-    },
-    {
-      "num": 1,
-      "title": "Administration and access",
-      "path": "/guide/administration-and-access"
-    },
-    {
       "num": 2,
       "title": "Orientation",
       "path": "/guide/orientation"
@@ -26,16 +16,6 @@
       "path": "/guide/amp-setup-and-publication"
     },
     {
-      "num": 5,
-      "title": "Task Card library",
-      "path": "/guide/task-card-library"
-    },
-    {
-      "num": 6,
-      "title": "Task resource requirements",
-      "path": "/guide/task-resource-requirements"
-    },
-    {
       "num": 7,
       "title": "Inherited compliance and supporting publications",
       "path": "/guide/inherited-compliance-and-supporting-publications"
@@ -44,6 +24,16 @@
       "num": 8,
       "title": "Baseline readiness and status reconciliation",
       "path": "/guide/baseline-readiness-and-status-reconciliation"
+    },
+    {
+      "num": 5,
+      "title": "Task Card library",
+      "path": "/guide/task-card-library"
+    },
+    {
+      "num": 6,
+      "title": "Task resource requirements",
+      "path": "/guide/task-resource-requirements"
     },
     {
       "num": 9,
@@ -86,6 +76,21 @@
       "path": "/guide/verify-post-close-results"
     },
     {
+      "num": 21,
+      "title": "Inventory materials and tools",
+      "path": "/guide/inventory-materials-and-tools"
+    },
+    {
+      "num": 1,
+      "title": "Administration and access",
+      "path": "/guide/administration-and-access"
+    },
+    {
+      "num": 24,
+      "title": "Licensing backup and recovery",
+      "path": "/guide/licensing-backup-and-recovery"
+    },
+    {
       "num": 17,
       "title": "New publications and Engineering Orders",
       "path": "/guide/new-publications-and-engineering-orders"
@@ -106,11 +111,6 @@
       "path": "/guide/structural-damage-and-repair-follow-up"
     },
     {
-      "num": 21,
-      "title": "Inventory materials and tools",
-      "path": "/guide/inventory-materials-and-tools"
-    },
-    {
       "num": 22,
       "title": "Controlled programme and document revisions",
       "path": "/guide/controlled-programme-and-document-revisions"
@@ -121,120 +121,12 @@
       "path": "/guide/reports-retained-results-and-evidence-binders"
     },
     {
-      "num": 24,
-      "title": "Licensing backup and recovery",
-      "path": "/guide/licensing-backup-and-recovery"
+      "num": 0,
+      "title": "AMMS reference and learning paths",
+      "path": "/guide/reference"
     }
   ],
   "topics": [
-    {
-      "chapter": 0,
-      "chapter_title": "AMMS reference and learning paths",
-      "topic": "Edition scope",
-      "path": "/guide/reference/edition-scope"
-    },
-    {
-      "chapter": 0,
-      "chapter_title": "AMMS reference and learning paths",
-      "topic": "How to use this guide",
-      "path": "/guide/reference/how-to-use-this-guide"
-    },
-    {
-      "chapter": 0,
-      "chapter_title": "AMMS reference and learning paths",
-      "topic": "Recorded training state",
-      "path": "/guide/reference/recorded-training-state"
-    },
-    {
-      "chapter": 0,
-      "chapter_title": "AMMS reference and learning paths",
-      "topic": "Learning paths by responsibility",
-      "path": "/guide/reference/learning-paths-by-responsibility"
-    },
-    {
-      "chapter": 0,
-      "chapter_title": "AMMS reference and learning paths",
-      "topic": "Shared state and evidence concepts",
-      "path": "/guide/reference/shared-state-and-evidence-concepts"
-    },
-    {
-      "chapter": 0,
-      "chapter_title": "AMMS reference and learning paths",
-      "topic": "Glossary",
-      "path": "/guide/reference/glossary"
-    },
-    {
-      "chapter": 0,
-      "chapter_title": "AMMS reference and learning paths",
-      "topic": "Common problems and safe recovery",
-      "path": "/guide/reference/common-problems-and-safe-recovery"
-    },
-    {
-      "chapter": 1,
-      "chapter_title": "Administration and access",
-      "topic": "First sign in and password recovery",
-      "path": "/guide/administration-and-access/first-sign-in-and-password-recovery"
-    },
-    {
-      "chapter": 1,
-      "chapter_title": "Administration and access",
-      "topic": "Purpose and responsibilities",
-      "path": "/guide/administration-and-access/purpose-and-responsibilities"
-    },
-    {
-      "chapter": 1,
-      "chapter_title": "Administration and access",
-      "topic": "Create a user",
-      "path": "/guide/administration-and-access/create-a-user"
-    },
-    {
-      "chapter": 1,
-      "chapter_title": "Administration and access",
-      "topic": "Assign or change a role",
-      "path": "/guide/administration-and-access/assign-or-change-a-role"
-    },
-    {
-      "chapter": 1,
-      "chapter_title": "Administration and access",
-      "topic": "Manage account lifecycle",
-      "path": "/guide/administration-and-access/manage-account-lifecycle"
-    },
-    {
-      "chapter": 1,
-      "chapter_title": "Administration and access",
-      "topic": "Errors and handoff",
-      "path": "/guide/administration-and-access/errors-and-handoff"
-    },
-    {
-      "chapter": 1,
-      "chapter_title": "Administration and access",
-      "topic": "Training verification",
-      "path": "/guide/administration-and-access/training-verification"
-    },
-    {
-      "chapter": 1,
-      "chapter_title": "Administration and access",
-      "topic": "Unlock an account",
-      "path": "/guide/administration-and-access/unlock-an-account"
-    },
-    {
-      "chapter": 1,
-      "chapter_title": "Administration and access",
-      "topic": "Permanently deactivate an account",
-      "path": "/guide/administration-and-access/permanently-deactivate-an-account"
-    },
-    {
-      "chapter": 1,
-      "chapter_title": "Administration and access",
-      "topic": "Assign a role and replace aircraft scope",
-      "path": "/guide/administration-and-access/assign-a-role-and-replace-aircraft-scope"
-    },
-    {
-      "chapter": 2,
-      "chapter_title": "Orientation",
-      "topic": "Putting the aircraft in storage",
-      "path": "/guide/orientation/putting-the-aircraft-in-storage"
-    },
     {
       "chapter": 2,
       "chapter_title": "Orientation",
@@ -256,14 +148,14 @@
     {
       "chapter": 2,
       "chapter_title": "Orientation",
-      "topic": "Work with dates counters and evidence",
-      "path": "/guide/orientation/work-with-dates-counters-and-evidence"
+      "topic": "Resume the right saved work",
+      "path": "/guide/orientation/resume-the-right-saved-work"
     },
     {
       "chapter": 2,
       "chapter_title": "Orientation",
-      "topic": "Complete an action and hand over",
-      "path": "/guide/orientation/complete-an-action-and-hand-over"
+      "topic": "Work with dates counters and evidence",
+      "path": "/guide/orientation/work-with-dates-counters-and-evidence"
     },
     {
       "chapter": 2,
@@ -274,20 +166,20 @@
     {
       "chapter": 2,
       "chapter_title": "Orientation",
-      "topic": "Resume the right saved work",
-      "path": "/guide/orientation/resume-the-right-saved-work"
+      "topic": "Complete an action and hand over",
+      "path": "/guide/orientation/complete-an-action-and-hand-over"
+    },
+    {
+      "chapter": 2,
+      "chapter_title": "Orientation",
+      "topic": "Putting the aircraft in storage",
+      "path": "/guide/orientation/putting-the-aircraft-in-storage"
     },
     {
       "chapter": 2,
       "chapter_title": "Orientation",
       "topic": "Sign out and verify the exercise",
       "path": "/guide/orientation/sign-out-and-verify-the-exercise"
-    },
-    {
-      "chapter": 3,
-      "chapter_title": "Aircraft Phase In",
-      "topic": "Importing separate counter evidence",
-      "path": "/guide/aircraft-phase-in/importing-separate-counter-evidence"
     },
     {
       "chapter": 3,
@@ -304,6 +196,12 @@
     {
       "chapter": 3,
       "chapter_title": "Aircraft Phase In",
+      "topic": "Importing separate counter evidence",
+      "path": "/guide/aircraft-phase-in/importing-separate-counter-evidence"
+    },
+    {
+      "chapter": 3,
+      "chapter_title": "Aircraft Phase In",
       "topic": "Retain designated historical records",
       "path": "/guide/aircraft-phase-in/retain-designated-historical-records"
     },
@@ -312,6 +210,12 @@
       "chapter_title": "Aircraft Phase In",
       "topic": "Validate and commit the baseline",
       "path": "/guide/aircraft-phase-in/validate-and-commit-the-baseline"
+    },
+    {
+      "chapter": 3,
+      "chapter_title": "Aircraft Phase In",
+      "topic": "Return after commitment without repeating intake",
+      "path": "/guide/aircraft-phase-in/return-after-commitment-without-repeating-intake"
     },
     {
       "chapter": 3,
@@ -328,20 +232,8 @@
     {
       "chapter": 3,
       "chapter_title": "Aircraft Phase In",
-      "topic": "Return after commitment without repeating intake",
-      "path": "/guide/aircraft-phase-in/return-after-commitment-without-repeating-intake"
-    },
-    {
-      "chapter": 3,
-      "chapter_title": "Aircraft Phase In",
       "topic": "B737 exercise and expected outcomes",
       "path": "/guide/aircraft-phase-in/b737-exercise-and-expected-outcomes"
-    },
-    {
-      "chapter": 4,
-      "chapter_title": "AMP setup and publication",
-      "topic": "Choosing routine intervals initial thresholds and storage events",
-      "path": "/guide/amp-setup-and-publication/choosing-routine-intervals-initial-thresholds-and-storage-ev"
     },
     {
       "chapter": 4,
@@ -360,6 +252,12 @@
       "chapter_title": "AMP setup and publication",
       "topic": "Review task authority",
       "path": "/guide/amp-setup-and-publication/review-task-authority"
+    },
+    {
+      "chapter": 4,
+      "chapter_title": "AMP setup and publication",
+      "topic": "Choosing routine intervals initial thresholds and storage events",
+      "path": "/guide/amp-setup-and-publication/choosing-routine-intervals-initial-thresholds-and-storage-ev"
     },
     {
       "chapter": 4,
@@ -384,132 +282,6 @@
       "chapter_title": "AMP setup and publication",
       "topic": "B737 exercise and expected outcomes",
       "path": "/guide/amp-setup-and-publication/b737-exercise-and-expected-outcomes"
-    },
-    {
-      "chapter": 5,
-      "chapter_title": "Task Card library",
-      "topic": "Current workflow controls",
-      "path": "/guide/task-card-library/current-workflow-controls"
-    },
-    {
-      "chapter": 5,
-      "chapter_title": "Task Card library",
-      "topic": "Purpose and starting state",
-      "path": "/guide/task-card-library/purpose-and-starting-state"
-    },
-    {
-      "chapter": 5,
-      "chapter_title": "Task Card library",
-      "topic": "Import a Boeing package",
-      "path": "/guide/task-card-library/import-a-boeing-package"
-    },
-    {
-      "chapter": 5,
-      "chapter_title": "Task Card library",
-      "topic": "Reconcile to AMP requirements",
-      "path": "/guide/task-card-library/reconcile-to-amp-requirements"
-    },
-    {
-      "chapter": 5,
-      "chapter_title": "Task Card library",
-      "topic": "Controlled changes and handoff",
-      "path": "/guide/task-card-library/controlled-changes-and-handoff"
-    },
-    {
-      "chapter": 5,
-      "chapter_title": "Task Card library",
-      "topic": "B737 exercise and evidence",
-      "path": "/guide/task-card-library/b737-exercise-and-evidence"
-    },
-    {
-      "chapter": 5,
-      "chapter_title": "Task Card library",
-      "topic": "Upload an already separated generic instruction",
-      "path": "/guide/task-card-library/upload-an-already-separated-generic-instruction"
-    },
-    {
-      "chapter": 5,
-      "chapter_title": "Task Card library",
-      "topic": "Register an EO instruction after checking its aircraft scope",
-      "path": "/guide/task-card-library/register-an-eo-instruction-after-checking-its-aircraft-scope"
-    },
-    {
-      "chapter": 6,
-      "chapter_title": "Task resource requirements",
-      "topic": "Prepare the matrix",
-      "path": "/guide/task-resource-requirements/prepare-the-matrix"
-    },
-    {
-      "chapter": 6,
-      "chapter_title": "Task resource requirements",
-      "topic": "Import and reconcile",
-      "path": "/guide/task-resource-requirements/import-and-reconcile"
-    },
-    {
-      "chapter": 6,
-      "chapter_title": "Task resource requirements",
-      "topic": "Resolve an ambiguous instruction before relying on it",
-      "path": "/guide/task-resource-requirements/resolve-an-ambiguous-instruction-before-relying-on-it"
-    },
-    {
-      "chapter": 6,
-      "chapter_title": "Task resource requirements",
-      "topic": "Review retained resource bindings after an exact PDF selection",
-      "path": "/guide/task-resource-requirements/review-retained-resource-bindings-after-an-exact-pdf-selecti"
-    },
-    {
-      "chapter": 6,
-      "chapter_title": "Task resource requirements",
-      "topic": "Connect requirements to stock",
-      "path": "/guide/task-resource-requirements/connect-requirements-to-stock"
-    },
-    {
-      "chapter": 6,
-      "chapter_title": "Task resource requirements",
-      "topic": "Verify downstream demand",
-      "path": "/guide/task-resource-requirements/verify-downstream-demand"
-    },
-    {
-      "chapter": 6,
-      "chapter_title": "Task resource requirements",
-      "topic": "Handle an invalid resource row",
-      "path": "/guide/task-resource-requirements/handle-an-invalid-resource-row"
-    },
-    {
-      "chapter": 6,
-      "chapter_title": "Task resource requirements",
-      "topic": "Review a partially accepted source",
-      "path": "/guide/task-resource-requirements/review-a-partially-accepted-source"
-    },
-    {
-      "chapter": 6,
-      "chapter_title": "Task resource requirements",
-      "topic": "Import only the reviewed correction",
-      "path": "/guide/task-resource-requirements/import-only-the-reviewed-correction"
-    },
-    {
-      "chapter": 6,
-      "chapter_title": "Task resource requirements",
-      "topic": "Declare reviewed no resource coverage",
-      "path": "/guide/task-resource-requirements/declare-reviewed-no-resource-coverage"
-    },
-    {
-      "chapter": 6,
-      "chapter_title": "Task resource requirements",
-      "topic": "Recheck a newly active revision and issued work",
-      "path": "/guide/task-resource-requirements/recheck-a-newly-active-revision-and-issued-work"
-    },
-    {
-      "chapter": 6,
-      "chapter_title": "Task resource requirements",
-      "topic": "Verify correct and hand off",
-      "path": "/guide/task-resource-requirements/verify-correct-and-hand-off"
-    },
-    {
-      "chapter": 6,
-      "chapter_title": "Task resource requirements",
-      "topic": "B737 exercise and expected outcomes",
-      "path": "/guide/task-resource-requirements/b737-exercise-and-expected-outcomes"
     },
     {
       "chapter": 7,
@@ -538,6 +310,12 @@
     {
       "chapter": 7,
       "chapter_title": "Inherited compliance and supporting publications",
+      "topic": "Read the Publication Evaluation queue without changing a decision",
+      "path": "/guide/inherited-compliance-and-supporting-publications/read-the-publication-evaluation-queue-without-changing-a-dec"
+    },
+    {
+      "chapter": 7,
+      "chapter_title": "Inherited compliance and supporting publications",
       "topic": "Reconcile historical accomplishment",
       "path": "/guide/inherited-compliance-and-supporting-publications/reconcile-historical-accomplishment"
     },
@@ -546,12 +324,6 @@
       "chapter_title": "Inherited compliance and supporting publications",
       "topic": "Completion and handoff",
       "path": "/guide/inherited-compliance-and-supporting-publications/completion-and-handoff"
-    },
-    {
-      "chapter": 7,
-      "chapter_title": "Inherited compliance and supporting publications",
-      "topic": "Read the Publication Evaluation queue without changing a decision",
-      "path": "/guide/inherited-compliance-and-supporting-publications/read-the-publication-evaluation-queue-without-changing-a-dec"
     },
     {
       "chapter": 8,
@@ -574,6 +346,12 @@
     {
       "chapter": 8,
       "chapter_title": "Baseline readiness and status reconciliation",
+      "topic": "Recognize a rejected mixed source",
+      "path": "/guide/baseline-readiness-and-status-reconciliation/recognize-a-rejected-mixed-source"
+    },
+    {
+      "chapter": 8,
+      "chapter_title": "Baseline readiness and status reconciliation",
       "topic": "Validate and route",
       "path": "/guide/baseline-readiness-and-status-reconciliation/validate-and-route"
     },
@@ -582,6 +360,12 @@
       "chapter_title": "Baseline readiness and status reconciliation",
       "topic": "Complete domain reviews",
       "path": "/guide/baseline-readiness-and-status-reconciliation/complete-domain-reviews"
+    },
+    {
+      "chapter": 8,
+      "chapter_title": "Baseline readiness and status reconciliation",
+      "topic": "Complete a mixed AJL and maintenance catch up",
+      "path": "/guide/baseline-readiness-and-status-reconciliation/complete-a-mixed-ajl-and-maintenance-catch-up"
     },
     {
       "chapter": 8,
@@ -596,52 +380,130 @@
       "path": "/guide/baseline-readiness-and-status-reconciliation/training-evidence"
     },
     {
-      "chapter": 8,
-      "chapter_title": "Baseline readiness and status reconciliation",
-      "topic": "Recognize a rejected mixed source",
-      "path": "/guide/baseline-readiness-and-status-reconciliation/recognize-a-rejected-mixed-source"
+      "chapter": 5,
+      "chapter_title": "Task Card library",
+      "topic": "Purpose and starting state",
+      "path": "/guide/task-card-library/purpose-and-starting-state"
     },
     {
-      "chapter": 8,
-      "chapter_title": "Baseline readiness and status reconciliation",
-      "topic": "Complete a mixed AJL and maintenance catch up",
-      "path": "/guide/baseline-readiness-and-status-reconciliation/complete-a-mixed-ajl-and-maintenance-catch-up"
+      "chapter": 5,
+      "chapter_title": "Task Card library",
+      "topic": "Current workflow controls",
+      "path": "/guide/task-card-library/current-workflow-controls"
     },
     {
-      "chapter": 9,
-      "chapter_title": "AJL LMR and MOC review",
-      "topic": "Authoring a controlled AJL template",
-      "path": "/guide/ajl-lmr-and-moc-review/authoring-a-controlled-ajl-template"
+      "chapter": 5,
+      "chapter_title": "Task Card library",
+      "topic": "Import a Boeing package",
+      "path": "/guide/task-card-library/import-a-boeing-package"
     },
     {
-      "chapter": 9,
-      "chapter_title": "AJL LMR and MOC review",
-      "topic": "Ground run recording and acceptance",
-      "path": "/guide/ajl-lmr-and-moc-review/ground-run-recording-and-acceptance"
+      "chapter": 5,
+      "chapter_title": "Task Card library",
+      "topic": "Upload an already separated generic instruction",
+      "path": "/guide/task-card-library/upload-an-already-separated-generic-instruction"
     },
     {
-      "chapter": 9,
-      "chapter_title": "AJL LMR and MOC review",
-      "topic": "When Flight AJL Disabled appears",
-      "path": "/guide/ajl-lmr-and-moc-review/when-flight-ajl-disabled-appears"
+      "chapter": 5,
+      "chapter_title": "Task Card library",
+      "topic": "Reconcile to AMP requirements",
+      "path": "/guide/task-card-library/reconcile-to-amp-requirements"
     },
     {
-      "chapter": 9,
-      "chapter_title": "AJL LMR and MOC review",
-      "topic": "Inspect counter profile coverage and authority",
-      "path": "/guide/ajl-lmr-and-moc-review/inspect-counter-profile-coverage-and-authority"
+      "chapter": 5,
+      "chapter_title": "Task Card library",
+      "topic": "Controlled changes and handoff",
+      "path": "/guide/task-card-library/controlled-changes-and-handoff"
     },
     {
-      "chapter": 9,
-      "chapter_title": "AJL LMR and MOC review",
-      "topic": "Prepare and activate an organization counter profile",
-      "path": "/guide/ajl-lmr-and-moc-review/prepare-and-activate-an-organization-counter-profile"
+      "chapter": 5,
+      "chapter_title": "Task Card library",
+      "topic": "Register an EO instruction after checking its aircraft scope",
+      "path": "/guide/task-card-library/register-an-eo-instruction-after-checking-its-aircraft-scope"
     },
     {
-      "chapter": 9,
-      "chapter_title": "AJL LMR and MOC review",
-      "topic": "Configure task bound operational checks",
-      "path": "/guide/ajl-lmr-and-moc-review/configure-task-bound-operational-checks"
+      "chapter": 5,
+      "chapter_title": "Task Card library",
+      "topic": "B737 exercise and evidence",
+      "path": "/guide/task-card-library/b737-exercise-and-evidence"
+    },
+    {
+      "chapter": 6,
+      "chapter_title": "Task resource requirements",
+      "topic": "Prepare the matrix",
+      "path": "/guide/task-resource-requirements/prepare-the-matrix"
+    },
+    {
+      "chapter": 6,
+      "chapter_title": "Task resource requirements",
+      "topic": "Import and reconcile",
+      "path": "/guide/task-resource-requirements/import-and-reconcile"
+    },
+    {
+      "chapter": 6,
+      "chapter_title": "Task resource requirements",
+      "topic": "Resolve an ambiguous instruction before relying on it",
+      "path": "/guide/task-resource-requirements/resolve-an-ambiguous-instruction-before-relying-on-it"
+    },
+    {
+      "chapter": 6,
+      "chapter_title": "Task resource requirements",
+      "topic": "Review retained resource bindings after an exact PDF selection",
+      "path": "/guide/task-resource-requirements/review-retained-resource-bindings-after-an-exact-pdf-selecti"
+    },
+    {
+      "chapter": 6,
+      "chapter_title": "Task resource requirements",
+      "topic": "Handle an invalid resource row",
+      "path": "/guide/task-resource-requirements/handle-an-invalid-resource-row"
+    },
+    {
+      "chapter": 6,
+      "chapter_title": "Task resource requirements",
+      "topic": "Review a partially accepted source",
+      "path": "/guide/task-resource-requirements/review-a-partially-accepted-source"
+    },
+    {
+      "chapter": 6,
+      "chapter_title": "Task resource requirements",
+      "topic": "Import only the reviewed correction",
+      "path": "/guide/task-resource-requirements/import-only-the-reviewed-correction"
+    },
+    {
+      "chapter": 6,
+      "chapter_title": "Task resource requirements",
+      "topic": "Declare reviewed no resource coverage",
+      "path": "/guide/task-resource-requirements/declare-reviewed-no-resource-coverage"
+    },
+    {
+      "chapter": 6,
+      "chapter_title": "Task resource requirements",
+      "topic": "Connect requirements to stock",
+      "path": "/guide/task-resource-requirements/connect-requirements-to-stock"
+    },
+    {
+      "chapter": 6,
+      "chapter_title": "Task resource requirements",
+      "topic": "Verify downstream demand",
+      "path": "/guide/task-resource-requirements/verify-downstream-demand"
+    },
+    {
+      "chapter": 6,
+      "chapter_title": "Task resource requirements",
+      "topic": "Recheck a newly active revision and issued work",
+      "path": "/guide/task-resource-requirements/recheck-a-newly-active-revision-and-issued-work"
+    },
+    {
+      "chapter": 6,
+      "chapter_title": "Task resource requirements",
+      "topic": "Verify correct and hand off",
+      "path": "/guide/task-resource-requirements/verify-correct-and-hand-off"
+    },
+    {
+      "chapter": 6,
+      "chapter_title": "Task resource requirements",
+      "topic": "B737 exercise and expected outcomes",
+      "path": "/guide/task-resource-requirements/b737-exercise-and-expected-outcomes"
     },
     {
       "chapter": 9,
@@ -670,6 +532,12 @@
     {
       "chapter": 9,
       "chapter_title": "AJL LMR and MOC review",
+      "topic": "Save additional source findings",
+      "path": "/guide/ajl-lmr-and-moc-review/save-additional-source-findings"
+    },
+    {
+      "chapter": 9,
+      "chapter_title": "AJL LMR and MOC review",
       "topic": "Submit and accept",
       "path": "/guide/ajl-lmr-and-moc-review/submit-and-accept"
     },
@@ -688,8 +556,20 @@
     {
       "chapter": 9,
       "chapter_title": "AJL LMR and MOC review",
+      "topic": "Recover processing without repeating acceptance",
+      "path": "/guide/ajl-lmr-and-moc-review/recover-processing-without-repeating-acceptance"
+    },
+    {
+      "chapter": 9,
+      "chapter_title": "AJL LMR and MOC review",
       "topic": "Reopen an accepted workspace",
       "path": "/guide/ajl-lmr-and-moc-review/reopen-an-accepted-workspace"
+    },
+    {
+      "chapter": 9,
+      "chapter_title": "AJL LMR and MOC review",
+      "topic": "Verify the result and hand off",
+      "path": "/guide/ajl-lmr-and-moc-review/verify-the-result-and-hand-off"
     },
     {
       "chapter": 9,
@@ -706,24 +586,6 @@
     {
       "chapter": 9,
       "chapter_title": "AJL LMR and MOC review",
-      "topic": "Capture a maintenance only source and its UTC times",
-      "path": "/guide/ajl-lmr-and-moc-review/capture-a-maintenance-only-source-and-its-utc-times"
-    },
-    {
-      "chapter": 9,
-      "chapter_title": "AJL LMR and MOC review",
-      "topic": "Save additional source findings",
-      "path": "/guide/ajl-lmr-and-moc-review/save-additional-source-findings"
-    },
-    {
-      "chapter": 9,
-      "chapter_title": "AJL LMR and MOC review",
-      "topic": "Recover processing without repeating acceptance",
-      "path": "/guide/ajl-lmr-and-moc-review/recover-processing-without-repeating-acceptance"
-    },
-    {
-      "chapter": 9,
-      "chapter_title": "AJL LMR and MOC review",
       "topic": "Correct an omitted finding after maintenance acceptance",
       "path": "/guide/ajl-lmr-and-moc-review/correct-an-omitted-finding-after-maintenance-acceptance"
     },
@@ -736,8 +598,44 @@
     {
       "chapter": 9,
       "chapter_title": "AJL LMR and MOC review",
-      "topic": "Verify the result and hand off",
-      "path": "/guide/ajl-lmr-and-moc-review/verify-the-result-and-hand-off"
+      "topic": "When Flight AJL Disabled appears",
+      "path": "/guide/ajl-lmr-and-moc-review/when-flight-ajl-disabled-appears"
+    },
+    {
+      "chapter": 9,
+      "chapter_title": "AJL LMR and MOC review",
+      "topic": "Inspect counter profile coverage and authority",
+      "path": "/guide/ajl-lmr-and-moc-review/inspect-counter-profile-coverage-and-authority"
+    },
+    {
+      "chapter": 9,
+      "chapter_title": "AJL LMR and MOC review",
+      "topic": "Prepare and activate an organization counter profile",
+      "path": "/guide/ajl-lmr-and-moc-review/prepare-and-activate-an-organization-counter-profile"
+    },
+    {
+      "chapter": 9,
+      "chapter_title": "AJL LMR and MOC review",
+      "topic": "Authoring a controlled AJL template",
+      "path": "/guide/ajl-lmr-and-moc-review/authoring-a-controlled-ajl-template"
+    },
+    {
+      "chapter": 9,
+      "chapter_title": "AJL LMR and MOC review",
+      "topic": "Configure task bound operational checks",
+      "path": "/guide/ajl-lmr-and-moc-review/configure-task-bound-operational-checks"
+    },
+    {
+      "chapter": 9,
+      "chapter_title": "AJL LMR and MOC review",
+      "topic": "Ground run recording and acceptance",
+      "path": "/guide/ajl-lmr-and-moc-review/ground-run-recording-and-acceptance"
+    },
+    {
+      "chapter": 9,
+      "chapter_title": "AJL LMR and MOC review",
+      "topic": "Capture a maintenance only source and its UTC times",
+      "path": "/guide/ajl-lmr-and-moc-review/capture-a-maintenance-only-source-and-its-utc-times"
     },
     {
       "chapter": 9,
@@ -748,26 +646,20 @@
     {
       "chapter": 10,
       "chapter_title": "Read LDND and Forecast",
-      "topic": "Reading LDND and Forecast by counter subject",
-      "path": "/guide/read-ldnd-and-forecast/reading-ldnd-and-forecast-by-counter-subject"
-    },
-    {
-      "chapter": 10,
-      "chapter_title": "Read LDND and Forecast",
       "topic": "Review the aircraft",
       "path": "/guide/read-ldnd-and-forecast/review-the-aircraft"
     },
     {
       "chapter": 10,
       "chapter_title": "Read LDND and Forecast",
-      "topic": "Review Forecast",
-      "path": "/guide/read-ldnd-and-forecast/review-forecast"
+      "topic": "Reading LDND and Forecast by counter subject",
+      "path": "/guide/read-ldnd-and-forecast/reading-ldnd-and-forecast-by-counter-subject"
     },
     {
       "chapter": 10,
       "chapter_title": "Read LDND and Forecast",
-      "topic": "Handle an unexpected result",
-      "path": "/guide/read-ldnd-and-forecast/handle-an-unexpected-result"
+      "topic": "Review Forecast",
+      "path": "/guide/read-ldnd-and-forecast/review-forecast"
     },
     {
       "chapter": 10,
@@ -784,6 +676,12 @@
     {
       "chapter": 10,
       "chapter_title": "Read LDND and Forecast",
+      "topic": "Handle an unexpected result",
+      "path": "/guide/read-ldnd-and-forecast/handle-an-unexpected-result"
+    },
+    {
+      "chapter": 10,
+      "chapter_title": "Read LDND and Forecast",
       "topic": "Verify and hand off to Planning",
       "path": "/guide/read-ldnd-and-forecast/verify-and-hand-off-to-planning"
     },
@@ -796,26 +694,32 @@
     {
       "chapter": 11,
       "chapter_title": "Plan a Work Package",
-      "topic": "Current workflow controls",
-      "path": "/guide/plan-a-work-package/current-workflow-controls"
-    },
-    {
-      "chapter": 11,
-      "chapter_title": "Plan a Work Package",
       "topic": "Select the work and route",
       "path": "/guide/plan-a-work-package/select-the-work-and-route"
     },
     {
       "chapter": 11,
       "chapter_title": "Plan a Work Package",
-      "topic": "Read labour totals correctly",
-      "path": "/guide/plan-a-work-package/read-labour-totals-correctly"
+      "topic": "Current workflow controls",
+      "path": "/guide/plan-a-work-package/current-workflow-controls"
     },
     {
       "chapter": 11,
       "chapter_title": "Plan a Work Package",
       "topic": "Create the draft",
       "path": "/guide/plan-a-work-package/create-the-draft"
+    },
+    {
+      "chapter": 11,
+      "chapter_title": "Plan a Work Package",
+      "topic": "Review controlled instruction and resource coverage",
+      "path": "/guide/plan-a-work-package/review-controlled-instruction-and-resource-coverage"
+    },
+    {
+      "chapter": 11,
+      "chapter_title": "Plan a Work Package",
+      "topic": "Read labour totals correctly",
+      "path": "/guide/plan-a-work-package/read-labour-totals-correctly"
     },
     {
       "chapter": 11,
@@ -832,8 +736,8 @@
     {
       "chapter": 11,
       "chapter_title": "Plan a Work Package",
-      "topic": "Separate the MRO exercise",
-      "path": "/guide/plan-a-work-package/separate-the-mro-exercise"
+      "topic": "Receive a package returned by PPC",
+      "path": "/guide/plan-a-work-package/receive-a-package-returned-by-ppc"
     },
     {
       "chapter": 11,
@@ -844,14 +748,14 @@
     {
       "chapter": 11,
       "chapter_title": "Plan a Work Package",
-      "topic": "Select opportunity work without changing due state",
-      "path": "/guide/plan-a-work-package/select-opportunity-work-without-changing-due-state"
+      "topic": "Verify the saved result and hand off",
+      "path": "/guide/plan-a-work-package/verify-the-saved-result-and-hand-off"
     },
     {
       "chapter": 11,
       "chapter_title": "Plan a Work Package",
-      "topic": "Receive a package returned by PPC",
-      "path": "/guide/plan-a-work-package/receive-a-package-returned-by-ppc"
+      "topic": "Select opportunity work without changing due state",
+      "path": "/guide/plan-a-work-package/select-opportunity-work-without-changing-due-state"
     },
     {
       "chapter": 11,
@@ -862,26 +766,38 @@
     {
       "chapter": 11,
       "chapter_title": "Plan a Work Package",
-      "topic": "Plan a controlled Stayover or Weekly occurrence",
-      "path": "/guide/plan-a-work-package/plan-a-controlled-stayover-or-weekly-occurrence"
-    },
-    {
-      "chapter": 11,
-      "chapter_title": "Plan a Work Package",
-      "topic": "Include exact component or converted DDL work",
-      "path": "/guide/plan-a-work-package/include-exact-component-or-converted-ddl-work"
-    },
-    {
-      "chapter": 11,
-      "chapter_title": "Plan a Work Package",
       "topic": "Activate a reviewed OOP task",
       "path": "/guide/plan-a-work-package/activate-a-reviewed-oop-task"
     },
     {
       "chapter": 11,
       "chapter_title": "Plan a Work Package",
+      "topic": "Accept the separate OOP occurrence",
+      "path": "/guide/plan-a-work-package/accept-the-separate-oop-occurrence"
+    },
+    {
+      "chapter": 11,
+      "chapter_title": "Plan a Work Package",
       "topic": "Reserve release and cancel an unperformed OOP activation",
       "path": "/guide/plan-a-work-package/reserve-release-and-cancel-an-unperformed-oop-activation"
+    },
+    {
+      "chapter": 11,
+      "chapter_title": "Plan a Work Package",
+      "topic": "Plan a controlled Stayover or Weekly occurrence",
+      "path": "/guide/plan-a-work-package/plan-a-controlled-stayover-or-weekly-occurrence"
+    },
+    {
+      "chapter": 11,
+      "chapter_title": "Plan a Work Package",
+      "topic": "Complete the Weekly MOC handover",
+      "path": "/guide/plan-a-work-package/complete-the-weekly-moc-handover"
+    },
+    {
+      "chapter": 11,
+      "chapter_title": "Plan a Work Package",
+      "topic": "Include exact component or converted DDL work",
+      "path": "/guide/plan-a-work-package/include-exact-component-or-converted-ddl-work"
     },
     {
       "chapter": 11,
@@ -898,26 +814,8 @@
     {
       "chapter": 11,
       "chapter_title": "Plan a Work Package",
-      "topic": "Review controlled instruction and resource coverage",
-      "path": "/guide/plan-a-work-package/review-controlled-instruction-and-resource-coverage"
-    },
-    {
-      "chapter": 11,
-      "chapter_title": "Plan a Work Package",
-      "topic": "Complete the Weekly MOC handover",
-      "path": "/guide/plan-a-work-package/complete-the-weekly-moc-handover"
-    },
-    {
-      "chapter": 11,
-      "chapter_title": "Plan a Work Package",
-      "topic": "Accept the separate OOP occurrence",
-      "path": "/guide/plan-a-work-package/accept-the-separate-oop-occurrence"
-    },
-    {
-      "chapter": 11,
-      "chapter_title": "Plan a Work Package",
-      "topic": "Verify the saved result and hand off",
-      "path": "/guide/plan-a-work-package/verify-the-saved-result-and-hand-off"
+      "topic": "Separate the MRO exercise",
+      "path": "/guide/plan-a-work-package/separate-the-mro-exercise"
     },
     {
       "chapter": 11,
@@ -934,8 +832,8 @@
     {
       "chapter": 12,
       "chapter_title": "PPC intake readiness and release",
-      "topic": "Establish Internal Line start readiness",
-      "path": "/guide/ppc-intake-readiness-and-release/establish-internal-line-start-readiness"
+      "topic": "Review requests stock and labour separately",
+      "path": "/guide/ppc-intake-readiness-and-release/review-requests-stock-and-labour-separately"
     },
     {
       "chapter": 12,
@@ -946,14 +844,14 @@
     {
       "chapter": 12,
       "chapter_title": "PPC intake readiness and release",
-      "topic": "Keep the MRO route distinct",
-      "path": "/guide/ppc-intake-readiness-and-release/keep-the-mro-route-distinct"
+      "topic": "Establish Internal Line start readiness",
+      "path": "/guide/ppc-intake-readiness-and-release/establish-internal-line-start-readiness"
     },
     {
       "chapter": 12,
       "chapter_title": "PPC intake readiness and release",
-      "topic": "Production verification and Records handoff",
-      "path": "/guide/ppc-intake-readiness-and-release/production-verification-and-records-handoff"
+      "topic": "Keep the MRO route distinct",
+      "path": "/guide/ppc-intake-readiness-and-release/keep-the-mro-route-distinct"
     },
     {
       "chapter": 12,
@@ -964,8 +862,8 @@
     {
       "chapter": 12,
       "chapter_title": "PPC intake readiness and release",
-      "topic": "Review requests stock and labour separately",
-      "path": "/guide/ppc-intake-readiness-and-release/review-requests-stock-and-labour-separately"
+      "topic": "Production verification and Records handoff",
+      "path": "/guide/ppc-intake-readiness-and-release/production-verification-and-records-handoff"
     },
     {
       "chapter": 12,
@@ -982,14 +880,20 @@
     {
       "chapter": 13,
       "chapter_title": "Internal Line execution",
+      "topic": "Before starting",
+      "path": "/guide/internal-line-execution/before-starting"
+    },
+    {
+      "chapter": 13,
+      "chapter_title": "Internal Line execution",
       "topic": "Current workflow controls",
       "path": "/guide/internal-line-execution/current-workflow-controls"
     },
     {
       "chapter": 13,
       "chapter_title": "Internal Line execution",
-      "topic": "Before starting",
-      "path": "/guide/internal-line-execution/before-starting"
+      "topic": "Read the exact instruction from a Task Order reference",
+      "path": "/guide/internal-line-execution/read-the-exact-instruction-from-a-task-order-reference"
     },
     {
       "chapter": 13,
@@ -1006,20 +910,14 @@
     {
       "chapter": 13,
       "chapter_title": "Internal Line execution",
-      "topic": "Hand off production",
-      "path": "/guide/internal-line-execution/hand-off-production"
-    },
-    {
-      "chapter": 13,
-      "chapter_title": "Internal Line execution",
-      "topic": "Read the exact instruction from a Task Order reference",
-      "path": "/guide/internal-line-execution/read-the-exact-instruction-from-a-task-order-reference"
-    },
-    {
-      "chapter": 13,
-      "chapter_title": "Internal Line execution",
       "topic": "Required evidence and a separately corrected reference",
       "path": "/guide/internal-line-execution/required-evidence-and-a-separately-corrected-reference"
+    },
+    {
+      "chapter": 13,
+      "chapter_title": "Internal Line execution",
+      "topic": "Hand off production",
+      "path": "/guide/internal-line-execution/hand-off-production"
     },
     {
       "chapter": 13,
@@ -1032,12 +930,6 @@
       "chapter_title": "Internal Line execution",
       "topic": "B737 exercise and expected outcome",
       "path": "/guide/internal-line-execution/b737-exercise-and-expected-outcome"
-    },
-    {
-      "chapter": 14,
-      "chapter_title": "External MRO handover and return",
-      "topic": "Superseding an MRO DFP mapping",
-      "path": "/guide/external-mro-handover-and-return/superseding-an-mro-dfp-mapping"
     },
     {
       "chapter": 14,
@@ -1078,20 +970,26 @@
     {
       "chapter": 14,
       "chapter_title": "External MRO handover and return",
+      "topic": "Superseding an MRO DFP mapping",
+      "path": "/guide/external-mro-handover-and-return/superseding-an-mro-dfp-mapping"
+    },
+    {
+      "chapter": 14,
+      "chapter_title": "External MRO handover and return",
       "topic": "Records rejection correction and acceptance",
       "path": "/guide/external-mro-handover-and-return/records-rejection-correction-and-acceptance"
     },
     {
       "chapter": 14,
       "chapter_title": "External MRO handover and return",
-      "topic": "Verify downstream results",
-      "path": "/guide/external-mro-handover-and-return/verify-downstream-results"
+      "topic": "Reopen a retained pack without repeating handover",
+      "path": "/guide/external-mro-handover-and-return/reopen-a-retained-pack-without-repeating-handover"
     },
     {
       "chapter": 14,
       "chapter_title": "External MRO handover and return",
-      "topic": "Reopen a retained pack without repeating handover",
-      "path": "/guide/external-mro-handover-and-return/reopen-a-retained-pack-without-repeating-handover"
+      "topic": "Verify downstream results",
+      "path": "/guide/external-mro-handover-and-return/verify-downstream-results"
     },
     {
       "chapter": 14,
@@ -1202,282 +1100,6 @@
       "path": "/guide/verify-post-close-results/b737-exercise-and-expected-outcomes"
     },
     {
-      "chapter": 17,
-      "chapter_title": "New publications and Engineering Orders",
-      "topic": "Intake and evaluate a publication",
-      "path": "/guide/new-publications-and-engineering-orders/intake-and-evaluate-a-publication"
-    },
-    {
-      "chapter": 17,
-      "chapter_title": "New publications and Engineering Orders",
-      "topic": "Create and execute an EO",
-      "path": "/guide/new-publications-and-engineering-orders/create-and-execute-an-eo"
-    },
-    {
-      "chapter": 17,
-      "chapter_title": "New publications and Engineering Orders",
-      "topic": "Historical accomplishment",
-      "path": "/guide/new-publications-and-engineering-orders/historical-accomplishment"
-    },
-    {
-      "chapter": 17,
-      "chapter_title": "New publications and Engineering Orders",
-      "topic": "B737 EO preparation and reviewer handoff",
-      "path": "/guide/new-publications-and-engineering-orders/b737-eo-preparation-and-reviewer-handoff"
-    },
-    {
-      "chapter": 17,
-      "chapter_title": "New publications and Engineering Orders",
-      "topic": "Verify the saved decision after an unexpected response",
-      "path": "/guide/new-publications-and-engineering-orders/verify-the-saved-decision-after-an-unexpected-response"
-    },
-    {
-      "chapter": 17,
-      "chapter_title": "New publications and Engineering Orders",
-      "topic": "Create an EO from another approved engineering source",
-      "path": "/guide/new-publications-and-engineering-orders/create-an-eo-from-another-approved-engineering-source"
-    },
-    {
-      "chapter": 17,
-      "chapter_title": "New publications and Engineering Orders",
-      "topic": "Reopen a registered EO instruction",
-      "path": "/guide/new-publications-and-engineering-orders/reopen-a-registered-eo-instruction"
-    },
-    {
-      "chapter": 17,
-      "chapter_title": "New publications and Engineering Orders",
-      "topic": "Check the planning instruction handoff",
-      "path": "/guide/new-publications-and-engineering-orders/check-the-planning-instruction-handoff"
-    },
-    {
-      "chapter": 17,
-      "chapter_title": "New publications and Engineering Orders",
-      "topic": "Record and verify a manual applicability decision",
-      "path": "/guide/new-publications-and-engineering-orders/record-and-verify-a-manual-applicability-decision"
-    },
-    {
-      "chapter": 17,
-      "chapter_title": "New publications and Engineering Orders",
-      "topic": "Keep two publication parts separate",
-      "path": "/guide/new-publications-and-engineering-orders/keep-two-publication-parts-separate"
-    },
-    {
-      "chapter": 17,
-      "chapter_title": "New publications and Engineering Orders",
-      "topic": "Continue an approved PE through its exact action",
-      "path": "/guide/new-publications-and-engineering-orders/continue-an-approved-pe-through-its-exact-action"
-    },
-    {
-      "chapter": 17,
-      "chapter_title": "New publications and Engineering Orders",
-      "topic": "Obtain the EO s separate approval",
-      "path": "/guide/new-publications-and-engineering-orders/obtain-the-eo-s-separate-approval"
-    },
-    {
-      "chapter": 17,
-      "chapter_title": "New publications and Engineering Orders",
-      "topic": "Record a sourced EO labour allowance",
-      "path": "/guide/new-publications-and-engineering-orders/record-a-sourced-eo-labour-allowance"
-    },
-    {
-      "chapter": 17,
-      "chapter_title": "New publications and Engineering Orders",
-      "topic": "Governed requirement evidence and independent projection",
-      "path": "/guide/new-publications-and-engineering-orders/governed-requirement-evidence-and-independent-projection"
-    },
-    {
-      "chapter": 18,
-      "chapter_title": "Physical components life and documents",
-      "topic": "Physical serial and fitted component history",
-      "path": "/guide/physical-components-life-and-documents/physical-serial-and-fitted-component-history"
-    },
-    {
-      "chapter": 18,
-      "chapter_title": "Physical components life and documents",
-      "topic": "Plan exact on condition unit work",
-      "path": "/guide/physical-components-life-and-documents/plan-exact-on-condition-unit-work"
-    },
-    {
-      "chapter": 18,
-      "chapter_title": "Physical components life and documents",
-      "topic": "Inspect the installed unit",
-      "path": "/guide/physical-components-life-and-documents/inspect-the-installed-unit"
-    },
-    {
-      "chapter": 18,
-      "chapter_title": "Physical components life and documents",
-      "topic": "Maintain document custody",
-      "path": "/guide/physical-components-life-and-documents/maintain-document-custody"
-    },
-    {
-      "chapter": 18,
-      "chapter_title": "Physical components life and documents",
-      "topic": "Revise and withdraw a supporting document series",
-      "path": "/guide/physical-components-life-and-documents/revise-and-withdraw-a-supporting-document-series"
-    },
-    {
-      "chapter": 18,
-      "chapter_title": "Physical components life and documents",
-      "topic": "Return the same on condition unit to its original mount",
-      "path": "/guide/physical-components-life-and-documents/return-the-same-on-condition-unit-to-its-original-mount"
-    },
-    {
-      "chapter": 18,
-      "chapter_title": "Physical components life and documents",
-      "topic": "Prepare incoming LLP evidence before physical acceptance",
-      "path": "/guide/physical-components-life-and-documents/prepare-incoming-llp-evidence-before-physical-acceptance"
-    },
-    {
-      "chapter": 18,
-      "chapter_title": "Physical components life and documents",
-      "topic": "Review a CFG certificate against an exact document version",
-      "path": "/guide/physical-components-life-and-documents/review-a-cfg-certificate-against-an-exact-document-version"
-    },
-    {
-      "chapter": 18,
-      "chapter_title": "Physical components life and documents",
-      "topic": "Independent custody and certificate review",
-      "path": "/guide/physical-components-life-and-documents/independent-custody-and-certificate-review"
-    },
-    {
-      "chapter": 18,
-      "chapter_title": "Physical components life and documents",
-      "topic": "Record an accepted physical unit removal",
-      "path": "/guide/physical-components-life-and-documents/record-an-accepted-physical-unit-removal"
-    },
-    {
-      "chapter": 18,
-      "chapter_title": "Physical components life and documents",
-      "topic": "Review removal and installation prerequisites",
-      "path": "/guide/physical-components-life-and-documents/review-removal-and-installation-prerequisites"
-    },
-    {
-      "chapter": 18,
-      "chapter_title": "Physical components life and documents",
-      "topic": "Reconcile the result and next owner",
-      "path": "/guide/physical-components-life-and-documents/reconcile-the-result-and-next-owner"
-    },
-    {
-      "chapter": 18,
-      "chapter_title": "Physical components life and documents",
-      "topic": "B737 practice and answer checks",
-      "path": "/guide/physical-components-life-and-documents/b737-practice-and-answer-checks"
-    },
-    {
-      "chapter": 19,
-      "chapter_title": "Operational defects DDL and maintenance NRCs",
-      "topic": "Choose the owning workflow",
-      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/choose-the-owning-workflow"
-    },
-    {
-      "chapter": 19,
-      "chapter_title": "Operational defects DDL and maintenance NRCs",
-      "topic": "Verify the source before opening a new finding",
-      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/verify-the-source-before-opening-a-new-finding"
-    },
-    {
-      "chapter": 19,
-      "chapter_title": "Operational defects DDL and maintenance NRCs",
-      "topic": "Raise a source blocking maintenance NRC",
-      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/raise-a-source-blocking-maintenance-nrc"
-    },
-    {
-      "chapter": 19,
-      "chapter_title": "Operational defects DDL and maintenance NRCs",
-      "topic": "Complete the child resolve the finding then complete the source",
-      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/complete-the-child-resolve-the-finding-then-complete-the-sou"
-    },
-    {
-      "chapter": 19,
-      "chapter_title": "Operational defects DDL and maintenance NRCs",
-      "topic": "Review an operational DDL decision",
-      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/review-an-operational-ddl-decision"
-    },
-    {
-      "chapter": 19,
-      "chapter_title": "Operational defects DDL and maintenance NRCs",
-      "topic": "Confirm the DDL rectification context",
-      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/confirm-the-ddl-rectification-context"
-    },
-    {
-      "chapter": 19,
-      "chapter_title": "Operational defects DDL and maintenance NRCs",
-      "topic": "Prepare controlled rectification work",
-      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/prepare-controlled-rectification-work"
-    },
-    {
-      "chapter": 19,
-      "chapter_title": "Operational defects DDL and maintenance NRCs",
-      "topic": "Close the DDL against accepted matching work",
-      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/close-the-ddl-against-accepted-matching-work"
-    },
-    {
-      "chapter": 19,
-      "chapter_title": "Operational defects DDL and maintenance NRCs",
-      "topic": "Verify the exact rectification behind a closed DDL",
-      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/verify-the-exact-rectification-behind-a-closed-ddl"
-    },
-    {
-      "chapter": 19,
-      "chapter_title": "Operational defects DDL and maintenance NRCs",
-      "topic": "Correct a refusal and hand off",
-      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/correct-a-refusal-and-hand-off"
-    },
-    {
-      "chapter": 19,
-      "chapter_title": "Operational defects DDL and maintenance NRCs",
-      "topic": "B737 exercise and expected outcomes",
-      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/b737-exercise-and-expected-outcomes"
-    },
-    {
-      "chapter": 20,
-      "chapter_title": "Structural damage and repair follow up",
-      "topic": "Current workflow controls",
-      "path": "/guide/structural-damage-and-repair-follow-up/current-workflow-controls"
-    },
-    {
-      "chapter": 20,
-      "chapter_title": "Structural damage and repair follow up",
-      "topic": "Create an Engineering case from a Line finding",
-      "path": "/guide/structural-damage-and-repair-follow-up/create-an-engineering-case-from-a-line-finding"
-    },
-    {
-      "chapter": 20,
-      "chapter_title": "Structural damage and repair follow up",
-      "topic": "Review imported structural history",
-      "path": "/guide/structural-damage-and-repair-follow-up/review-imported-structural-history"
-    },
-    {
-      "chapter": 20,
-      "chapter_title": "Structural damage and repair follow up",
-      "topic": "Inspect and assess",
-      "path": "/guide/structural-damage-and-repair-follow-up/inspect-and-assess"
-    },
-    {
-      "chapter": 20,
-      "chapter_title": "Structural damage and repair follow up",
-      "topic": "Control instructions and closure",
-      "path": "/guide/structural-damage-and-repair-follow-up/control-instructions-and-closure"
-    },
-    {
-      "chapter": 20,
-      "chapter_title": "Structural damage and repair follow up",
-      "topic": "Reconcile an original source with its completed same condition follow up",
-      "path": "/guide/structural-damage-and-repair-follow-up/reconcile-an-original-source-with-its-completed-same-conditi"
-    },
-    {
-      "chapter": 20,
-      "chapter_title": "Structural damage and repair follow up",
-      "topic": "A closure rejection preserves the outstanding case",
-      "path": "/guide/structural-damage-and-repair-follow-up/a-closure-rejection-preserves-the-outstanding-case"
-    },
-    {
-      "chapter": 20,
-      "chapter_title": "Structural damage and repair follow up",
-      "topic": "B737 practice and answer checks",
-      "path": "/guide/structural-damage-and-repair-follow-up/b737-practice-and-answer-checks"
-    },
-    {
       "chapter": 21,
       "chapter_title": "Inventory materials and tools",
       "topic": "Locations business settings and unresolved stock",
@@ -1494,6 +1116,12 @@
       "chapter_title": "Inventory materials and tools",
       "topic": "Inspect stock and attach documents",
       "path": "/guide/inventory-materials-and-tools/inspect-stock-and-attach-documents"
+    },
+    {
+      "chapter": 21,
+      "chapter_title": "Inventory materials and tools",
+      "topic": "Choose eligible lots and exact units",
+      "path": "/guide/inventory-materials-and-tools/choose-eligible-lots-and-exact-units"
     },
     {
       "chapter": 21,
@@ -1546,12 +1174,6 @@
     {
       "chapter": 21,
       "chapter_title": "Inventory materials and tools",
-      "topic": "Choose eligible lots and exact units",
-      "path": "/guide/inventory-materials-and-tools/choose-eligible-lots-and-exact-units"
-    },
-    {
-      "chapter": 21,
-      "chapter_title": "Inventory materials and tools",
       "topic": "Verify correct and hand over",
       "path": "/guide/inventory-materials-and-tools/verify-correct-and-hand-over"
     },
@@ -1560,6 +1182,384 @@
       "chapter_title": "Inventory materials and tools",
       "topic": "B737 practice and answer checks",
       "path": "/guide/inventory-materials-and-tools/b737-practice-and-answer-checks"
+    },
+    {
+      "chapter": 1,
+      "chapter_title": "Administration and access",
+      "topic": "Purpose and responsibilities",
+      "path": "/guide/administration-and-access/purpose-and-responsibilities"
+    },
+    {
+      "chapter": 1,
+      "chapter_title": "Administration and access",
+      "topic": "Create a user",
+      "path": "/guide/administration-and-access/create-a-user"
+    },
+    {
+      "chapter": 1,
+      "chapter_title": "Administration and access",
+      "topic": "Assign or change a role",
+      "path": "/guide/administration-and-access/assign-or-change-a-role"
+    },
+    {
+      "chapter": 1,
+      "chapter_title": "Administration and access",
+      "topic": "Assign a role and replace aircraft scope",
+      "path": "/guide/administration-and-access/assign-a-role-and-replace-aircraft-scope"
+    },
+    {
+      "chapter": 1,
+      "chapter_title": "Administration and access",
+      "topic": "Manage account lifecycle",
+      "path": "/guide/administration-and-access/manage-account-lifecycle"
+    },
+    {
+      "chapter": 1,
+      "chapter_title": "Administration and access",
+      "topic": "Unlock an account",
+      "path": "/guide/administration-and-access/unlock-an-account"
+    },
+    {
+      "chapter": 1,
+      "chapter_title": "Administration and access",
+      "topic": "Permanently deactivate an account",
+      "path": "/guide/administration-and-access/permanently-deactivate-an-account"
+    },
+    {
+      "chapter": 1,
+      "chapter_title": "Administration and access",
+      "topic": "Errors and handoff",
+      "path": "/guide/administration-and-access/errors-and-handoff"
+    },
+    {
+      "chapter": 1,
+      "chapter_title": "Administration and access",
+      "topic": "First sign in and password recovery",
+      "path": "/guide/administration-and-access/first-sign-in-and-password-recovery"
+    },
+    {
+      "chapter": 1,
+      "chapter_title": "Administration and access",
+      "topic": "Training verification",
+      "path": "/guide/administration-and-access/training-verification"
+    },
+    {
+      "chapter": 24,
+      "chapter_title": "Licensing backup and recovery",
+      "topic": "Before you start",
+      "path": "/guide/licensing-backup-and-recovery/before-you-start"
+    },
+    {
+      "chapter": 24,
+      "chapter_title": "Licensing backup and recovery",
+      "topic": "Inspect or install a licence",
+      "path": "/guide/licensing-backup-and-recovery/inspect-or-install-a-licence"
+    },
+    {
+      "chapter": 24,
+      "chapter_title": "Licensing backup and recovery",
+      "topic": "Selecting and verifying a backup destination",
+      "path": "/guide/licensing-backup-and-recovery/selecting-and-verifying-a-backup-destination"
+    },
+    {
+      "chapter": 24,
+      "chapter_title": "Licensing backup and recovery",
+      "topic": "Capture and verify a backup",
+      "path": "/guide/licensing-backup-and-recovery/capture-and-verify-a-backup"
+    },
+    {
+      "chapter": 24,
+      "chapter_title": "Licensing backup and recovery",
+      "topic": "Understand a compatibility refusal",
+      "path": "/guide/licensing-backup-and-recovery/understand-a-compatibility-refusal"
+    },
+    {
+      "chapter": 24,
+      "chapter_title": "Licensing backup and recovery",
+      "topic": "Request and complete a controlled restore",
+      "path": "/guide/licensing-backup-and-recovery/request-and-complete-a-controlled-restore"
+    },
+    {
+      "chapter": 24,
+      "chapter_title": "Licensing backup and recovery",
+      "topic": "Exercise and evidence",
+      "path": "/guide/licensing-backup-and-recovery/exercise-and-evidence"
+    },
+    {
+      "chapter": 17,
+      "chapter_title": "New publications and Engineering Orders",
+      "topic": "Intake and evaluate a publication",
+      "path": "/guide/new-publications-and-engineering-orders/intake-and-evaluate-a-publication"
+    },
+    {
+      "chapter": 17,
+      "chapter_title": "New publications and Engineering Orders",
+      "topic": "Keep two publication parts separate",
+      "path": "/guide/new-publications-and-engineering-orders/keep-two-publication-parts-separate"
+    },
+    {
+      "chapter": 17,
+      "chapter_title": "New publications and Engineering Orders",
+      "topic": "Record and verify a manual applicability decision",
+      "path": "/guide/new-publications-and-engineering-orders/record-and-verify-a-manual-applicability-decision"
+    },
+    {
+      "chapter": 17,
+      "chapter_title": "New publications and Engineering Orders",
+      "topic": "Verify the saved decision after an unexpected response",
+      "path": "/guide/new-publications-and-engineering-orders/verify-the-saved-decision-after-an-unexpected-response"
+    },
+    {
+      "chapter": 17,
+      "chapter_title": "New publications and Engineering Orders",
+      "topic": "Continue an approved PE through its exact action",
+      "path": "/guide/new-publications-and-engineering-orders/continue-an-approved-pe-through-its-exact-action"
+    },
+    {
+      "chapter": 17,
+      "chapter_title": "New publications and Engineering Orders",
+      "topic": "Create and execute an EO",
+      "path": "/guide/new-publications-and-engineering-orders/create-and-execute-an-eo"
+    },
+    {
+      "chapter": 17,
+      "chapter_title": "New publications and Engineering Orders",
+      "topic": "Create an EO from another approved engineering source",
+      "path": "/guide/new-publications-and-engineering-orders/create-an-eo-from-another-approved-engineering-source"
+    },
+    {
+      "chapter": 17,
+      "chapter_title": "New publications and Engineering Orders",
+      "topic": "Obtain the EO s separate approval",
+      "path": "/guide/new-publications-and-engineering-orders/obtain-the-eo-s-separate-approval"
+    },
+    {
+      "chapter": 17,
+      "chapter_title": "New publications and Engineering Orders",
+      "topic": "Record a sourced EO labour allowance",
+      "path": "/guide/new-publications-and-engineering-orders/record-a-sourced-eo-labour-allowance"
+    },
+    {
+      "chapter": 17,
+      "chapter_title": "New publications and Engineering Orders",
+      "topic": "Reopen a registered EO instruction",
+      "path": "/guide/new-publications-and-engineering-orders/reopen-a-registered-eo-instruction"
+    },
+    {
+      "chapter": 17,
+      "chapter_title": "New publications and Engineering Orders",
+      "topic": "Check the planning instruction handoff",
+      "path": "/guide/new-publications-and-engineering-orders/check-the-planning-instruction-handoff"
+    },
+    {
+      "chapter": 17,
+      "chapter_title": "New publications and Engineering Orders",
+      "topic": "Governed requirement evidence and independent projection",
+      "path": "/guide/new-publications-and-engineering-orders/governed-requirement-evidence-and-independent-projection"
+    },
+    {
+      "chapter": 17,
+      "chapter_title": "New publications and Engineering Orders",
+      "topic": "Historical accomplishment",
+      "path": "/guide/new-publications-and-engineering-orders/historical-accomplishment"
+    },
+    {
+      "chapter": 17,
+      "chapter_title": "New publications and Engineering Orders",
+      "topic": "B737 EO preparation and reviewer handoff",
+      "path": "/guide/new-publications-and-engineering-orders/b737-eo-preparation-and-reviewer-handoff"
+    },
+    {
+      "chapter": 18,
+      "chapter_title": "Physical components life and documents",
+      "topic": "Physical serial and fitted component history",
+      "path": "/guide/physical-components-life-and-documents/physical-serial-and-fitted-component-history"
+    },
+    {
+      "chapter": 18,
+      "chapter_title": "Physical components life and documents",
+      "topic": "Inspect the installed unit",
+      "path": "/guide/physical-components-life-and-documents/inspect-the-installed-unit"
+    },
+    {
+      "chapter": 18,
+      "chapter_title": "Physical components life and documents",
+      "topic": "Plan exact on condition unit work",
+      "path": "/guide/physical-components-life-and-documents/plan-exact-on-condition-unit-work"
+    },
+    {
+      "chapter": 18,
+      "chapter_title": "Physical components life and documents",
+      "topic": "Review removal and installation prerequisites",
+      "path": "/guide/physical-components-life-and-documents/review-removal-and-installation-prerequisites"
+    },
+    {
+      "chapter": 18,
+      "chapter_title": "Physical components life and documents",
+      "topic": "Maintain document custody",
+      "path": "/guide/physical-components-life-and-documents/maintain-document-custody"
+    },
+    {
+      "chapter": 18,
+      "chapter_title": "Physical components life and documents",
+      "topic": "Prepare incoming LLP evidence before physical acceptance",
+      "path": "/guide/physical-components-life-and-documents/prepare-incoming-llp-evidence-before-physical-acceptance"
+    },
+    {
+      "chapter": 18,
+      "chapter_title": "Physical components life and documents",
+      "topic": "Review a CFG certificate against an exact document version",
+      "path": "/guide/physical-components-life-and-documents/review-a-cfg-certificate-against-an-exact-document-version"
+    },
+    {
+      "chapter": 18,
+      "chapter_title": "Physical components life and documents",
+      "topic": "Independent custody and certificate review",
+      "path": "/guide/physical-components-life-and-documents/independent-custody-and-certificate-review"
+    },
+    {
+      "chapter": 18,
+      "chapter_title": "Physical components life and documents",
+      "topic": "Record an accepted physical unit removal",
+      "path": "/guide/physical-components-life-and-documents/record-an-accepted-physical-unit-removal"
+    },
+    {
+      "chapter": 18,
+      "chapter_title": "Physical components life and documents",
+      "topic": "Return the same on condition unit to its original mount",
+      "path": "/guide/physical-components-life-and-documents/return-the-same-on-condition-unit-to-its-original-mount"
+    },
+    {
+      "chapter": 18,
+      "chapter_title": "Physical components life and documents",
+      "topic": "Revise and withdraw a supporting document series",
+      "path": "/guide/physical-components-life-and-documents/revise-and-withdraw-a-supporting-document-series"
+    },
+    {
+      "chapter": 18,
+      "chapter_title": "Physical components life and documents",
+      "topic": "Reconcile the result and next owner",
+      "path": "/guide/physical-components-life-and-documents/reconcile-the-result-and-next-owner"
+    },
+    {
+      "chapter": 18,
+      "chapter_title": "Physical components life and documents",
+      "topic": "B737 practice and answer checks",
+      "path": "/guide/physical-components-life-and-documents/b737-practice-and-answer-checks"
+    },
+    {
+      "chapter": 19,
+      "chapter_title": "Operational defects DDL and maintenance NRCs",
+      "topic": "Choose the owning workflow",
+      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/choose-the-owning-workflow"
+    },
+    {
+      "chapter": 19,
+      "chapter_title": "Operational defects DDL and maintenance NRCs",
+      "topic": "Verify the source before opening a new finding",
+      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/verify-the-source-before-opening-a-new-finding"
+    },
+    {
+      "chapter": 19,
+      "chapter_title": "Operational defects DDL and maintenance NRCs",
+      "topic": "Review an operational DDL decision",
+      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/review-an-operational-ddl-decision"
+    },
+    {
+      "chapter": 19,
+      "chapter_title": "Operational defects DDL and maintenance NRCs",
+      "topic": "Confirm the DDL rectification context",
+      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/confirm-the-ddl-rectification-context"
+    },
+    {
+      "chapter": 19,
+      "chapter_title": "Operational defects DDL and maintenance NRCs",
+      "topic": "Prepare controlled rectification work",
+      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/prepare-controlled-rectification-work"
+    },
+    {
+      "chapter": 19,
+      "chapter_title": "Operational defects DDL and maintenance NRCs",
+      "topic": "Close the DDL against accepted matching work",
+      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/close-the-ddl-against-accepted-matching-work"
+    },
+    {
+      "chapter": 19,
+      "chapter_title": "Operational defects DDL and maintenance NRCs",
+      "topic": "Verify the exact rectification behind a closed DDL",
+      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/verify-the-exact-rectification-behind-a-closed-ddl"
+    },
+    {
+      "chapter": 19,
+      "chapter_title": "Operational defects DDL and maintenance NRCs",
+      "topic": "Raise a source blocking maintenance NRC",
+      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/raise-a-source-blocking-maintenance-nrc"
+    },
+    {
+      "chapter": 19,
+      "chapter_title": "Operational defects DDL and maintenance NRCs",
+      "topic": "Complete the child resolve the finding then complete the source",
+      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/complete-the-child-resolve-the-finding-then-complete-the-sou"
+    },
+    {
+      "chapter": 19,
+      "chapter_title": "Operational defects DDL and maintenance NRCs",
+      "topic": "Correct a refusal and hand off",
+      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/correct-a-refusal-and-hand-off"
+    },
+    {
+      "chapter": 19,
+      "chapter_title": "Operational defects DDL and maintenance NRCs",
+      "topic": "B737 exercise and expected outcomes",
+      "path": "/guide/operational-defects-ddl-and-maintenance-nrcs/b737-exercise-and-expected-outcomes"
+    },
+    {
+      "chapter": 20,
+      "chapter_title": "Structural damage and repair follow up",
+      "topic": "Current workflow controls",
+      "path": "/guide/structural-damage-and-repair-follow-up/current-workflow-controls"
+    },
+    {
+      "chapter": 20,
+      "chapter_title": "Structural damage and repair follow up",
+      "topic": "Review imported structural history",
+      "path": "/guide/structural-damage-and-repair-follow-up/review-imported-structural-history"
+    },
+    {
+      "chapter": 20,
+      "chapter_title": "Structural damage and repair follow up",
+      "topic": "Create an Engineering case from a Line finding",
+      "path": "/guide/structural-damage-and-repair-follow-up/create-an-engineering-case-from-a-line-finding"
+    },
+    {
+      "chapter": 20,
+      "chapter_title": "Structural damage and repair follow up",
+      "topic": "Inspect and assess",
+      "path": "/guide/structural-damage-and-repair-follow-up/inspect-and-assess"
+    },
+    {
+      "chapter": 20,
+      "chapter_title": "Structural damage and repair follow up",
+      "topic": "Control instructions and closure",
+      "path": "/guide/structural-damage-and-repair-follow-up/control-instructions-and-closure"
+    },
+    {
+      "chapter": 20,
+      "chapter_title": "Structural damage and repair follow up",
+      "topic": "Reconcile an original source with its completed same condition follow up",
+      "path": "/guide/structural-damage-and-repair-follow-up/reconcile-an-original-source-with-its-completed-same-conditi"
+    },
+    {
+      "chapter": 20,
+      "chapter_title": "Structural damage and repair follow up",
+      "topic": "A closure rejection preserves the outstanding case",
+      "path": "/guide/structural-damage-and-repair-follow-up/a-closure-rejection-preserves-the-outstanding-case"
+    },
+    {
+      "chapter": 20,
+      "chapter_title": "Structural damage and repair follow up",
+      "topic": "B737 practice and answer checks",
+      "path": "/guide/structural-damage-and-repair-follow-up/b737-practice-and-answer-checks"
     },
     {
       "chapter": 22,
@@ -1606,12 +1606,6 @@
     {
       "chapter": 23,
       "chapter_title": "Reports retained results and evidence binders",
-      "topic": "Reporting serialized usage and storage calendar work",
-      "path": "/guide/reports-retained-results-and-evidence-binders/reporting-serialized-usage-and-storage-calendar-work"
-    },
-    {
-      "chapter": 23,
-      "chapter_title": "Reports retained results and evidence binders",
       "topic": "Build and save a private report",
       "path": "/guide/reports-retained-results-and-evidence-binders/build-and-save-a-private-report"
     },
@@ -1620,6 +1614,12 @@
       "chapter_title": "Reports retained results and evidence binders",
       "topic": "Retain a result and download exports",
       "path": "/guide/reports-retained-results-and-evidence-binders/retain-a-result-and-download-exports"
+    },
+    {
+      "chapter": 23,
+      "chapter_title": "Reports retained results and evidence binders",
+      "topic": "Reporting serialized usage and storage calendar work",
+      "path": "/guide/reports-retained-results-and-evidence-binders/reporting-serialized-usage-and-storage-calendar-work"
     },
     {
       "chapter": 23,
@@ -1640,46 +1640,221 @@
       "path": "/guide/reports-retained-results-and-evidence-binders/exercise-checks"
     },
     {
-      "chapter": 24,
-      "chapter_title": "Licensing backup and recovery",
-      "topic": "Selecting and verifying a backup destination",
-      "path": "/guide/licensing-backup-and-recovery/selecting-and-verifying-a-backup-destination"
+      "chapter": 0,
+      "chapter_title": "AMMS reference and learning paths",
+      "topic": "Edition scope",
+      "path": "/guide/reference/edition-scope"
     },
     {
-      "chapter": 24,
-      "chapter_title": "Licensing backup and recovery",
-      "topic": "Before you start",
-      "path": "/guide/licensing-backup-and-recovery/before-you-start"
+      "chapter": 0,
+      "chapter_title": "AMMS reference and learning paths",
+      "topic": "How to use this guide",
+      "path": "/guide/reference/how-to-use-this-guide"
     },
     {
-      "chapter": 24,
-      "chapter_title": "Licensing backup and recovery",
-      "topic": "Inspect or install a licence",
-      "path": "/guide/licensing-backup-and-recovery/inspect-or-install-a-licence"
+      "chapter": 0,
+      "chapter_title": "AMMS reference and learning paths",
+      "topic": "Recorded training state",
+      "path": "/guide/reference/recorded-training-state"
     },
     {
-      "chapter": 24,
-      "chapter_title": "Licensing backup and recovery",
-      "topic": "Capture and verify a backup",
-      "path": "/guide/licensing-backup-and-recovery/capture-and-verify-a-backup"
+      "chapter": 0,
+      "chapter_title": "AMMS reference and learning paths",
+      "topic": "Learning paths by responsibility",
+      "path": "/guide/reference/learning-paths-by-responsibility"
     },
     {
-      "chapter": 24,
-      "chapter_title": "Licensing backup and recovery",
-      "topic": "Understand a compatibility refusal",
-      "path": "/guide/licensing-backup-and-recovery/understand-a-compatibility-refusal"
+      "chapter": 0,
+      "chapter_title": "AMMS reference and learning paths",
+      "topic": "Shared state and evidence concepts",
+      "path": "/guide/reference/shared-state-and-evidence-concepts"
     },
     {
-      "chapter": 24,
-      "chapter_title": "Licensing backup and recovery",
-      "topic": "Request and complete a controlled restore",
-      "path": "/guide/licensing-backup-and-recovery/request-and-complete-a-controlled-restore"
+      "chapter": 0,
+      "chapter_title": "AMMS reference and learning paths",
+      "topic": "Glossary",
+      "path": "/guide/reference/glossary"
     },
     {
-      "chapter": 24,
-      "chapter_title": "Licensing backup and recovery",
-      "topic": "Exercise and evidence",
-      "path": "/guide/licensing-backup-and-recovery/exercise-and-evidence"
+      "chapter": 0,
+      "chapter_title": "AMMS reference and learning paths",
+      "topic": "Common problems and safe recovery",
+      "path": "/guide/reference/common-problems-and-safe-recovery"
+    }
+  ],
+  "groups": [
+    {
+      "title": "Onboarding",
+      "chapters": [
+        2,
+        3,
+        4,
+        7,
+        8,
+        5,
+        6
+      ]
+    },
+    {
+      "title": "Daily operations and maintenance",
+      "chapters": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21
+      ]
+    },
+    {
+      "title": "Setup and administration",
+      "chapters": [
+        1,
+        24
+      ]
+    },
+    {
+      "title": "Specialist work and reporting",
+      "chapters": [
+        17,
+        18,
+        19,
+        20,
+        22,
+        23
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "role": "Organization administrator",
+      "primary": [
+        1,
+        2
+      ],
+      "handoffs": "Role/scope checks for each functional path; Platform Owner separation in 24"
+    },
+    {
+      "role": "Phase-In and AMP Engineering",
+      "primary": [
+        3,
+        4,
+        7,
+        8
+      ],
+      "handoffs": "Accepted baseline/currentness in 9-10; instruction/resource use in 11-16. When inputs are ready, use the controlled instruction and resource routes in 5-6 and the applicable controlled revisions in 22."
+    },
+    {
+      "role": "Directive Engineering and approvers",
+      "primary": [
+        7,
+        17,
+        22
+      ],
+      "handoffs": "Requirement/evidence acceptance in 15-16; specialist instruction sources in 18-20"
+    },
+    {
+      "role": "Line author and MOC",
+      "primary": [
+        9,
+        10
+      ],
+      "handoffs": "Readiness in 8; planning handoff in 11; operational versus maintenance findings in 13. Use chapter 19 when operational or maintenance findings need their owning workflow."
+    },
+    {
+      "role": "Planner",
+      "primary": [
+        10,
+        11,
+        16,
+        23
+      ],
+      "handoffs": "Controlled source in 4-8; PPC, execution and supply in 12-15,21"
+    },
+    {
+      "role": "Production Control",
+      "primary": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21
+      ],
+      "handoffs": "Current eligibility in 10; Engineering finding routes in 18-20. Choose chapter 13 or 14 according to the saved execution route."
+    },
+    {
+      "role": "Line execution",
+      "primary": [
+        12,
+        13,
+        19
+      ],
+      "handoffs": "Actual Task Cards/resources in 5-6; SCM custody in 21; Records acceptance in 15-16"
+    },
+    {
+      "role": "MRO coordinator and returned-work recorder",
+      "primary": [
+        12,
+        14,
+        15,
+        16
+      ],
+      "handoffs": "Controlled instructions/resources in 5-6; applicable finding/Engineering routes in 18-20"
+    },
+    {
+      "role": "Tech Records and independent reviewers",
+      "primary": [
+        15,
+        16,
+        7,
+        8,
+        14,
+        17,
+        18,
+        23
+      ],
+      "handoffs": "Accepted AJL/counter source in 9; execution/supply evidence in 13,19-21"
+    },
+    {
+      "role": "Component or Structural Engineering",
+      "primary": [
+        17,
+        18,
+        19,
+        20,
+        22
+      ],
+      "handoffs": "Source finding/handoff in 13,19; accepted follow-up in 15-16"
+    },
+    {
+      "role": "SCM and warehouse",
+      "primary": [
+        21,
+        6,
+        12
+      ],
+      "handoffs": "Exact WP demand in 11; use/return and closure handoffs in 13-16"
+    },
+    {
+      "role": "Auditor or compliance reader",
+      "primary": [
+        2,
+        16,
+        23
+      ],
+      "handoffs": "Source/approval chains in 3-8,17-22; retained recovery evidence in 24"
+    },
+    {
+      "role": "Platform Owner and recovery operator",
+      "primary": [
+        24
+      ],
+      "handoffs": "Organization authority boundary in 1; post-recovery business checks across completed exercises"
     }
   ]
 }

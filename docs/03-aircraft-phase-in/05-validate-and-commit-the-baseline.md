@@ -1,9 +1,11 @@
 ---
 title: "Validate and commit the baseline"
-sidebar_position: 5
 slug: validate-and-commit-the-baseline
 chapter: 3
 chapter_title: "Aircraft Phase In"
+sidebar_position: 5
+pagination_prev: "aircraft-phase-in/importing-separate-counter-evidence"
+pagination_next: "aircraft-phase-in/return-after-commitment-without-repeating-intake"
 ---
 
 1. Resolve each remaining staged blocker by supported mapping or controlled exclusion with its reason. Do not remove a blocker by inventing counters or attaching a record to an unrelated unit.

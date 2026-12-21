@@ -1,9 +1,11 @@
 ---
 title: "Production verification and Records handoff"
-sidebar_position: 5
 slug: production-verification-and-records-handoff
 chapter: 12
 chapter_title: "PPC intake readiness and release"
+sidebar_position: 7
+pagination_prev: null
+pagination_next: "ppc-intake-readiness-and-release/verify-correct-and-hand-off"
 ---
 
 After execution, PPC reviews terminal task orders, required evidence, findings, unresolved items and scope changes. Complete Line Work and production verification are distinct controls.

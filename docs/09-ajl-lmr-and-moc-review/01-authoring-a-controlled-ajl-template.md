@@ -1,9 +1,12 @@
 ---
 title: "Authoring a controlled AJL template"
-sidebar_position: 1
 slug: authoring-a-controlled-ajl-template
 chapter: 9
 chapter_title: "AJL LMR and MOC review"
+sidebar_position: 19
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Authoring a controlled AJL template"
 ---
 
 1. In **Operations → AJL and MOC**, choose **Templates & Profiles**, then choose **Templates & Profiles**, then open **AJL Templates** with an authorized configuration role. Clone a known starter for a scoped variation, or start a blank draft when no existing template fits. Choose the intended organization, aircraft type or aircraft scope, then name and save the draft.

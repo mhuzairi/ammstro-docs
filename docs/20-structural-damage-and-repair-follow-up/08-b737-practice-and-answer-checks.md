@@ -1,9 +1,12 @@
 ---
 title: "B737 practice and answer checks"
-sidebar_position: 8
 slug: b737-practice-and-answer-checks
 chapter: 20
 chapter_title: "Structural damage and repair follow up"
+sidebar_position: 8
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · B737 practice and answer checks"
 ---
 
 Trace one new authenticated finding through assessment, its own controlled EO/child, current independent result verification, case closure and finding resolution. Then trace the separate original-source review after accepted Records/package closure. Explain why neither imported closed history nor an unrelated accepted repair supplies that authority.

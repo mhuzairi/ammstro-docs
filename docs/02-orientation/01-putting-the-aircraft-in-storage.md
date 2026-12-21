@@ -1,9 +1,12 @@
 ---
 title: "Putting the aircraft in storage"
-sidebar_position: 1
 slug: putting-the-aircraft-in-storage
 chapter: 2
 chapter_title: "Orientation"
+sidebar_position: 8
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Putting the aircraft in storage"
 ---
 
 1. Open **Fleet** and the assigned aircraft's detail page. In the aircraft status context, choose **Stored workflow**. A role without storage authority may not see it.

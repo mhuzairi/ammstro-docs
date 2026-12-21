@@ -1,9 +1,12 @@
 ---
 title: "Close the DDL against accepted matching work"
-sidebar_position: 8
 slug: close-the-ddl-against-accepted-matching-work
 chapter: 19
 chapter_title: "Operational defects DDL and maintenance NRCs"
+sidebar_position: 6
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Close the DDL against accepted matching work"
 ---
 
 1. As MOC, open **Operations → Findings & DDL → DDL** and the exact source record.

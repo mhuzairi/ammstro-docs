@@ -1,9 +1,12 @@
 ---
 title: "Request and complete a controlled restore"
-sidebar_position: 6
 slug: request-and-complete-a-controlled-restore
 chapter: 24
 chapter_title: "Licensing backup and recovery"
+sidebar_position: 6
+pagination_prev: null
+pagination_next: null
+sidebar_label: "Related · Request and complete a controlled restore"
 ---
 
 1. Confirm that the selected recovery point includes the intended completed training work. Preserve current state for rollback and arrange the deployment-wide outage.
