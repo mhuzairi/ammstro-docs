@@ -1,0 +1,10 @@
+{
+  "label": "16. Verify post close results",
+  "position": 17,
+  "link": {
+    "type": "generated-index",
+    "title": "16. Verify post close results",
+    "slug": "/verify-post-close-results",
+    "description": "Purpose: trace accepted work to its own completed delivery, maintenance/check history and current planning position.\n\nResponsible roles: TRE checks Records/closure delivery; MP checks due/planning projections; MOC checks operational history and aircraft state; Engineering reviews source/control disc"
+  }
+}

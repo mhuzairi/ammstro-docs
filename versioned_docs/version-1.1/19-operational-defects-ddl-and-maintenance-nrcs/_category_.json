@@ -1,0 +1,10 @@
+{
+  "label": "19. Operational defects DDL and maintenance NRCs",
+  "position": 20,
+  "link": {
+    "type": "generated-index",
+    "title": "19. Operational defects DDL and maintenance NRCs",
+    "slug": "/operational-defects-ddl-and-maintenance-nrcs",
+    "description": "Purpose: capture a finding in its owning workflow, preserve its source, obtain the required disposition/work/evidence and verify its controlled resolution.\n\nResponsible roles: Line records Task Order findings and work; MOC reviews operational findings/DDL; Engineering assesses component or structura"
+  }
+}

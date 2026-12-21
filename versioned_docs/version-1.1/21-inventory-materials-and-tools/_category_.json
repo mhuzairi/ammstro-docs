@@ -1,0 +1,10 @@
+{
+  "label": "21. Inventory materials and tools",
+  "position": 22,
+  "link": {
+    "type": "generated-index",
+    "title": "21. Inventory materials and tools",
+    "slug": "/inventory-materials-and-tools",
+    "description": "Purpose: receive, locate, allocate and account for controlled stock, including its documents, condition and periodic controls.\n\nResponsible role: the authorized Stores/SCM user. Planning or Production Control owns the Work Package demand; the recipient owns use and return; the authorized controller "
+  }
+}
