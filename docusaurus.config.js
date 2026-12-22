@@ -114,7 +114,7 @@ const config = {
             items: [
               {label: 'Glossary', to: '/guide/reference/glossary'},
               {label: 'Common problems', to: '/guide/reference/common-problems-and-safe-recovery'},
-              {label: `Download PDF (${revision.label})`, href: PDF},
+              {label: `Download PDF (Rev ${(revision.pdf || '').match(/Rev_([\d.]+)\.pdf$/)?.[1] || revision.id})`, href: PDF},
             ],
           },
           {
