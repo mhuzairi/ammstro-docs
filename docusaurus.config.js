@@ -7,6 +7,8 @@ const revision = JSON.parse(fs.readFileSync('./revision.json', 'utf8'));
 const archived = fs.existsSync('./versions.json') ? JSON.parse(fs.readFileSync('./versions.json', 'utf8')) : [];
 // revision.pdf lets a web-only revision keep pointing at the unchanged printed edition
 const PDF = `pathname:///pdf/${revision.pdf || `AMMS_User_Guide_Rev_${revision.id}.pdf`}`;
+// Names the edition the file actually is, which can be older than a web-only revision
+const PDF_LABEL = `Download PDF (Rev ${(revision.pdf || '').match(/Rev_([\d.]+)\.pdf$/)?.[1] || revision.id})`;
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -86,14 +88,20 @@ const config = {
         title: 'AMMSTRO',
         logo: {alt: 'AMMSTRO', src: 'img/logo.svg', srcDark: 'img/logo-dark.svg'},
         items: [
-          {type: 'docSidebar', sidebarId: 'guide', position: 'left', label: 'Start Here'},
+          {to: '/guide/start-here', label: 'Start Here', position: 'left', activeBaseRegex: '^/guide/start-here$'},
           {to: '/guide/reference/learning-paths-by-responsibility', label: 'Learning paths', position: 'left'},
           {to: '/guide/reference/glossary', label: 'Glossary', position: 'left'},
           {to: '/guide/reference/common-problems-and-safe-recovery', label: 'Troubleshooting', position: 'left'},
-          {to: '/mcp-server', label: 'MCP', position: 'right'},
-          {type: 'docsVersionDropdown', position: 'right'},
-          {href: PDF, label: 'PDF', position: 'right'},
-          {href: 'https://ammstro.com', label: 'ammstro.com', position: 'right'},
+          {type: 'search', position: 'right'},
+          {
+            type: 'dropdown', label: 'Resources', position: 'right',
+            items: [
+              {href: PDF, label: PDF_LABEL},
+              {to: '/mcp-server', label: 'Connect your AI assistant (MCP)'},
+              {href: 'https://ammstro.com', label: 'ammstro.com'},
+            ],
+          },
+          {type: 'docsVersionDropdown', position: 'right', className: 'navbar-version'},
         ],
       },
       footer: {
@@ -114,7 +122,7 @@ const config = {
             items: [
               {label: 'Glossary', to: '/guide/reference/glossary'},
               {label: 'Common problems', to: '/guide/reference/common-problems-and-safe-recovery'},
-              {label: `Download PDF (Rev ${(revision.pdf || '').match(/Rev_([\d.]+)\.pdf$/)?.[1] || revision.id})`, href: PDF},
+              {label: PDF_LABEL, href: PDF},
             ],
           },
           {
